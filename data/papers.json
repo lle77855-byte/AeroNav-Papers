@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T01:23:08.287169+00:00",
+  "updated_at": "2026-11-29T00:11:05.712166+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -9654,46 +9654,6 @@
       "added_at": "2026-09-01T13:35:05Z"
     },
     {
-      "id": "2608.29720",
-      "arxiv_id": "2608.29720",
-      "title": "VeloBins: Learning Velocity and Its Uncertainty via Bins and Error-Conditioned Gaussian Labels for Aerial Inertial Odometry",
-      "authors": [
-        "Maulana Bisyir Azhari",
-        "Seungwook Lee",
-        "Donghun Han",
-        "Sung Jun Park",
-        "David Hyunchul Shim"
-      ],
-      "published": "2026-08-30",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.29720",
-      "pdf_url": "https://arxiv.org/pdf/2608.29720",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 8,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "VeloBins将无人机惯性里程计的速度回归重构为离散区间分类，从区间分布的期望与方差同时解码速度与不确定性，并以误差条件高斯标签监督不确定性，在四个飞行数据集上误差全面下降。",
-      "change_zh": "常见学习式IO用回归头估速度、另设解码器以NLL损失学不确定性，训练复杂且易过自信；VeloBins改用离散区间分类，速度与不确定性同源于区间分布期望与方差，并用误差条件高斯标签显式监督，不优化NLL却更一致。",
-      "why_it_matters": "高机动与弱光下的可靠惯性里程计是无人机自主的底座，支撑搜救侦察等目标搜索任务在GPS失效时的状态估计与滤波控制；校准不确定性利于风险感知规划，其区间分类与误差标签思路对学习式状态估计亦有借鉴。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "aerial",
-        "drone",
-        "odometry"
-      ],
-      "added_at": "2026-09-02T03:44:09Z"
-    },
-    {
       "id": "2610.12266",
       "arxiv_id": "2610.12266",
       "title": "DVD: Dynamic Vector Decoding for Efficient MLLM-based Perception",
@@ -13096,51 +13056,6 @@
       "added_at": "2026-09-02T02:14:46Z"
     },
     {
-      "id": "2608.29881",
-      "arxiv_id": "2608.29881",
-      "title": "OptiGeo: Efficient Monocular Geometry for Embodied Perception in Optically Challenging Scenes",
-      "authors": [
-        "Muxin Liu",
-        "Tianbo Liu",
-        "Jing Xia",
-        "Xiaoyang Lyu",
-        "Xiaoshan Wu",
-        "Bo Wang",
-        "Peng Dai",
-        "Zhongrui Wang",
-        "Shaoshuai Shi",
-        "Xiaojuan Qi"
-      ],
-      "published": "2026-08-30",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.29881",
-      "pdf_url": "https://arxiv.org/pdf/2608.29881",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "空间智能"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出偏差感知训练框架OptiGeo，将透明与反射场景的深度失效归因于真实深度监督中的传感器偏差，用清洁几何教师与残差修剪对齐修复监督，辅以少量透明物体定向渲染，30M参数即在透明场景基准上超越更大模型，并经真实导航验证。",
-      "change_zh": "相比常见的场景预处理、辅助模块或事后微调，该文将透明/反射失败重定位为基础模型训练内的局部监督偏差问题，用清洁教师与残差修剪直接修复监督而非叠加模块，并把定向渲染压缩为少量清洁几何来源而非大规模微调集。",
-      "why_it_matters": "透明与镜面场景是ObjectNav与UAV搜索部署中深度失效的高发点，玻璃门窗、镜面会破坏建图与避障；轻量零样本泛化的鲁棒单目几何可为导航感知栈提供可靠底座，提升无人机在玻璃幕墙等环境的探索与目标接近安全性。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "geometry"
-      ],
-      "added_at": "2026-09-01T21:26:42+08:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -14130,62 +14045,6 @@
         "vlm"
       ],
       "added_at": "2026-09-04T05:32:23Z"
-    },
-    {
-      "id": "2608.29896",
-      "arxiv_id": "2608.29896",
-      "title": "EMERGE-Policy: A Robot Mind Emerges Beyond a Single Policy",
-      "authors": [
-        "Zhirui Fang",
-        "Qingchi Yu",
-        "Ziyang Chen",
-        "Longfei Li",
-        "Haoran Ma",
-        "Keru Zhou",
-        "Xinrun Xu",
-        "Samith Va",
-        "Yuxuan Hu",
-        "Peixuan Song",
-        "Qiang Du",
-        "Bin Qian",
-        "Yongkang Deng",
-        "Xin Li",
-        "Yezhen Wang",
-        "Zhe Li",
-        "Hao Luo",
-        "Shuyan Li",
-        "Ziwei Wang",
-        "Weijian Deng",
-        "Xiu Li"
-      ],
-      "published": "2026-08-30",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.29896",
-      "pdf_url": "https://arxiv.org/pdf/2608.29896",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "规划智能体"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "EMERGE-Policy提出图结构多智能体机器人框架：主智能体维护任务级状态，子智能体在隔离上下文中负责感知、执行监控、验证与记忆整合，并以技能接口组合异构模型后端，无需微调形成闭环的系统级策略。",
-      "change_zh": "相比训练单一端到端策略或单体LLM规划，它把'策略'重新定义为多智能体编排过程：角色化上下文隔离控制信息负载，验证、文本化失败诊断与分支栈恢复实现局部纠错，模型被当作可调用技能而非被微调对象。",
-      "why_it_matters": "对规划智能体与具身大模型技术线提供了编排、记忆与失败恢复的可复用设计，其验证-回退闭环和真机实验对UAV主动目标搜索长程任务与ObjectNav的鲁棒执行有借鉴意义；但摘要未说明是否覆盖导航类基准，具体价值待确认。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 20,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "real robot"
-      ],
-      "added_at": "2026-09-01T13:35:05Z"
     },
     {
       "id": "2610.12458",
@@ -15605,45 +15464,6 @@
         "world model"
       ],
       "added_at": "2026-09-04T05:32:23Z"
-    },
-    {
-      "id": "2608.29772",
-      "arxiv_id": "2608.29772",
-      "title": "Self-Aware Active Learning Enables Continual Improvement in Autonomous Driving",
-      "authors": [
-        "Dong Hu",
-        "Chao Huang",
-        "Carman K. M. Lee",
-        "Dimitrios Kanoulas"
-      ],
-      "published": "2026-08-30",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.29772",
-      "pdf_url": "https://arxiv.org/pdf/2608.29772",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出自感知主动学习框架SAGE：预测世界模型在线生成恐惧与好奇信号，恐惧超阈值即移交专家并从接管轨迹聚焦模仿学习，恐惧同时作为安全约束进入策略优化，并在仿真与真机导航中验证。",
-      "change_zh": "与依赖被动经验或固定阈值干预的常规路线不同，SAGE用世界模型的内在信号自我估计胜任力，好奇度自适应校准恐惧干预阈值，并将专家接管轨迹转为聚焦模仿数据，恐惧同时作为约束防止适应期性能回退。",
-      "why_it_matters": "对UAV主动搜索与ObjectNav的价值在方法迁移：用世界模型不确定性在线判定胜任力、按需请求接管并把稀缺高价值失败经验转为针对性训练，可用于长尾场景下导航智能体的持续改进与安全自适应部署。",
-      "relevance_rating": 6,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 19,
-      "keywords": [
-        "evaluation",
-        "exploration",
-        "world model"
-      ],
-      "added_at": "2026-09-01T13:35:05Z"
     },
     {
       "id": "2610.03400",
