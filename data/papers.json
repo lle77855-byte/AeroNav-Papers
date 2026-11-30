@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:11:05.712166+00:00",
+  "updated_at": "2026-11-30T00:33:24.524816+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -967,113 +967,6 @@
         "r2r"
       ],
       "added_at": "2026-09-02T02:14:46Z"
-    },
-    {
-      "id": "2608.30935",
-      "arxiv_id": "2608.30935",
-      "title": "LightNav-0: Eliciting VLM Spatial Intelligence for Generalist Embodied Navigation",
-      "authors": [
-        "Shaoan Wang",
-        "Aocheng Luo",
-        "Fei Huang",
-        "Jingyi Xu",
-        "Xiaoyang Wang",
-        "Yueyu Wang",
-        "Qianli Ma",
-        "Fan Yang",
-        "Ran Mei",
-        "Jia Wei",
-        "Jiangpeng Hu",
-        "Xuhao Liu",
-        "Hongming Chen",
-        "Yuanbin Shao",
-        "Yiyang Lin",
-        "Ziliang Li",
-        "Liang Pan",
-        "Xinhang Liu",
-        "Yuntao Ma",
-        "Tingxiang Fan"
-      ],
-      "published": "2026-08-31",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.30935",
-      "pdf_url": "https://arxiv.org/pdf/2608.30935",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 10,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "LightNav-0以双通道pointing为统一token接口，结合残差向量量化动作分词，将VLM空间智能对齐到具身导航，单模型支持指令跟随与开放词汇目标导航，仿真真机均达SOTA。",
-      "change_zh": "常见路线按任务定制专用模块与预测头。LightNav-0去掉任务专用头，以双通道pointing表达与任务、场景、本体无关的空间意图，经残差VQ动作分词映射为本体轨迹，把多任务统一进一个VLM。",
-      "why_it_matters": "直接覆盖ObjectNav开放词汇目标导航与地面VLN，其pointing空间意图与视觉跟踪能力可迁移到UAV主动目标发现与接近；真机零样本跨本体为sim2real提供参考，对空域导航亦有借鉴。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 28,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "instruction",
-        "instruction following",
-        "object navigation",
-        "spatial intelligence",
-        "spatial reasoning",
-        "vlm"
-      ],
-      "added_at": "2026-09-01T12:27:58Z"
-    },
-    {
-      "id": "2608.30396",
-      "arxiv_id": "2608.30396",
-      "title": "Scaffolding Foundation Models into Physical-World Agents Pushes the Frontier of Long-Horizon Navigation",
-      "authors": [
-        "Zixing Lei",
-        "Gengze Zhou",
-        "Xiong-Hui Chen",
-        "Jiazhao Zhang",
-        "Yiyang Huang",
-        "Hang Yin",
-        "Haoqi Yuan",
-        "Qi Wu",
-        "Weixin Li",
-        "Siheng Chen"
-      ],
-      "published": "2026-08-31",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.30396",
-      "pdf_url": "https://arxiv.org/pdf/2608.30396",
-      "code_url": "",
-      "categories": [
-        "cs.AI",
-        "cs.RO"
-      ],
-      "topics": [
-        "规划智能体"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "NavMCP以意图、观测、记忆三通道耦合VLM推理智能体与导航基础模型执行器，把孤立导航回合变成持续的长时程具身交互，免重训即在多个EQA基准和Go2真机上领先。",
-      "change_zh": "常见路线要么端到端训练长时程策略，要么让VLM直接反复执行底层导航而低效脆弱；本文不重训任何模型，用意图、观测、记忆三通道让VLM做高层决策、导航基础模型做闭环执行，把回合式导航变成带证据记忆的持续交互。",
-      "why_it_matters": "对UAV主动目标搜索有直接启发：VLM决定找什么证据、去哪搜、何时停，并积累负证据，正对应搜救侦察的核心决策环；对ObjectNav则给出长时程多目标探索的免训练扩展范式，真机Go2结果还验证了可部署性。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 28,
-      "keywords": [
-        "agentic",
-        "exploration",
-        "vlm"
-      ],
-      "added_at": "2026-09-01T12:27:58Z"
     },
     {
       "id": "2610.06958",
@@ -2595,46 +2488,6 @@
         "multimodal large language model"
       ],
       "added_at": "2026-09-02T03:44:09Z"
-    },
-    {
-      "id": "2609.05515",
-      "arxiv_id": "2609.05515",
-      "title": "Multi-robot Learning-based Informative Path Planning Using Spatio-Temporal Gaussian Process Kalman Filter",
-      "authors": [
-        "Muqing Cao",
-        "Yunwoo Lee",
-        "Junbin Yuan",
-        "Lorenzo Schenk",
-        "Sebastian Scherer"
-      ],
-      "published": "2026-08-31",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.05515",
-      "pdf_url": "https://arxiv.org/pdf/2609.05515",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "UAV 目标搜索"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出网格化时空GP-卡尔曼滤波框架用于多机器人信息路径规划，以单一潜在场表示匿名目标存在，支持任意视场与距离相关噪声，分散式信念融合结合RL邻居选择，仿真与双无人机户外实验验证。",
-      "change_zh": "相比为每个目标维护一个GP、依赖简化感知模型与集中式信念更新的常见路线，该方法以单一网格潜在场统一表征匿名目标，递归更新支持真实相机视场与距离相关噪声，并通过协方差交叉实现去中心化保守信念融合。",
-      "why_it_matters": "对UAV主动目标搜索价值直接：真实感知建模与去中心化多机协作为搜救侦察与持续监视提供可部署方案，7000平米户外双机实验验证sim2real，其时空不确定性建模思路亦可迁移至地面目标导航。",
-      "relevance_rating": 9,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "uav"
-      ],
-      "added_at": "2026-09-09T09:45:53.911988+00:00"
     },
     {
       "id": "2610.12126",
@@ -9614,44 +9467,6 @@
         "slam"
       ],
       "added_at": "2026-09-03T01:55:39Z"
-    },
-    {
-      "id": "2608.30692",
-      "arxiv_id": "2608.30692",
-      "title": "Can Video World Models Track Unobserved World States?",
-      "authors": [
-        "Joonghyuk Shin",
-        "Yicong Hong",
-        "Jaesik Park",
-        "Xun Huang"
-      ],
-      "published": "2026-08-31",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2608.30692",
-      "pdf_url": "https://arxiv.org/pdf/2608.30692",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "以动作条件化Shell Game（S5状态跟踪的视觉类比）为测试床，检验视频世界模型能否维护未观测隐藏状态：主流架构在更长交换链上退化至随机，唯跨块携带并就地修订状态的机制可外推。",
-      "change_zh": "与追求像素保真或规模扩张的常见世界模型路线不同，本文将视觉渲染与隐藏状态合成解耦，把评测焦点从画面质量转向架构级状态维护，证明扩散像素目标从不监督隐状态，并识别出可外推的跨块状态更新机制。",
-      "why_it_matters": "为导航与规划用世界模型提供基础诊断：若模型无法维护遮挡目标等未观测状态，作为UAV目标搜索与ObjectNav的模拟器将丢失空间记忆；结论指出状态须驻留架构而非token，指导具身世界模型选型。",
-      "relevance_rating": 7,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "exploration",
-        "world model"
-      ],
-      "added_at": "2026-09-01T13:35:05Z"
     },
     {
       "id": "2610.12266",
