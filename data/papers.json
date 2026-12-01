@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T07:36:52.805858+00:00",
+  "updated_at": "2026-12-01T08:48:23.964149+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -16182,6 +16182,316 @@
         "model predictive control"
       ],
       "added_at": "2026-12-01T07:36:49.804983+00:00"
+    },
+    {
+      "id": "2611.41729",
+      "arxiv_id": "2611.41729",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Shaojie Ren",
+        "Weicheng Feng",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Liang Xu",
+        "Tonghua Su",
+        "Chen Gao",
+        "Zhibo Chen"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41729",
+      "pdf_url": "https://arxiv.org/pdf/2611.41729",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "topics": [
+        "空间智能",
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 9,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning.",
+      "why_it_matters": "与空间智能、世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "instruction",
+        "spatial memory",
+        "spatial reasoning",
+        "world model"
+      ],
+      "added_at": "2026-12-01T08:48:02.766757+00:00"
+    },
+    {
+      "id": "2611.41797",
+      "arxiv_id": "2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "authors": [
+        "Siyuan Hu",
+        "Haiwen Diao",
+        "Kairui Hu",
+        "Weichen Fan",
+        "Ziwei Liu"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41797",
+      "pdf_url": "https://arxiv.org/pdf/2611.41797",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "世界模型"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：RoMA: VLM as Universal Robot Policy via Environment Scaling。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "geometry",
+        "real world",
+        "vlm",
+        "world model"
+      ],
+      "added_at": "2026-12-01T08:48:05.798505+00:00"
+    },
+    {
+      "id": "2611.41757",
+      "arxiv_id": "2611.41757",
+      "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+      "authors": [
+        "Chengzhi Wang",
+        "Yuke Zhao",
+        "Zanyang Huang",
+        "Zeyu Zhang",
+        "Shiyuan Zhang",
+        "Weijie Wang",
+        "Akide Liu",
+        "Jiasheng Tang",
+        "Yinghao Yu",
+        "Bohan Zhuang"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41757",
+      "pdf_url": "https://arxiv.org/pdf/2611.41757",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "世界模型",
+        "空域 VLN"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes.",
+      "why_it_matters": "与具身基准与评测、世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "instruction",
+        "world model"
+      ],
+      "added_at": "2026-12-01T08:48:08.832489+00:00"
+    },
+    {
+      "id": "2611.41846",
+      "arxiv_id": "2611.41846",
+      "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+      "authors": [
+        "Zekai Li",
+        "Jiayi Yu",
+        "Jinlu Zhang",
+        "Leyao Wei",
+        "Xinze Liu",
+        "Zekun Qi",
+        "Yuxuan Wan",
+        "Luyang Niu",
+        "Sikai Liang",
+        "Ruixi Yu",
+        "Xuchuan Chen",
+        "Zhuo Cao",
+        "Dairu Liu",
+        "Yintianrun Zhang",
+        "YingSheng Zhang",
+        "He Wang",
+        "Yizhou Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41846",
+      "pdf_url": "https://arxiv.org/pdf/2611.41846",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "added_at": "2026-12-01T08:48:11.866196+00:00"
+    },
+    {
+      "id": "2611.41827",
+      "arxiv_id": "2611.41827",
+      "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+      "authors": [
+        "Yifei Dong",
+        "Fengyi Wu",
+        "Yetong Sha",
+        "Lingdong Kong",
+        "Wei Chow",
+        "Qi Dai",
+        "Jiachen Li",
+        "Karen Leung",
+        "Zhi-Qi Cheng"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41827",
+      "pdf_url": "https://arxiv.org/pdf/2611.41827",
+      "code_url": "",
+      "categories": [
+        "cs.AI",
+        "cs.CV"
+      ],
+      "topics": [
+        "世界模型",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、空域 VLN，主要研究问题可概括为：Reciprocal World Models: Mutual Refinement of Planning and Imagination。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World models support decision-making by predicting the consequences of actions.",
+      "why_it_matters": "与世界模型、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "world model"
+      ],
+      "added_at": "2026-12-01T08:48:14.897541+00:00"
+    },
+    {
+      "id": "2611.41753",
+      "arxiv_id": "2611.41753",
+      "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
+      "authors": [
+        "Yanan Liu",
+        "Xiaohan Yuan",
+        "Xuan Yang",
+        "Siqi Xie",
+        "Hao Zhang",
+        "Kangjian He",
+        "Hao Li",
+        "Yao Hao Teo",
+        "Tony Li",
+        "Mark Y Chan",
+        "Ching Hui Sia",
+        "Jiayu Feng",
+        "Roger Foo",
+        "Dan Xu",
+        "Lei Li"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41753",
+      "pdf_url": "https://arxiv.org/pdf/2611.41753",
+      "code_url": "https://github.com/lya19971103/Echo4DMesh",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空间智能"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We propose Echo4DMesh, an implicit echo based 4D cardiac reconstruction framework that couples patient-specific geometry estimation with temporally consistent mesh generation.",
+      "why_it_matters": "与具身基准与评测、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry"
+      ],
+      "added_at": "2026-12-01T08:48:17.930963+00:00"
+    },
+    {
+      "id": "2611.41869",
+      "arxiv_id": "2611.41869",
+      "title": "MExAS: Measuring Exhaustive Agentic Search",
+      "authors": [
+        "Lyuxin David Zhang",
+        "Dan Roth",
+        "Tomer Wolfson"
+      ],
+      "published": "2026-11-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.41869",
+      "pdf_url": "https://arxiv.org/pdf/2611.41869",
+      "code_url": "",
+      "categories": [
+        "cs.AI",
+        "cs.IR"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MExAS: Measuring Exhaustive Agentic Search。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-01T08:48:20.963362+00:00"
     },
     {
       "id": "2611.39384",
@@ -47167,247 +47477,63 @@
   ],
   "briefing": {
     "text": "",
-    "added": 30,
-    "at": "2026-12-01T07:36:52.805886+00:00",
+    "added": 7,
+    "at": "2026-12-01T08:48:23.964176+00:00",
     "new": [
       {
-        "t": "UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?",
-        "u": "https://arxiv.org/abs/2611.39384",
+        "t": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+        "u": "https://arxiv.org/abs/2611.41729",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning",
-        "u": "https://arxiv.org/abs/2611.41423",
+        "t": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "u": "https://arxiv.org/abs/2611.41797",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：RoMA: VLM as Universal Robot Policy via Environment Scaling。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2611.38696",
+        "t": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+        "u": "https://arxiv.org/abs/2611.41757",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal",
-        "u": "https://arxiv.org/abs/2611.40010",
+        "t": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+        "u": "https://arxiv.org/abs/2611.41846",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "AeroSkill: From Composable Skills to Long-Horizon Aerial Autonomy",
-        "u": "https://arxiv.org/abs/2611.40566",
+        "t": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+        "u": "https://arxiv.org/abs/2611.41827",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：AeroSkill: From Composable Skills to Long-Horizon Aerial Autonomy。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、空域 VLN，主要研究问题可概括为：Reciprocal World Models: Mutual Refinement of Planning and Imagination。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Autonomous UAV Landing on a Heaving Platform Using Gated Recurrent Unit Prediction and Control-Barrier-Constrained Optimization",
-        "u": "https://arxiv.org/abs/2611.39076",
+        "t": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
+        "u": "https://arxiv.org/abs/2611.41753",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Autonomous UAV Landing on a Heaving Platform Using Gated Recurrent Unit Prediction and Control-Barrier-Constrained Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
+        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/lya19971103/Echo4DMesh"
       },
       {
-        "t": "Measuring the Planner in Latent World Model Evaluation",
-        "u": "https://arxiv.org/abs/2611.41001",
+        "t": "MExAS: Measuring Exhaustive Agentic Search",
+        "u": "https://arxiv.org/abs/2611.41869",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：Measuring the Planner in Latent World Model Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping",
-        "u": "https://arxiv.org/abs/2611.40511",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models",
-        "u": "https://arxiv.org/abs/2611.39990",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Alt-UAV: Altitude-Aware Agent for UAV Navigation",
-        "u": "https://arxiv.org/abs/2611.39376",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Alt-UAV: Altitude-Aware Agent for UAV Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2611.41535",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：ScoutNav: Look-Act Decoupling for Cost-Efficient Agentic Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization",
-        "u": "https://arxiv.org/abs/2611.41363",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Interpreting Driving World Models with Spatial Block-Sparse Features",
-        "u": "https://arxiv.org/abs/2611.41523",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Interpreting Driving World Models with Spatial Block-Sparse Features。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Trajectory-Optimization Proximal Guidance for ADMM-Decoupled Motion Planning Diffusion",
-        "u": "https://arxiv.org/abs/2611.41140",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：Trajectory-Optimization Proximal Guidance for ADMM-Decoupled Motion Planning Diffusion。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation",
-        "u": "https://arxiv.org/abs/2611.41005",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：TwinScaler: Scaling Up Real-world Robot Demonstrations via Automated Digital Twin Reconstruction, Identification, and Simulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
-        "u": "https://arxiv.org/abs/2611.41691",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory",
-        "u": "https://arxiv.org/abs/2611.41580",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/jshmshijh/OmniMemBench"
-      },
-      {
-        "t": "C2FT: Enhancing Fine-Grained Perception in MLLMs via Confuse-then-Contrast Fine-Tuning",
-        "u": "https://arxiv.org/abs/2611.41501",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：C2FT: Enhancing Fine-Grained Perception in MLLMs via Confuse-then-Contrast Fine-Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
-        "u": "https://arxiv.org/abs/2611.41685",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Behavior Generation for the Real World: A Tutorial on AICON",
-        "u": "https://arxiv.org/abs/2611.39746",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：Behavior Generation for the Real World: A Tutorial on AICON。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/tu-rbo/aicon"
-      },
-      {
-        "t": "Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model",
-        "u": "https://arxiv.org/abs/2611.40448",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RANGER: Learning Socially Aware Visual Navigation Skills via Guided Exploration and Refinement",
-        "u": "https://arxiv.org/abs/2611.41562",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、具身基准与评测，主要研究问题可概括为：RANGER: Learning Socially Aware Visual Navigation Skills via Guided Exploration and Refinement。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models",
-        "u": "https://arxiv.org/abs/2611.41336",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model",
-        "u": "https://arxiv.org/abs/2611.41056",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-        "u": "https://arxiv.org/abs/2611.41659",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：Time to Ground: Can GUI Grounding Match Human Efficiency?。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction",
-        "u": "https://arxiv.org/abs/2611.41536",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
-        "u": "https://arxiv.org/abs/2611.41449",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：A Dataset and Benchmark for End-of-Life Desktop Disassembly。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Access Control for Agentic AI: From Permissions to Effects",
-        "u": "https://arxiv.org/abs/2611.40914",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Access Control for Agentic AI: From Permissions to Effects。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
-        "u": "https://arxiv.org/abs/2611.41455",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion",
-        "u": "https://arxiv.org/abs/2611.41370",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：Multi-Modal Trajectory Optimization via Training-Free Reverse Diffusion。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MExAS: Measuring Exhaustive Agentic Search。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
