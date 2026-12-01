@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:48:23.964149+00:00",
+  "updated_at": "2026-12-01T22:16:57.623393+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -17434,6 +17434,90 @@
       "added_at": "2026-11-30T14:57:26.961463+00:00"
     },
     {
+      "id": "2611.36849",
+      "arxiv_id": "2611.36849",
+      "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+      "authors": [
+        "Han Yin",
+        "Yining Hong",
+        "Jiageng Liu",
+        "Jieneng Chen",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Li Fei-Fei",
+        "Jiajun Wu",
+        "Tianmin Shu",
+        "Leonidas Guibas",
+        "Yejin Choi"
+      ],
+      "published": "2026-11-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36849",
+      "pdf_url": "https://arxiv.org/pdf/2611.36849",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 5,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/b6c28d7d61a39713c2a0cd28c4e990685589ae8c",
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Spatial intelligence is not merely egocentric, but fundamentally intersubjective: it emerges where our perceived world and the unseen worlds of other agents seamlessly interlock.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "spatial intelligence",
+        "vlm"
+      ],
+      "added_at": "2026-12-01T22:16:32.778293+00:00"
+    },
+    {
+      "id": "2611.36834",
+      "arxiv_id": "2611.36834",
+      "title": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+      "authors": [
+        "Pengna Li",
+        "Kangyi Wu",
+        "Yucheng Wang",
+        "Xiaolin Zhou",
+        "Kailin Lyu",
+        "Xihan Ma",
+        "Yance Fang",
+        "Zhizhong Su",
+        "Nanning Zheng"
+      ],
+      "published": "2026-11-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36834",
+      "pdf_url": "https://arxiv.org/pdf/2611.36834",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "地面 VLN",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Generalist navigation requires diverse perceptual and reasoning capabilities to support tasks such as instruction following and object search.",
+      "why_it_matters": "与地面 VLN、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "instruction following",
+        "r2r"
+      ],
+      "added_at": "2026-12-01T22:16:45.152577+00:00"
+    },
+    {
       "id": "2611.36330",
       "arxiv_id": "2611.36330",
       "title": "Unilateral Adoption of LLM-Written Policy Weights in a Multi-UAV Aerial Base Station Game",
@@ -17537,6 +17621,411 @@
         "real robot"
       ],
       "added_at": "2026-11-30T14:57:33.322609+00:00"
+    },
+    {
+      "id": "2611.36464",
+      "arxiv_id": "2611.36464",
+      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+      "authors": [
+        "Yiyan Ji",
+        "Ziteng Feng",
+        "Jiayi Tian",
+        "Qianqian Xie",
+        "wang jingbo",
+        "Jiaming Wang",
+        "Hang Zhang",
+        "Fei Wang",
+        "Yuting Xu",
+        "Tianlin Zhang",
+        "Xu Hu",
+        "Xiuxian Li"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36464",
+      "pdf_url": "https://arxiv.org/pdf/2611.36464",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "exploration",
+        "mllm",
+        "multimodal large language model",
+        "task planning"
+      ],
+      "added_at": "2026-12-01T22:16:17.173787+00:00"
+    },
+    {
+      "id": "2611.35914",
+      "arxiv_id": "2611.35914",
+      "title": "Scene-aware Navigation with Spatial Memory",
+      "authors": [
+        "Huanhang Hu",
+        "Xiao Li",
+        "Lingyuan Yang",
+        "Tong Wang",
+        "Tianlong Sun",
+        "Jie Ding",
+        "Bo Chen",
+        "Ge Mu",
+        "Zhenhang Guo",
+        "Yuzheng Liu",
+        "Jiawei Wang",
+        "Zixuan Wang"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.35914",
+      "pdf_url": "https://arxiv.org/pdf/2611.35914",
+      "code_url": "https://github.com/Robbyant/lingbot-navi",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Scene-aware Navigation with Spatial Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Memory is crucial for intelligent navigation systems, especially when a robot operates in the same environment multiple times.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "exploration",
+        "localization",
+        "spatial memory"
+      ],
+      "added_at": "2026-12-01T22:16:20.268711+00:00"
+    },
+    {
+      "id": "2611.35950",
+      "arxiv_id": "2611.35950",
+      "title": "RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation",
+      "authors": [
+        "Yilin Jia",
+        "Yangyi Zhong",
+        "Hongze Yao",
+        "Mai Liu",
+        "Xiaohui Lv",
+        "Shuai Tao",
+        "Wulong Liu",
+        "Rong Li",
+        "Zeying Gong",
+        "Tianshuai Hu",
+        "Junfeng Fan",
+        "Junwei Liang"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.35950",
+      "pdf_url": "https://arxiv.org/pdf/2611.35950",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "地面 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、地面 VLN，主要研究问题可概括为：RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-Language Navigation (VLN) requires spatial memory that evolves with new observations and the agent's changing pose.",
+      "why_it_matters": "与空间智能、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "r2r",
+        "spatial intelligence",
+        "spatial memory"
+      ],
+      "added_at": "2026-12-01T22:16:23.358503+00:00"
+    },
+    {
+      "id": "2611.36206",
+      "arxiv_id": "2611.36206",
+      "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+      "authors": [
+        "Ruibing Wang",
+        "Congyue Zhou",
+        "Zhen Fang",
+        "Xinge Peng",
+        "Yongxuan Lv",
+        "Haodong Li",
+        "Guohui Zhang",
+        "Xiaoxiao Ma",
+        "Lin Chen",
+        "Jie Huang",
+        "Feng Zhao"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36206",
+      "pdf_url": "https://arxiv.org/pdf/2611.36206",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Reliable 3D scenes provide a foundation for interactive experiences and embodied simulation.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "instruction"
+      ],
+      "added_at": "2026-12-01T22:16:26.477715+00:00"
+    },
+    {
+      "id": "2611.36418",
+      "arxiv_id": "2611.36418",
+      "title": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+      "authors": [
+        "Yifan Luo",
+        "Xin Wu",
+        "Xiancong Ren",
+        "Chenhui Deng",
+        "Huimin Ma",
+        "Jianxin Sun",
+        "Yifan Sun",
+        "Qinfan Zhang",
+        "Han Dong",
+        "Jin Xu",
+        "Zhiheng Liu",
+        "Chen Sun"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36418",
+      "pdf_url": "https://arxiv.org/pdf/2611.36418",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "真机与 Sim2Real",
+        "多模态大模型与智能体",
+        "空间智能"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、多模态大模型与智能体，主要研究问题可概括为：RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Collecting real-robot demonstrations across varied layouts and visual conditions is costly.",
+      "why_it_matters": "与真机与 Sim2Real、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "geometry",
+        "real robot",
+        "sim2real"
+      ],
+      "added_at": "2026-12-01T22:16:29.607611+00:00"
+    },
+    {
+      "id": "2611.36203",
+      "arxiv_id": "2611.36203",
+      "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+      "authors": [
+        "Kerui Ren",
+        "Linning Xu",
+        "Tenghui Wang",
+        "Weipeng Zhong",
+        "Kaiwen Song",
+        "Mulin Yu",
+        "Tao Lu",
+        "Bo Dai"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36203",
+      "pdf_url": "https://arxiv.org/pdf/2611.36203",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "状态估计与控制",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning.",
+      "why_it_matters": "与空间智能、状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "localization",
+        "slam"
+      ],
+      "added_at": "2026-12-01T22:16:35.887598+00:00"
+    },
+    {
+      "id": "2611.36423",
+      "arxiv_id": "2611.36423",
+      "title": "Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN",
+      "authors": [
+        "Josh Qixuan Sun",
+        "Xiaoying Xing",
+        "Yurun Chen",
+        "Huaiyuan Weng",
+        "Wentao Zhu",
+        "Mark Crowley"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36423",
+      "pdf_url": "https://arxiv.org/pdf/2611.36423",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-and-language navigation (VLN) requires models to connect route instructions with visual observations when selecting actions, but standard navigation metrics do not reveal which visual evidence supports those actio",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "instruction",
+        "localization"
+      ],
+      "added_at": "2026-12-01T22:16:42.057803+00:00"
+    },
+    {
+      "id": "2611.36153",
+      "arxiv_id": "2611.36153",
+      "title": "Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models",
+      "authors": [
+        "Po-Heng Chen",
+        "Maks Ovsjanikov",
+        "Leonidas Guibas",
+        "Chi-Que Pan",
+        "Ming-Hsuan Yang"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36153",
+      "pdf_url": "https://arxiv.org/pdf/2611.36153",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Navigation world models use one backbone and one dense multi-step sampler both to generate future frames and to rank candidate plans.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "world model"
+      ],
+      "added_at": "2026-12-01T22:16:48.234957+00:00"
+    },
+    {
+      "id": "2611.36182",
+      "arxiv_id": "2611.36182",
+      "title": "Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework",
+      "authors": [
+        "Xuelong Liu",
+        "Jiahao Zhao",
+        "Qingchao Kong",
+        "Wenji Mao"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36182",
+      "pdf_url": "https://arxiv.org/pdf/2611.36182",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/182b04382ef880146f3a4b3746eba90b5ae6c962",
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Symbolic planning is a solid AI research and application field, which relies on well-defined domain models typically represented in the PDDL planning domain definition language.",
+      "why_it_matters": "与多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "llm agent"
+      ],
+      "added_at": "2026-12-01T22:16:51.362772+00:00"
+    },
+    {
+      "id": "2611.36394",
+      "arxiv_id": "2611.36394",
+      "title": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+      "authors": [
+        "Jim Yun-Jin Li",
+        "Benjamin Bogenberger",
+        "Nick Schlüter",
+        "Angela P. Schoellig"
+      ],
+      "published": "2026-11-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.36394",
+      "pdf_url": "https://arxiv.org/pdf/2611.36394",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Generating articulated 3D assets is essential for embodied agents, real-to-sim modeling, and AR/VR content creation.",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "geometry"
+      ],
+      "added_at": "2026-12-01T22:16:54.622570+00:00"
     },
     {
       "id": "2611.34485",
@@ -18596,6 +19085,50 @@
         "evaluation"
       ],
       "added_at": "2026-11-30T14:56:55.454319+00:00"
+    },
+    {
+      "id": "2611.35081",
+      "arxiv_id": "2611.35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "authors": [
+        "Mingxiao Li",
+        "Zhijian Shu",
+        "Wei Yin",
+        "Jiawei Xu",
+        "Mingkai Jia",
+        "Alan Liang",
+        "Zhizhou Zhong",
+        "Shiyao Li",
+        "Dongyue Lu",
+        "Liang Yue",
+        "Zeyuan Xu",
+        "Kaicheng Zhang"
+      ],
+      "published": "2026-11-25",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2611.35081",
+      "pdf_url": "https://arxiv.org/pdf/2611.35081",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "真机与 Sim2Real",
+        "空间智能",
+        "世界模型"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、空间智能，主要研究问题可概括为：EponaX: Recipes for Training and Deploying World-Action Models in the Real World。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World-action models promise to turn predictive scene representations directly into driving decisions.",
+      "why_it_matters": "与真机与 Sim2Real、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "geometry",
+        "real world",
+        "scene dynamics"
+      ],
+      "added_at": "2026-12-01T22:16:38.973023+00:00"
     },
     {
       "id": "2611.31803",
@@ -47477,63 +48010,111 @@
   ],
   "briefing": {
     "text": "",
-    "added": 7,
-    "at": "2026-12-01T08:48:23.964176+00:00",
+    "added": 13,
+    "at": "2026-12-01T22:16:57.623418+00:00",
     "new": [
       {
-        "t": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
-        "u": "https://arxiv.org/abs/2611.41729",
+        "t": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+        "u": "https://arxiv.org/abs/2611.36464",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-        "u": "https://arxiv.org/abs/2611.41797",
+        "t": "Scene-aware Navigation with Spatial Memory",
+        "u": "https://arxiv.org/abs/2611.35914",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：RoMA: VLM as Universal Robot Policy via Environment Scaling。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Scene-aware Navigation with Spatial Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Robbyant/lingbot-navi"
+      },
+      {
+        "t": "RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation",
+        "u": "https://arxiv.org/abs/2611.35950",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、地面 VLN，主要研究问题可概括为：RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
-        "u": "https://arxiv.org/abs/2611.41757",
+        "t": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+        "u": "https://arxiv.org/abs/2611.36206",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-        "u": "https://arxiv.org/abs/2611.41846",
+        "t": "RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation",
+        "u": "https://arxiv.org/abs/2611.36418",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦真机与 Sim2Real、多模态大模型与智能体，主要研究问题可概括为：RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
-        "u": "https://arxiv.org/abs/2611.41827",
+        "t": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+        "u": "https://arxiv.org/abs/2611.36849",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、空域 VLN，主要研究问题可概括为：Reciprocal World Models: Mutual Refinement of Planning and Imagination。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
-        "u": "https://arxiv.org/abs/2611.41753",
+        "t": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+        "u": "https://arxiv.org/abs/2611.36203",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/lya19971103/Echo4DMesh"
+        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
       },
       {
-        "t": "MExAS: Measuring Exhaustive Agentic Search",
-        "u": "https://arxiv.org/abs/2611.41869",
+        "t": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+        "u": "https://arxiv.org/abs/2611.35081",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MExAS: Measuring Exhaustive Agentic Search。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦真机与 Sim2Real、空间智能，主要研究问题可概括为：EponaX: Recipes for Training and Deploying World-Action Models in the Real World。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN",
+        "u": "https://arxiv.org/abs/2611.36423",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation",
+        "u": "https://arxiv.org/abs/2611.36834",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：HoloNav-0: Specialist Foundation Models as Tools for Generalist Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models",
+        "u": "https://arxiv.org/abs/2611.36153",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework",
+        "u": "https://arxiv.org/abs/2611.36182",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Automating Domain Model Generation and Refinements for LLM-Symbolic Planning via Semantic-Enriched Agentic Framework。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure",
+        "u": "https://arxiv.org/abs/2611.36394",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
