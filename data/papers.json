@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:16:57.623393+00:00",
+  "updated_at": "2026-12-02T07:33:37.592653+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -189,54 +189,6 @@
         "waypoint"
       ],
       "added_at": "2026-09-10T14:02:34.779336+00:00"
-    },
-    {
-      "id": "2609.02350",
-      "arxiv_id": "2609.02350",
-      "title": "LookStep: Efficient Vision-Language Navigation with Linguistic Foresight and Event Driven Memory",
-      "authors": [
-        "Kun-Yang Yu",
-        "Yingzhe Li",
-        "Hongyu Xu",
-        "Shi-Yu Tian",
-        "Zhi Zhou",
-        "Yang Chen",
-        "Ming Yang",
-        "Sheng Wang",
-        "Qing Yu",
-        "Lan-Zhe Guo",
-        "Yu-Feng Li"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02350",
-      "pdf_url": "https://arxiv.org/pdf/2609.02350",
-      "code_url": "https://github.com/kunyang-YU/LookStep",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 4,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "LookStep结合语言中心未来状态建模与事件驱动滚动记忆，用语言标签生成粗粒度导航进度和候选动作未来状态，自主决定观测写入有限记忆，R2R-CE Val-Unseen成功率49.7%，更省数据和内存。",
-      "change_zh": "相比只监督下一步专家动作、依赖认知地图或堆积历史帧的常见路线，它改为在语言空间为每个候选动作建模粗粒度未来状态与导航进度，提供前瞻性监督信号；并用事件驱动的有界滚动记忆按语义角色选择性写入，替代全量历史堆叠。",
-      "why_it_matters": "对地面VLN直接提供省数据省内存的高效路线；语言空间前瞻与事件驱动有界记忆可迁移到资源受限的UAV目标搜索和ObjectNav：机载算力有限时，用语言粗粒度评估候选动作收益并选择性记忆关键观测，具实用价值。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 29,
-      "keywords": [
-        "instruction",
-        "mllm",
-        "multimodal large language model",
-        "r2r"
-      ],
-      "added_at": "2026-09-03T01:55:39Z"
     },
     {
       "id": "2610.10421",
@@ -4108,50 +4060,6 @@
       "added_at": "2026-09-04T05:32:23Z"
     },
     {
-      "id": "2609.02074",
-      "arxiv_id": "2609.02074",
-      "title": "CHIME: Credit-Aware Hierarchical Memory Evolution for Long-Horizon Agentic Planning",
-      "authors": [
-        "Yongshi Ye",
-        "Tian Lan",
-        "Feihu Jiang",
-        "Muyang Ye",
-        "Bin Zhu",
-        "Qianghuai Jia",
-        "Longyue Wang",
-        "Zhao Xu",
-        "Weihua Luo",
-        "Xiaodong Shi"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02074",
-      "pdf_url": "https://arxiv.org/pdf/2609.02074",
-      "code_url": "https://github.com/ATH-MaaS/Marco-DeepResearch",
-      "categories": [
-        "cs.AI"
-      ],
-      "topics": [
-        "规划智能体"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "CHIME针对自进化记忆中的信用分配问题，将任务结果先归因于规划或执行，再分别更新规划库与执行库，在四个长时程智能体基准上持续超越最强训练与记忆基线。",
-      "change_zh": "常见自进化记忆直接以最终成败更新单一记忆库，易把执行误差与环境噪声混入规划经验；CHIME改为先做结果归因（归因于规划、执行、两者或皆非），只更新对应分层记忆库，用更少条目积累更有效且可跨骨干迁移的记忆。",
-      "why_it_matters": "对规划智能体与LLM智能体线是核心进展；对UAV主动目标搜索与ObjectNav的长时程任务，其“归因后再记忆”思路可区分导航决策与底层执行/感知误差，提升经验复用与跨模型迁移可靠性，值得导航智能体借鉴。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "agentic",
-        "benchmark"
-      ],
-      "added_at": "2026-09-03T01:55:39Z"
-    },
-    {
       "id": "2610.12411",
       "arxiv_id": "2610.12411",
       "title": "GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping",
@@ -7663,46 +7571,6 @@
         "real world"
       ],
       "added_at": "2026-09-04T05:32:23Z"
-    },
-    {
-      "id": "2609.02319",
-      "arxiv_id": "2609.02319",
-      "title": "From Multi-Fisheye Sensing to Panoramic Perception: A Parallax-Aware Onboard Platform for Ultra-Low-Altitude UAVs",
-      "authors": [
-        "Dun Dai",
-        "Ze Lu",
-        "Cheng He",
-        "Yaowen Wang",
-        "Quan Quan"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02319",
-      "pdf_url": "https://arxiv.org/pdf/2609.02319",
-      "code_url": "https://github.com/DUNDAI1998/parallax-aware-uav-panorama",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 7,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "面向超低空无人机，将四路鱼眼实时拼接为全景ERP的机载平台：按重叠区视差选择投影深度并控制拼接缝，在Jetson Orin NX上约20Hz、13.3W运行，并验证下游视觉位置识别。",
-      "change_zh": "相比固定投影深度或离线重融合的常见全景方案，本文按重叠区视差自适应选择投影深度，辅以受控拼接缝、校验门控残差网格与逐缝增量更新，在自研机载整机上实现传感器帧率实时运行并开放ERP接口。",
-      "why_it_matters": "全景环视是低空无人机避障与目标搜索的感知基础，360°视野减少目标漏检并可支撑VLM导航指令接口；ERP格式便于直接对接视觉模型，实测帧率功耗为机载部署提供参考，开源促进复用。",
-      "relevance_rating": 7,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "aerial",
-        "evaluation",
-        "uav"
-      ],
-      "added_at": "2026-09-03T01:55:39Z"
     },
     {
       "id": "2610.10388",
@@ -12253,142 +12121,6 @@
       "added_at": "2026-09-07T20:30:45Z"
     },
     {
-      "id": "2609.02573",
-      "arxiv_id": "2609.02573",
-      "title": "Deeply Interleaved Text-Image Contexts for Multimodal LLMs Assessment",
-      "authors": [
-        "Zihao Wang",
-        "Xi Xiang",
-        "Yuwen Sun",
-        "Yingyu Li",
-        "Yabo Zhang",
-        "Yihan Zeng",
-        "Fan Li",
-        "Wangmeng Zuo"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02573",
-      "pdf_url": "https://arxiv.org/pdf/2609.02573",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出TIC-Bench基准，评估多模态大模型在深度图文交错语境下整合线索还原能力，覆盖逻辑、时间、空间关联三类八种题型共2280题，评测10个先进模型发现与人类专家差距显著。",
-      "change_zh": "常见多模态评测将文本仅作为任务指令，图文语义互动浅；该工作转向深度交错的图文语境，把线索分散在文本与图像序列中，要求模型跨模态整合证据还原事实，并按逻辑、时间、空间关联系统刻画这种能力。",
-      "why_it_matters": "为多模态大模型线提供诊断工具，揭示模型整合分散图文证据的短板；空间关联子域触及空间推理。指令与观测交错整合正是VLN grounding核心，对该线有间接参考价值，但论文未涉及导航或UAV实验。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "instruction",
-        "mllm"
-      ],
-      "added_at": "2026-09-03T01:55:39Z"
-    },
-    {
-      "id": "2609.02359",
-      "arxiv_id": "2609.02359",
-      "title": "TempoGround: State-Aware Streaming Visual Grounding with Vision-Language Models",
-      "authors": [
-        "Leqian Ding",
-        "Junning Qiu",
-        "Manwen Yang",
-        "Yu Guo",
-        "Fei Wang"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02359",
-      "pdf_url": "https://arxiv.org/pdf/2609.02359",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "空间智能"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "TempoGround是面向流式输入的VLM视觉定位框架，通过状态感知的跨帧对应与课程预测，依次完成实例关联、物体进出状态判断、2D框解码与相机系3D提升，并以可验证强化学习奖励优化定位一致性与身份保持。",
-      "change_zh": "常见视觉定位多为单帧或离线视频范式，本文转向流式在线定位，显式建模物体进出视野状态，用课程机制串联跨帧关联、状态预测、2D解码与3D提升，并以可验证强化奖励替代纯token级监督，直接优化几何与时序一致性。",
-      "why_it_matters": "流式开放词汇定位是UAV主动目标搜索与ObjectNav实例导航的核心感知前端，其跨帧身份保持与相机系3D输出可直接支撑搜救/侦察中持久目标锁定与接近决策；可验证奖励强化也为具身VLM的空间监督提供了可迁移训练范式。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "benchmark",
-        "localization",
-        "vlm"
-      ],
-      "added_at": "2026-09-03T01:55:39Z"
-    },
-    {
-      "id": "2609.02886",
-      "arxiv_id": "2609.02886",
-      "title": "SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models",
-      "authors": [
-        "Junchao Huang",
-        "Guian Fang",
-        "Shengju Qian",
-        "Xianghao Kong",
-        "Zhuoran Zhao",
-        "Wei Huang",
-        "Yihua Du",
-        "Zixin Zhang",
-        "Justin Cui",
-        "Yuchao Gu",
-        "Yukang Chen",
-        "Xinting Hu",
-        "Tianyu He",
-        "Shaoshuai Shi",
-        "Zhuotao Tian",
-        "Xin Wang",
-        "Mike Zheng Shou",
-        "Li Jiang"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02886",
-      "pdf_url": "https://arxiv.org/pdf/2609.02886",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "SolarWM构建全开源交互式视频世界模型基座：数据引擎将10个数据集的143万段视频统一为含相机几何与标注的帧对齐契约，在Wan2.2、LTX-2.5等三类骨干上原生适配训练5B-33B因果模型，经三阶段训练后可实现分钟到小时级的实时长时程推演。",
-      "change_zh": "常见路线多为单一骨干、私有数据混训，长时程能力受限且难复现。SolarWM把数据整理与混合构造解耦，用骨干原生适配让异构视频生成器共享统一相机条件与训练接口，仅用5秒片段训练即获得分钟至小时级实时推演，并全量开源数据、流程与权重。",
-      "why_it_matters": "对UAV主动目标搜索与ObjectNav，带相机条件的交互式世界模型有望充当可扩展仿真器，低成本生成长时程、带动作反馈的训练数据并支撑基于模型的规划；其开放权重与统一数据流程也降低了具身导航利用视频先验的门槛。不过摘要未在导航任务上直接验证。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "geometry",
-        "world model"
-      ],
-      "added_at": "2026-09-03T19:39:47Z"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -15072,96 +14804,6 @@
         "exploration"
       ],
       "added_at": "2026-09-04T05:32:23Z"
-    },
-    {
-      "id": "2609.02798",
-      "arxiv_id": "2609.02798",
-      "title": "AutoCompass: Accurate Visual Localization on Public Maps by Learning from Weak Labels",
-      "authors": [
-        "Javier Tirado-Garín",
-        "Alan Savio Paul",
-        "Shuai Chen",
-        "Axel Barroso-Laguna",
-        "Tommaso Cavallari",
-        "Daniyar Turmukhambetov",
-        "Victor Adrian Prisacariu",
-        "Eric Brachmann"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02798",
-      "pdf_url": "https://arxiv.org/pdf/2609.02798",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "AutoCompass用带噪声GPS弱标签训练神经地图匹配器，使模型自动学出精确朝向，并以GPS容忍区域和SLAM/SfM相对位姿增强监督，在驾驶与第一人称基准上优于强标签方案。",
-      "change_zh": "常规路线直接用带噪声的绝对位姿强标签监督地图匹配网络；本文反其道：只以原始GPS作弱标签，模型自动从地图对齐中学出精确朝向，点监督放宽为容忍区域，并借SLAM/SfM相对位姿补充几何一致信号。",
-      "why_it_matters": "对状态估计与控制线有直接价值：降低对高精度位姿标注的依赖，让大规模地理参考图像可直接用于训练地图级视觉定位，服务户外机器人与无人机的低成本定位。对UAV搜索与ObjectNav仅为间接支撑。",
-      "relevance_rating": 6,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 18,
-      "keywords": [
-        "benchmark",
-        "localization",
-        "slam"
-      ],
-      "added_at": "2026-09-03T19:39:47Z"
-    },
-    {
-      "id": "2609.02786",
-      "arxiv_id": "2609.02786",
-      "title": "SafeEvolve: Harness-Policy Co-Evolution from Agent Experience for Safety Alignment",
-      "authors": [
-        "Qinghua Mao",
-        "Wanying Qu",
-        "Dadi Guo",
-        "Leitao Yuan",
-        "Qingyu Liu",
-        "Yu Li",
-        "Guanxu Chen",
-        "Yanwei Fu",
-        "Xi Lin",
-        "Xia Hu",
-        "Dongrui Liu"
-      ],
-      "published": "2026-09-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.02786",
-      "pdf_url": "https://arxiv.org/pdf/2609.02786",
-      "code_url": "",
-      "categories": [
-        "cs.AI",
-        "cs.CR"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "SafeEvolve提出智能体安全自进化对齐框架，以轨迹安全经验同时更新安全提示与分层技能套件并做两阶段SFT-RL优化，协同进化后AgentDojo攻击成功率降3倍且效用微升。",
-      "change_zh": "常见路线要么只改外部套件（安全提示、护栏）要么只做策略优化，二者割裂；本文把运行时轨迹安全经验闭环转化为可审计可回滚的组件级套件更新与SFT-RL策略增强，使套件演化与策略内化安全互相促进。",
-      "why_it_matters": "对多模态大模型与智能体线，它给出把多步执行风险转化为可复用安全资产并内化到策略的系统方法；对UAV目标搜索、ObjectNav等具身智能体，其安全执行与轨迹经验沉淀机制有借鉴意义，但摘要未显示与导航具身的直接实验关联。",
-      "relevance_rating": 6,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 18,
-      "keywords": [
-        "agentic",
-        "benchmark",
-        "exploration"
-      ],
-      "added_at": "2026-09-03T19:39:47Z"
     },
     {
       "id": "2609.25741",
