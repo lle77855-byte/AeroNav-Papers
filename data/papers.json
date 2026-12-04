@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:00:30.932418+00:00",
+  "updated_at": "2026-12-04T19:47:35.586856+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -15140,6 +15140,256 @@
         "multimodal large language model"
       ],
       "added_at": "2026-12-04T05:00:27.931513+00:00"
+    },
+    {
+      "id": "2612.06258",
+      "arxiv_id": "2612.06258",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "authors": [
+        "Sara Rosenthal",
+        "Siva Sankalp Patel",
+        "Kshitij Fadnis",
+        "Sadhana Kumaravel",
+        "Danish Contractor"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06258",
+      "pdf_url": "https://arxiv.org/pdf/2612.06258",
+      "code_url": "https://github.com/IBM/PLAIDEval",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN",
+        "地面 VLN"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs).",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "evaluation",
+        "instruction",
+        "instruction following"
+      ],
+      "added_at": "2026-12-04T19:47:16.943119+00:00"
+    },
+    {
+      "id": "2612.06219",
+      "arxiv_id": "2612.06219",
+      "title": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
+      "authors": [
+        "Krrish Jain",
+        "Muyang Yan",
+        "Steven Brewer",
+        "Wenshan Wang",
+        "Seungchan Kim",
+        "Sebastian Scherer"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06219",
+      "pdf_url": "https://arxiv.org/pdf/2612.06219",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "UAV 目标搜索",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：After a large-scale disaster such as an earthquake or fire, responders must locate survivors across areas that are too dangerous to search directly or too large to search quickly.",
+      "why_it_matters": "与具身基准与评测、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "target search"
+      ],
+      "added_at": "2026-12-04T19:47:20.059795+00:00"
+    },
+    {
+      "id": "2612.06188",
+      "arxiv_id": "2612.06188",
+      "title": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+      "authors": [
+        "Michele Bolognini",
+        "Danilo Saccani",
+        "Fabrizio Cirillo",
+        "Lorenzo Fagiano"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06188",
+      "pdf_url": "https://arxiv.org/pdf/2612.06188",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.MA",
+        "eess.SY"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Systems of tethered multicopters are multi-copter drones connected one to the other by an electric tether providing energy and communication.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "drone",
+        "model predictive control"
+      ],
+      "added_at": "2026-12-04T19:47:23.193523+00:00"
+    },
+    {
+      "id": "2612.06285",
+      "arxiv_id": "2612.06285",
+      "title": "FireAnt: Efficient on-device agentic phone control",
+      "authors": [
+        "Amir Jalalirad",
+        "Tribhuvanesh Orekondy",
+        "Aleix Torres-Camps",
+        "Alex Batlle Casellas",
+        "Aleksandr Ermolov",
+        "Arnau Padres Masdemont",
+        "Motasem Alfarra",
+        "Dharmesh Tailor",
+        "Corrado Rainone",
+        "Davide Belli",
+        "Suparna S Nair",
+        "Christos Louizos",
+        "Jordi Ros-Giralt",
+        "Ork de Rooij",
+        "Arash Behboodi",
+        "Bence Major"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06285",
+      "pdf_url": "https://arxiv.org/pdf/2612.06285",
+      "code_url": "",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FireAnt: Efficient on-device agentic phone control。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first application, driven th",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "deployment"
+      ],
+      "added_at": "2026-12-04T19:47:26.318403+00:00"
+    },
+    {
+      "id": "2612.06322",
+      "arxiv_id": "2612.06322",
+      "title": "Agentic Geometric Perception",
+      "authors": [
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen",
+        "Valts Blukis",
+        "Chiao-An Yang",
+        "Sifei Liu",
+        "Stan Birchfield",
+        "Jan Kautz",
+        "Seungryong Kim",
+        "Yu-Chiang Frank Wang",
+        "Min-Hung Chen"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06322",
+      "pdf_url": "https://arxiv.org/pdf/2612.06322",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Agentic Geometric Perception。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-04T19:47:29.474280+00:00"
+    },
+    {
+      "id": "2612.06312",
+      "arxiv_id": "2612.06312",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "authors": [
+        "Jerry Xiong",
+        "Ying Shen",
+        "Ismini Lourentzou"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06312",
+      "pdf_url": "https://arxiv.org/pdf/2612.06312",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "世界模型",
+        "空间智能"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments.",
+      "why_it_matters": "与世界模型、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-04T19:47:32.585762+00:00"
     },
     {
       "id": "2612.04110",
@@ -50954,215 +51204,55 @@
   ],
   "briefing": {
     "text": "",
-    "added": 26,
-    "at": "2026-12-04T05:00:30.932436+00:00",
+    "added": 6,
+    "at": "2026-12-04T19:47:35.586877+00:00",
     "new": [
       {
-        "t": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
-        "u": "https://arxiv.org/abs/2612.04919",
+        "t": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+        "u": "https://arxiv.org/abs/2612.06258",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/HFTshoon/post-grasp-retrieval.git"
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/IBM/PLAIDEval"
       },
       {
-        "t": "SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation",
-        "u": "https://arxiv.org/abs/2612.04911",
+        "t": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
+        "u": "https://arxiv.org/abs/2612.06219",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence",
-        "u": "https://arxiv.org/abs/2612.06016",
+        "t": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
+        "u": "https://arxiv.org/abs/2612.06188",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：Reason the Scene, Reconstruct the Space, Render the Unseen: TinkerCube for Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning",
-        "u": "https://arxiv.org/abs/2612.05579",
+        "t": "FireAnt: Efficient on-device agentic phone control",
+        "u": "https://arxiv.org/abs/2612.06285",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FireAnt: Efficient on-device agentic phone control。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision",
-        "u": "https://arxiv.org/abs/2612.05193",
+        "t": "Agentic Geometric Perception",
+        "u": "https://arxiv.org/abs/2612.06322",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Agentic Geometric Perception。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-        "u": "https://arxiv.org/abs/2612.06015",
+        "t": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "u": "https://arxiv.org/abs/2612.06312",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-        "u": "https://arxiv.org/abs/2612.05396",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：WBench-Long: Benchmarking Interactive World Models from Minute to Hour。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning",
-        "u": "https://arxiv.org/abs/2612.05871",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
-        "u": "https://arxiv.org/abs/2612.05977",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.05398",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use",
-        "u": "https://arxiv.org/abs/2612.04995",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas",
-        "u": "https://arxiv.org/abs/2612.05452",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：Photo2Pano: Calibration-Free Cross-Modal Camera Orientation and Field-of-View Estimation by Matching Photographs to Synthetic Panoramas。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving",
-        "u": "https://arxiv.org/abs/2612.05416",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：UniCORN: Unified Vision-Centric 4D Occupancy Forecasting and ReasoNing for Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements",
-        "u": "https://arxiv.org/abs/2612.04581",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Exploration through Splicing",
-        "u": "https://arxiv.org/abs/2612.06076",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、状态估计与控制，主要研究问题可概括为：Exploration through Splicing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
-        "u": "https://arxiv.org/abs/2612.05833",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、规划智能体，主要研究问题可概括为：ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-        "u": "https://arxiv.org/abs/2612.05699",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：What Transfers to Action: Linking VLM Capabilities to VLA Performance。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams",
-        "u": "https://arxiv.org/abs/2612.04948",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
-        "u": "https://arxiv.org/abs/2612.05187",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation",
-        "u": "https://arxiv.org/abs/2612.06124",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：PlanSimArt: Image-Grounded Structural Planning with a Multimodal Large Language Model for Simulation-Ready Articulated Asset Generation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
-        "u": "https://arxiv.org/abs/2612.06109",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
-        "u": "https://arxiv.org/abs/2612.06007",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-        "u": "https://arxiv.org/abs/2612.06141",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery",
-        "u": "https://arxiv.org/abs/2612.06134",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models",
-        "u": "https://arxiv.org/abs/2612.05381",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
-        "u": "https://arxiv.org/abs/2612.05939",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
