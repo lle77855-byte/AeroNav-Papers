@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T19:47:35.586856+00:00",
+  "updated_at": "2026-12-05T01:28:22.064796+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -5067,48 +5067,6 @@
         "world model"
       ],
       "added_at": "2026-09-09T09:43:38.581816+00:00"
-    },
-    {
-      "id": "2609.06251",
-      "arxiv_id": "2609.06251",
-      "title": "MobileVLA-R1 2.0: RL-Enhanced Reasoning for Mobile Robot Control",
-      "authors": [
-        "Ting Huang",
-        "Yue Huang",
-        "Zeyu Zhang",
-        "Shuicheng Yan",
-        "Hao Tang"
-      ],
-      "published": "2026-09-05",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06251",
-      "pdf_url": "https://arxiv.org/pdf/2609.06251",
-      "code_url": "",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该文以监督CoT对齐与RL训练VLA完成多粒度具身推理，用条件化解码器输出任务级动作交机体控制器执行，在VLN-CE、四足控制与Go2/G1真机任务上优于强基线。",
-      "change_zh": "该文改变主流VLA隐式推理或整体动作预测的做法：用监督CoT对齐加RL显式提升推理到动作一致性，并以条件化解码器把任务级动作生成与机体专属执行解耦，实现统一接口下跨机体的长程闭环控制。",
-      "why_it_matters": "其CoT+RL训练与推理-动作解耦设计直接利好地面VLN，为长程指令跟随提供更可靠动作生成；任务级动作与机体执行分离的思路可迁移至UAV目标搜索与ObjectNav跨平台部署，但未在这两类任务上实验。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "deployment",
-        "evaluation",
-        "instruction",
-        "instruction following"
-      ],
-      "added_at": "2026-09-09T09:45:12.685772+00:00"
     },
     {
       "id": "2610.11220",
