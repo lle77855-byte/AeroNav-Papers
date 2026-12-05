@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:28:22.064796+00:00",
+  "updated_at": "2026-12-05T13:00:01.157430+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -15348,6 +15348,36 @@
         "world model"
       ],
       "added_at": "2026-12-04T19:47:32.585762+00:00"
+    },
+    {
+      "id": "2612.05774",
+      "arxiv_id": "2612.05774",
+      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+      "authors": [
+        "Hernan Huwyler"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.05774",
+      "pdf_url": "https://arxiv.org/pdf/2612.05774",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Before the next AI agent acts, name the person who can stop it.",
+      "why_it_matters": "与多模态大模型与智能体、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "deployment"
+      ],
+      "added_at": "2026-12-05T12:59:58.156558+00:00"
     },
     {
       "id": "2612.04110",
@@ -51162,55 +51192,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 6,
-    "at": "2026-12-04T19:47:35.586877+00:00",
+    "added": 1,
+    "at": "2026-12-05T13:00:01.157453+00:00",
     "new": [
       {
-        "t": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
-        "u": "https://arxiv.org/abs/2612.06258",
+        "t": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+        "u": "https://arxiv.org/abs/2612.05774",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/IBM/PLAIDEval"
-      },
-      {
-        "t": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
-        "u": "https://arxiv.org/abs/2612.06219",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles",
-        "u": "https://arxiv.org/abs/2612.06188",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Autonomous navigation of interconnected tethered drones in a partially known environment with obstacles。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FireAnt: Efficient on-device agentic phone control",
-        "u": "https://arxiv.org/abs/2612.06285",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FireAnt: Efficient on-device agentic phone control。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Agentic Geometric Perception",
-        "u": "https://arxiv.org/abs/2612.06322",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Agentic Geometric Perception。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-        "u": "https://arxiv.org/abs/2612.06312",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
