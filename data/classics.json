@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:38:16.721040+00:00",
+  "updated_at": "2026-12-06T18:32:38.592885+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -24900,6 +24900,34 @@
       "added_at": "2026-12-05T18:38:16.721040+00:00"
     },
     {
+      "id": "https://openalex.org/W3119689140",
+      "arxiv_id": "",
+      "title": "Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making",
+      "authors": [
+        "Han Liu",
+        "Vivian W.-M. Lai",
+        "Chenhao Tan"
+      ],
+      "published": "2021",
+      "source": "OpenAlex",
+      "venue": "Proceedings of the ACM on Human-Computer Interaction",
+      "citation_count": 201,
+      "url": "https://doi.org/10.1145/3479552",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3479552",
+      "code_url": "",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Although AI holds promise for improving human decision making in societally critical domains, it remains an open question how human-AI teams can reliably outperform AI alone and human alone in challenging prediction task",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
       "id": "2511.20857",
       "arxiv_id": "2511.20857",
       "title": "Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory",
@@ -25948,6 +25976,75 @@
       "added_at": "2026-12-05T18:38:16.721040+00:00"
     },
     {
+      "id": "https://openalex.org/W4415796467",
+      "arxiv_id": "",
+      "title": "Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models",
+      "authors": [
+        "Wenshan Wu",
+        "Shaoguang Mao",
+        "Yadong Zhang",
+        "Yan Xia",
+        "Li Dong",
+        "Lei Cui",
+        "Furu Wei"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 184,
+      "url": "https://doi.org/10.52202/079017-2866",
+      "pdf_url": "",
+      "code_url": "",
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large language models (LLMs) have exhibited impressive performance in language comprehension and various reasoning tasks.",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "mllm",
+        "multimodal large language model",
+        "spatial reasoning"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W3168575721",
+      "arxiv_id": "",
+      "title": "DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact",
+      "authors": [
+        "Yifei Li",
+        "Tao Du",
+        "Kui Wu",
+        "Jie Xu",
+        "Wojciech Matusik"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "ACM Transactions on Graphics",
+      "citation_count": 184,
+      "url": "https://doi.org/10.1145/3527660",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3527660",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Cloth simulation has wide applications in computer animation, garment design, and robot-assisted dressing.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
       "id": "https://openalex.org/W4220980990",
       "arxiv_id": "",
       "title": "Ultracompact meta-imagers for arbitrary all-optical convolution",
@@ -26008,6 +26105,422 @@
       "added_at": "2026-10-29T16:36:39.516171+00:00"
     },
     {
+      "id": "2309.10309",
+      "arxiv_id": "2309.10309",
+      "title": "Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill",
+      "authors": [
+        "Wenzhe Cai",
+        "Siyuan Huang",
+        "Guangran Cheng",
+        "Yuxing Long",
+        "Peng Gao",
+        "Changyin Sun",
+        "Hao Dong"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+      "citation_count": 183,
+      "url": "https://arxiv.org/abs/2309.10309",
+      "pdf_url": "https://arxiv.org/pdf/2309.10309",
+      "code_url": "",
+      "topics": [
+        "ObjectNav 目标搜索",
+        "地面 VLN",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（Proceedings - IEEE International Conference on Robotics and Automation/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦ObjectNav 目标搜索、地面 VLN，主要研究问题可概括为：Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Zero-shot object navigation is a challenging task for home-assistance robots.",
+      "why_it_matters": "与ObjectNav 目标搜索、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "object navigation",
+        "waypoint"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2404.05695",
+      "arxiv_id": "2404.05695",
+      "title": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer",
+      "authors": [
+        "Xinyang Gu",
+        "Yen‐Jen Wang",
+        "Jianyu Chen"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "arXiv",
+      "citation_count": 183,
+      "url": "https://arxiv.org/abs/2404.05695",
+      "pdf_url": "https://arxiv.org/pdf/2404.05695",
+      "code_url": "",
+      "topics": [
+        "真机与 Sim2Real"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Humanoid-Gym is an easy-to-use reinforcement learning (RL) framework based on Nvidia Isaac Gym, designed to train locomotion skills for humanoid robots, emphasizing zero-shot transfer from simulation to the real-world en",
+      "why_it_matters": "与真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "sim2real"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2211.00458",
+      "arxiv_id": "2211.00458",
+      "title": "CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion",
+      "authors": [
+        "Guillaume Bellegarda",
+        "Auke Jan Ijspeert"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Robotics and Automation Letters",
+      "citation_count": 183,
+      "url": "https://arxiv.org/abs/2211.00458",
+      "pdf_url": "https://arxiv.org/pdf/2211.00458",
+      "code_url": "",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Robotics and Automation Letters），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In this letter, we present a method for integrating central pattern generators (CPGs), i.e.",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2411.17735",
+      "arxiv_id": "2411.17735",
+      "title": "3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning",
+      "authors": [
+        "Yuncong Yang",
+        "Han Yang",
+        "Jiachen Zhou",
+        "Peihao Chen",
+        "Hongxin Zhang",
+        "Yilun Du",
+        "Chuang Gan"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 181,
+      "url": "https://arxiv.org/abs/2411.17735",
+      "pdf_url": "https://arxiv.org/pdf/2411.17735",
+      "code_url": "",
+      "topics": [
+        "空间智能",
+        "主动感知与重建",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空间智能、主动感知与重建，主要研究问题可概括为：3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Constructing compact and informative 3D scene representations is essential for effective embodied exploration and reasoning, especially in complex environments over extended periods.",
+      "why_it_matters": "与空间智能、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "exploration",
+        "spatial understanding"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2311.11016",
+      "arxiv_id": "2311.11016",
+      "title": "SNI-SLAM: Semantic Neural Implicit SLAM",
+      "authors": [
+        "Siting Zhu",
+        "Guangming Wang",
+        "Hermann Blum",
+        "Jiuming Liu",
+        "Liang Song",
+        "Marc Pollefeys",
+        "Hesheng Wang"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 181,
+      "url": "https://arxiv.org/abs/2311.11016",
+      "pdf_url": "https://arxiv.org/pdf/2311.11016",
+      "code_url": "https://github.com/IRMVLab/SNI-SLAM",
+      "topics": [
+        "状态估计与控制",
+        "空间智能"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：SNI-SLAM: Semantic Neural Implicit SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We propose SNI-SLAM, a semantic SLAM system utilizing neural implicit representation, that simultaneously performs accurate semantic mapping, high-quality surface reconstruction, and robust camera tracking.",
+      "why_it_matters": "与状态估计与控制、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "geometry",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2108.13184",
+      "arxiv_id": "2108.13184",
+      "title": "Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay",
+      "authors": [
+        "Yuanjian Li",
+        "A.H. Aghvami",
+        "Daoyi Dong"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Transactions on Wireless Communications",
+      "citation_count": 179,
+      "url": "https://arxiv.org/abs/2108.13184",
+      "pdf_url": "https://arxiv.org/pdf/2108.13184",
+      "code_url": "",
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In cellular-connected unmanned aerial vehicle (UAV) network, a minimization problem on the weighted sum of time cost and expected outage duration is considered.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "uav"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2410.13232",
+      "arxiv_id": "2410.13232",
+      "title": "Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation",
+      "authors": [
+        "Hyungjoo Chae",
+        "Kim, Namyoung",
+        "Kai Tzu-iunn Ong",
+        "Minju Gwak",
+        "Song, Gwanwoo",
+        "Kim, Jihoon",
+        "Sunghwan Kim",
+        "Dongha Lee",
+        "Jinyoung Yeo"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 179,
+      "url": "https://arxiv.org/abs/2410.13232",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a00548031e4647b13042c97c922fadf1-Paper-Conference.pdf",
+      "code_url": "",
+      "topics": [
+        "世界模型"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦世界模型，主要研究问题可概括为：Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large language models (LLMs) have recently gained much attention in building autonomous agents.",
+      "why_it_matters": "与世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "world model"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2406.01967",
+      "arxiv_id": "2406.01967",
+      "title": "DrEureka: Language Model Guided Sim-To-Real Transfer",
+      "authors": [
+        "Yecheng Jason Ma",
+        "William Liang",
+        "Hung-Ju Wang",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Osbert Bastani",
+        "Dinesh Jayaraman"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "Robotics: Science and Systems",
+      "citation_count": 179,
+      "url": "https://arxiv.org/abs/2406.01967",
+      "pdf_url": "https://arxiv.org/pdf/2406.01967",
+      "code_url": "",
+      "topics": [
+        "真机与 Sim2Real"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：DrEureka: Language Model Guided Sim-To-Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Transferring policies learned in simulation to the real world is a promising strategy for acquiring robot skills at scale.",
+      "why_it_matters": "与真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "real world"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2607.08448",
+      "arxiv_id": "2607.08448",
+      "title": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+      "authors": [
+        "Yixian Zhang",
+        "Huanming Zhang",
+        "Feng Gao",
+        "Xiao Li",
+        "Zhihao Liu",
+        "Yi Nie",
+        "Chunyang Zhu",
+        "Jiaxing Qiu",
+        "Yuchen Yan",
+        "Jiyuan Liu",
+        "Zhengru Fang",
+        "Jiaji Rao"
+      ],
+      "published": "2026",
+      "source": "OpenAlex",
+      "venue": "arXiv",
+      "citation_count": 178,
+      "url": "https://arxiv.org/abs/2607.08448",
+      "pdf_url": "https://arxiv.org/pdf/2607.08448",
+      "code_url": "https://github.com/RLinf/RPent",
+      "topics": [
+        "多模态大模型与智能体",
+        "真机与 Sim2Real"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Language-conditioned manipulation requires both precise contact-rich control and robust reasoning over language, scenes, and long horizons.",
+      "why_it_matters": "与多模态大模型与智能体、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "deployment"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2109.08336",
+      "arxiv_id": "2109.08336",
+      "title": "LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition",
+      "authors": [
+        "Kavisha Vidanapathirana",
+        "Milad Ramezani",
+        "Peyman Moghadam",
+        "Sridha Sridharan",
+        "Clinton Fookes"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "Proceedings - IEEE International Conference on Robotics and Automation/Proceedings",
+      "citation_count": 178,
+      "url": "https://arxiv.org/abs/2109.08336",
+      "pdf_url": "https://arxiv.org/pdf/2109.08336",
+      "code_url": "https://github.com/csiro-robotics/LoGG3D-Net",
+      "topics": [
+        "状态估计与控制",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（Proceedings - IEEE International Conference on Robotics and Automation/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Retrieval-based place recognition is an efficient and effective solution for re-localization within a pre-built map, or global data association for Simultaneous Localization and Mapping (SLAM).",
+      "why_it_matters": "与状态估计与控制、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "localization",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2404.00210",
+      "arxiv_id": "2404.00210",
+      "title": "VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models",
+      "authors": [
+        "Daeun Song",
+        "Jing Liang",
+        "Amirreza Payandeh",
+        "Amir Hossain Raj",
+        "Xuesu Xiao",
+        "Dinesh Manocha"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Robotics and Automation Letters",
+      "citation_count": 177,
+      "url": "https://arxiv.org/abs/2404.00210",
+      "pdf_url": "https://arxiv.org/pdf/2404.00210",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Robotics and Automation Letters），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We propose VLM-Social-Nav, a novel Vision-Language Model (VLM) based navigation approach to compute a robot's motion in human-centered environments.",
+      "why_it_matters": "与多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "vlm"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4417348363",
+      "arxiv_id": "",
+      "title": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
+      "authors": [
+        "Yantai Yang",
+        "Yuhao Wang",
+        "Zichen Wen",
+        "Zhongwei Luo",
+        "Chang Zou",
+        "Zhipeng Zhang",
+        "Chuan Wen",
+        "Linfeng Zhang"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 177,
+      "url": "https://doi.org/10.52202/085713-1365",
+      "pdf_url": "",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-Language-Action (VLA) models, particularly diffusion-based architectures, demonstrate transformative potential for embodied intelligence but are severely hampered by high computational and memory demands stemming ",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
       "id": "2403.15852",
       "arxiv_id": "2403.15852",
       "title": "SOEN-101: Code Generation by Emulating Software Process Models Using Large Language Model Agents",
@@ -26040,6 +26553,77 @@
       "added_at": "2026-11-16T20:00:52.028427+00:00"
     },
     {
+      "id": "https://openalex.org/W7133235210",
+      "arxiv_id": "",
+      "title": "Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation",
+      "authors": [
+        "Peihao Chen",
+        "Dongyu Ji",
+        "Kunyang Lin",
+        "Runhao Zeng",
+        "Thomas H. Li",
+        "Mingkui Tan",
+        "Chuang Gan"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 176,
+      "url": "https://doi.org/10.52202/068431-2764",
+      "pdf_url": "",
+      "code_url": "https://github.com/PeihaoChen/WS-MGMap",
+      "topics": [
+        "空域 VLN",
+        "地面 VLN"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We address a practical yet challenging problem of training robot agents to navigate in an environment following a path described by some language instructions.",
+      "why_it_matters": "与空域 VLN、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "waypoint"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4415795430",
+      "arxiv_id": "",
+      "title": "AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents",
+      "authors": [
+        "Yao Fu",
+        "Dong-Ki Kim",
+        "Jaekyeom Kim",
+        "Sungryull Sohn",
+        "Lajanugen Logeswaran",
+        "Kyunghoon Bae",
+        "Honglak Lee"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 176,
+      "url": "https://doi.org/10.52202/079017-3811",
+      "pdf_url": "",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Recent advances in large language models (LLMs) have empowered AI agents capable of performing various sequential decision-making tasks.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
       "id": "2310.10445",
       "arxiv_id": "2310.10445",
       "title": "MechGPT, a Language-Based Strategy for Mechanics and Materials Modeling That Connects Knowledge Across Scales, Disciplines, and Modalities",
@@ -26064,6 +26648,218 @@
       "keywords": [],
       "is_classic": true,
       "added_at": "2026-10-18T13:47:17.227851+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4402354030",
+      "arxiv_id": "",
+      "title": "GOAT: GO to Any Thing",
+      "authors": [
+        "Matthew Chang",
+        "Théophile Gervet",
+        "Mukul Khanna",
+        "Sriram Yenamandra",
+        "Dhruv Shah",
+        "So Min",
+        "Kavit Shah",
+        "Chris Paxton",
+        "Saurabh Gupta",
+        "Dhruv Batra",
+        "Roozbeh Mottaghi",
+        "Jitendra Malik"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "Robotics: Science and Systems",
+      "citation_count": 175,
+      "url": "https://doi.org/10.15607/rss.2024.xx.073",
+      "pdf_url": "https://doi.org/10.15607/rss.2024.xx.073",
+      "code_url": "",
+      "topics": [
+        "真机与 Sim2Real",
+        "主动感知与重建"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：GOAT: GO to Any Thing。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In deployment scenarios such as homes and warehouses, mobile robots are expected to autonomously navigate for extended periods, seamlessly executing tasks articulated in terms that are intuitively understandable by human",
+      "why_it_matters": "与真机与 Sim2Real、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "exploration"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2405.16544",
+      "arxiv_id": "2405.16544",
+      "title": "Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians",
+      "authors": [
+        "Erik Sandström",
+        "Gan‐Lin Zhang",
+        "Keisuke Tateno",
+        "Michael Oechsle",
+        "Michael Niemeyer",
+        "Youmin Zhang",
+        "Manthan Patel",
+        "Luc Van Gool",
+        "Martin R. Oswald",
+        "Federico Tombari"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "citation_count": 175,
+      "url": "https://arxiv.org/abs/2405.16544",
+      "pdf_url": "https://arxiv.org/pdf/2405.16544",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制"
+      ],
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：3D Gaussian Splatting offers a compact, efficient approach to RGB-only dense SLAM by providing high-quality map rendering with a dense, optimized 3D Gaussian map.",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2104.05859",
+      "arxiv_id": "2104.05859",
+      "title": "Rapid Exploration for Open-World Navigation with Latent Goal Models",
+      "authors": [
+        "Dhruv Shah",
+        "Benjamin Eysenbach",
+        "Gregory Kahn",
+        "Nicholas Rhinehart",
+        "Sergey Levine"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "Conference on Robot Learning",
+      "citation_count": 173,
+      "url": "https://arxiv.org/abs/2104.05859",
+      "pdf_url": "https://proceedings.mlr.press/v164/shah22a/shah22a.pdf",
+      "code_url": "",
+      "topics": [
+        "主动感知与重建"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（Conference on Robot Learning），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦主动感知与重建，主要研究问题可概括为：Rapid Exploration for Open-World Navigation with Latent Goal Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We describe a robotic learning system for autonomous exploration and navigation in diverse, open-world environments.",
+      "why_it_matters": "与主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4312980360",
+      "arxiv_id": "",
+      "title": "Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey",
+      "authors": [
+        "Gaurav Kumar Pandey",
+        "Devendra Singh Gurjar",
+        "Ha H. Nguyen",
+        "Suneel Yadav"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Access",
+      "citation_count": 172,
+      "url": "https://doi.org/10.1109/access.2022.3215975",
+      "pdf_url": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09925214.pdf",
+      "code_url": "",
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Unmanned aerial vehicles (UAVs) have been instrumental in enabling many new applications and services, including military and rescue operations, aerial surveillance, civilian applications, precision farming, as well as p",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "uav"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4414079055",
+      "arxiv_id": "",
+      "title": "Demonstrating MuJoCo Playground",
+      "authors": [
+        "Kevin Zakka",
+        "Baruch Tabanpour",
+        "Qiayuan Liao",
+        "Mustafa Haiderbhai",
+        "Samuel Holt",
+        "Jing Yuan Luo",
+        "Arthur Allshire",
+        "Erik Frey",
+        "Koushil Sreenath",
+        "Lüder A. Kahrs",
+        "Carmelo Sferrazza",
+        "Yuval Tassa"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "Robotics: Science and Systems",
+      "citation_count": 172,
+      "url": "https://doi.org/10.15607/rss.2025.xxi.020",
+      "pdf_url": "https://doi.org/10.15607/rss.2025.xxi.020",
+      "code_url": "",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：Demonstrating MuJoCo Playground。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We introduce MuJoCo Playground, a fully open-source framework for robot learning built with MJX, with the express goal of streamlining simulation, training, and sim-to-real transfer onto robots.",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2203.15685",
+      "arxiv_id": "2203.15685",
+      "title": "Envedit: Environment Editing for Vision-and-Language Navigation",
+      "authors": [
+        "Jialu Li",
+        "Hao Xuan Tan",
+        "Mohit Bansal"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 171,
+      "url": "https://arxiv.org/abs/2203.15685",
+      "pdf_url": "https://arxiv.org/pdf/2203.15685",
+      "code_url": "https://github.com/jialuli-luka/EnvEdit",
+      "topics": [
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：Envedit: Environment Editing for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In Vision-and-Language Navigation (VLN), an agent needs to navigate through the environment based on nat-ural language instructions.",
+      "why_it_matters": "与空域 VLN、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "leaderboard"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
     },
     {
       "id": "https://openalex.org/W4206841593",
@@ -26133,6 +26929,144 @@
       "added_at": "2026-09-06T08:54:19.521116+00:00"
     },
     {
+      "id": "https://openalex.org/W4226398874",
+      "arxiv_id": "",
+      "title": "A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment",
+      "authors": [
+        "Cong Pu",
+        "Andrew Wall",
+        "Kim‐Kwang Raymond Choo",
+        "Imtiaz Ahmed",
+        "Sunho Lim"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Internet of Things Journal",
+      "citation_count": 170,
+      "url": "https://doi.org/10.1109/jiot.2022.3163367",
+      "pdf_url": "",
+      "code_url": "",
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：With accelerated advances in various technologies, drones, better known as unmanned aerial vehicles (UAVs), are increasingly commonplace and consequently have a more pronounced impact on society.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "drone",
+        "uav"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4399177289",
+      "arxiv_id": "",
+      "title": "SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments",
+      "authors": [
+        "Abhinav Rajvanshi",
+        "Karan Sikka",
+        "Xiao Lin",
+        "Bhoram Lee",
+        "Han-Pang Chiu",
+        "Alvaro Velasquez"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "Proceedings of the International Conference on Automated Planning and Scheduling",
+      "citation_count": 169,
+      "url": "https://doi.org/10.1609/icaps.v34i1.31506",
+      "pdf_url": "https://ojs.aaai.org/index.php/ICAPS/article/download/31506/33666",
+      "code_url": "",
+      "topics": [
+        "空域 VLN",
+        "ObjectNav 目标搜索",
+        "空间智能"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、ObjectNav 目标搜索，主要研究问题可概括为：SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Semantic reasoning and dynamic planning capabilities are crucial for an autonomous agent to perform complex navigation tasks in unknown environments.",
+      "why_it_matters": "与空域 VLN、ObjectNav 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "instruction",
+        "object navigation"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2403.08605",
+      "arxiv_id": "2403.08605",
+      "title": "Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation",
+      "authors": [
+        "Daniel Honerkamp",
+        "Martin Büchner",
+        "Fabien Despinoy",
+        "Tim Welschehold",
+        "Abhinav Valada"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Robotics and Automation Letters",
+      "citation_count": 169,
+      "url": "https://arxiv.org/abs/2403.08605",
+      "pdf_url": "https://arxiv.org/pdf/2403.08605",
+      "code_url": "",
+      "topics": [
+        "UAV 目标搜索",
+        "真机与 Sim2Real"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Robotics and Automation Letters），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、真机与 Sim2Real，主要研究问题可概括为：Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：To fully leverage the capabilities of mobile manipulation robots, it is imperative that they are able to autonomously execute long-horizon tasks in large unexplored environments.",
+      "why_it_matters": "与UAV 目标搜索、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "active search",
+        "real world"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4206286792",
+      "arxiv_id": "",
+      "title": "A Survey of Human Gait-Based Artificial Intelligence Applications",
+      "authors": [
+        "Elsa Harris",
+        "I‐Hung Khoo",
+        "Emel Demircan"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "Frontiers in Robotics and AI",
+      "citation_count": 169,
+      "url": "https://doi.org/10.3389/frobt.2021.749274",
+      "pdf_url": "https://www.frontiersin.org/articles/10.3389/frobt.2021.749274/pdf",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：A Survey of Human Gait-Based Artificial Intelligence Applications。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We performed an electronic database search of published works from 2012 to mid-2021 that focus on human gait studies and apply machine learning techniques.",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "localization",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
       "id": "https://openalex.org/W4386920567",
       "arxiv_id": "",
       "title": "Camera, LiDAR, and IMU Based Multi-Sensor Fusion SLAM: A Survey",
@@ -26166,6 +27100,111 @@
       ],
       "is_classic": true,
       "added_at": "2026-10-07T10:08:36.174662+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4391743427",
+      "arxiv_id": "",
+      "title": "Foundations of spatial perception for robotics: Hierarchical representations and real-time systems",
+      "authors": [
+        "Nathan Hughes",
+        "Yun Chang",
+        "Siyi Hu",
+        "Rajat Talak",
+        "Rumaia Abdulhai",
+        "Jared Strader",
+        "Luca Carlone"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "The International Journal of Robotics Research",
+      "citation_count": 168,
+      "url": "https://doi.org/10.1177/02783649241229725",
+      "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/02783649241229725?download=true",
+      "code_url": "https://github.com/MIT-SPARK/Hydra",
+      "topics": [
+        "空间智能",
+        "状态估计与控制"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（The International Journal of Robotics Research），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：Foundations of spatial perception for robotics: Hierarchical representations and real-time systems。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：3D spatial perception is the problem of building and maintaining an actionable and persistent representation of the environment in real-time using sensor data and prior knowledge.",
+      "why_it_matters": "与空间智能、状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "geometry",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "2401.09101",
+      "arxiv_id": "2401.09101",
+      "title": "PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency",
+      "authors": [
+        "Yue Pan",
+        "Xingguang Zhong",
+        "Louis Wiesmann",
+        "Thorbjörn Posewsky",
+        "Jens Behley",
+        "Cyrill Stachniss"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Transactions on Robotics",
+      "citation_count": 168,
+      "url": "https://arxiv.org/abs/2401.09101",
+      "pdf_url": "https://arxiv.org/pdf/2401.09101",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Accurate and robust localization and mapping are essential components for most autonomous robots.",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "localization",
+        "odometry",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4321458293",
+      "arxiv_id": "",
+      "title": "Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis",
+      "authors": [
+        "Shuran Zheng",
+        "Jinling Wang",
+        "Chris Rizos",
+        "Weidong Ding",
+        "Ahmed El‐Mowafy"
+      ],
+      "published": "2023",
+      "source": "OpenAlex",
+      "venue": "Remote Sensing",
+      "citation_count": 168,
+      "url": "https://doi.org/10.3390/rs15041156",
+      "pdf_url": "https://www.mdpi.com/2072-4292/15/4/1156/pdf?version=1676942717",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The Simultaneous Localization and Mapping (SLAM) technique has achieved astonishing progress over the last few decades and has generated considerable interest in the autonomous driving community.",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "localization",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2026-12-06T18:32:38.592885+00:00"
     },
     {
       "id": "2303.08778",
@@ -29668,281 +30707,280 @@
       "excluded_at": "2026-10-09"
     }
   },
-  "last_citation_refresh": "2026-12-05T18:38:16.721040+00:00",
   "briefing": {
     "text": "",
     "added": 30,
-    "at": "2026-12-05T18:38:16.721040+00:00",
+    "at": "2026-12-06T18:32:38.592885+00:00",
     "new": [
       {
-        "t": "ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
-        "u": "https://arxiv.org/abs/2506.08052",
+        "t": "Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making",
+        "u": "https://doi.org/10.1145/3479552",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 274
-      },
-      {
-        "t": "AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation",
-        "u": "https://arxiv.org/abs/2410.00371",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：AHA: A Vision-Language-Model for Detecting and Reasoning Over Failures in Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 270
-      },
-      {
-        "t": "Project-based learning in integrated science education: Active teachers’ perceptions and practices",
-        "u": "https://doi.org/10.31129/lumat.9.1.1392",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Project-based learning in integrated science education: Active teachers’ perceptions and practices。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 213
-      },
-      {
-        "t": "Antecedents of News Avoidance: Competing Effects of Political Interest, News Overload, Trust in News Media, and “News Finds Me” Perception",
-        "u": "https://doi.org/10.1080/21670811.2021.1990097",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Antecedents of News Avoidance: Competing Effects of Political Interest, News Overload, Trust in News Media, and “News Finds Me” Perception。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 205
-      },
-      {
-        "t": "AgentSquare: Automatic LLM Agent Search in Modular Design Space",
-        "u": "https://arxiv.org/abs/2410.06153",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：AgentSquare: Automatic LLM Agent Search in Modular Design Space。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/tsinghua-fib-lab/AgentSquare",
-        "cit": 204
-      },
-      {
-        "t": "DeepEyesV2: Toward Agentic Multimodal Model",
-        "u": "https://arxiv.org/abs/2511.05271",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：DeepEyesV2: Toward Agentic Multimodal Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 204
-      },
-      {
-        "t": "Photogrammetry Using UAV-Mounted GNSS RTK: Georeferencing Strategies without GCPs",
-        "u": "https://doi.org/10.3390/rs13071336",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Photogrammetry Using UAV-Mounted GNSS RTK: Georeferencing Strategies without GCPs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 203
-      },
-      {
-        "t": "Processing Body Image on Social Media: Gender Differences in Adolescent Boys’ and Girls’ Agency and Active Coping",
-        "u": "https://doi.org/10.3389/fpsyg.2021.626763",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Processing Body Image on Social Media: Gender Differences in Adolescent Boys’ and Girls’ Agency and Active Coping。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 203
-      },
-      {
-        "t": "GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation",
-        "u": "https://arxiv.org/abs/2404.06609",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：GOAT-Bench: A Benchmark for Multi-Modal Lifelong Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
         "cit": 201
       },
       {
-        "t": "RTG-SLAM: Real-time 3D Reconstruction at Scale using Gaussian Splatting",
-        "u": "https://doi.org/10.1145/3641519.3657455",
+        "t": "Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models",
+        "u": "https://doi.org/10.52202/079017-2866",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：RTG-SLAM: Real-time 3D Reconstruction at Scale using Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 201
-      },
-      {
-        "t": "Decentralized Structural-RNN for Robot Crowd Navigation with Deep Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2011.04820",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Decentralized Structural-RNN for Robot Crowd Navigation with Deep Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 200
-      },
-      {
-        "t": "Mixture-of-Experts Meets Instruction Tuning:A Winning Combination for Large Language Models",
-        "u": "https://arxiv.org/abs/2305.14705",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：Mixture-of-Experts Meets Instruction Tuning:A Winning Combination for Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 200
-      },
-      {
-        "t": "SoundSpaces 2.0: A Simulation Platform for Visual-Acoustic Learning",
-        "u": "https://doi.org/10.52202/068431-0647",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：SoundSpaces 2.0: A Simulation Platform for Visual-Acoustic Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 197
-      },
-      {
-        "t": "LLMs are Good Sign Language Translators",
-        "u": "https://arxiv.org/abs/2404.00925",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：LLMs are Good Sign Language Translators。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 196
-      },
-      {
-        "t": "Automated Creation of Digital Cousins for Robust Policy Learning",
-        "u": "https://arxiv.org/abs/2410.07408",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：Automated Creation of Digital Cousins for Robust Policy Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 196
-      },
-      {
-        "t": "Unmanned Aerial Vehicle Communications for Civil Applications: A Review",
-        "u": "https://doi.org/10.1109/access.2022.3208571",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Unmanned Aerial Vehicle Communications for Civil Applications: A Review。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 195
-      },
-      {
-        "t": "Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer",
-        "u": "https://arxiv.org/abs/2510.03342",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、规划智能体，主要研究问题可概括为：Gemini Robotics 1.5: Pushing the Frontier of Generalist Robots with Advanced Embodied Reasoning, Thinking, and Motion Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 193
-      },
-      {
-        "t": "Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing",
-        "u": "https://doi.org/10.52202/085713-4797",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Reinforcing Spatial Reasoning in Vision-Language Models with Interwoven Thinking and Visual Drawing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 192
-      },
-      {
-        "t": "Social Media Use and Internalizing Symptoms in Clinical and Community Adolescent Samples: A Systematic Review and Meta-Analysis",
-        "u": "https://doi.org/10.1001/jamapediatrics.2024.2078",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Social Media Use and Internalizing Symptoms in Clinical and Community Adolescent Samples: A Systematic Review and Meta-Analysis。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 192
-      },
-      {
-        "t": "DynaVINS: A Visual-Inertial SLAM for Dynamic Environments",
-        "u": "https://arxiv.org/abs/2208.11500",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：DynaVINS: A Visual-Inertial SLAM for Dynamic Environments。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 192
-      },
-      {
-        "t": "Understanding Domain Randomization for Sim-to-real Transfer",
-        "u": "https://arxiv.org/abs/2110.03239",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：Understanding Domain Randomization for Sim-to-real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 190
-      },
-      {
-        "t": "Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation",
-        "u": "https://arxiv.org/abs/2510.11977",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 189
-      },
-      {
-        "t": "Addressing the use of generative AI in academic writing",
-        "u": "https://doi.org/10.1016/j.caeai.2024.100342",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Addressing the use of generative AI in academic writing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 189
-      },
-      {
-        "t": "Navigation with Large Language Models: Semantic Guesswork as a Heuristic for Planning",
-        "u": "https://arxiv.org/abs/2310.10103",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：Navigation with Large Language Models: Semantic Guesswork as a Heuristic for Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 188
-      },
-      {
-        "t": "SG-SLAM: A Real-Time RGB-D Visual SLAM Toward Dynamic Scenes With Semantic and Geometric Information",
-        "u": "https://doi.org/10.1109/tim.2022.3228006",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：SG-SLAM: A Real-Time RGB-D Visual SLAM Toward Dynamic Scenes With Semantic and Geometric Information。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 188
-      },
-      {
-        "t": "Intention Aware Robot Crowd Navigation with Attention-Based Interaction Graph",
-        "u": "https://arxiv.org/abs/2203.01821",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Intention Aware Robot Crowd Navigation with Attention-Based Interaction Graph。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 187
-      },
-      {
-        "t": "Human‐ AI collaboration: Designing artificial agents to facilitate socially shared regulation among learners",
-        "u": "https://doi.org/10.1111/bjet.13534",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Human‐ AI collaboration: Designing artificial agents to facilitate socially shared regulation among learners。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 186
-      },
-      {
-        "t": "RECIPE: How to Integrate ChatGPT into EFL Writing Education",
-        "u": "https://arxiv.org/abs/2305.11583",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：RECIPE: How to Integrate ChatGPT into EFL Writing Education。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 186
-      },
-      {
-        "t": "The impact of organizational culture and leadership climate on organizational attractiveness and innovative behavior: a study of Norwegian hospital employees",
-        "u": "https://doi.org/10.1186/s12913-022-08042-x",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：The impact of organizational culture and leadership climate on organizational attractiveness and innovative behavior: a study of Norwegian hospital employees。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 186
-      },
-      {
-        "t": "ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning",
-        "u": "https://arxiv.org/abs/2602.11236",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
         "cit": 184
+      },
+      {
+        "t": "DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact",
+        "u": "https://doi.org/10.1145/3527660",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 184
+      },
+      {
+        "t": "Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill",
+        "u": "https://arxiv.org/abs/2309.10309",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦ObjectNav 目标搜索、地面 VLN，主要研究问题可概括为：Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 183
+      },
+      {
+        "t": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer",
+        "u": "https://arxiv.org/abs/2404.05695",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 183
+      },
+      {
+        "t": "CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion",
+        "u": "https://arxiv.org/abs/2211.00458",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 183
+      },
+      {
+        "t": "3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning",
+        "u": "https://arxiv.org/abs/2411.17735",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、主动感知与重建，主要研究问题可概括为：3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 181
+      },
+      {
+        "t": "SNI-SLAM: Semantic Neural Implicit SLAM",
+        "u": "https://arxiv.org/abs/2311.11016",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：SNI-SLAM: Semantic Neural Implicit SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/IRMVLab/SNI-SLAM",
+        "cit": 181
+      },
+      {
+        "t": "Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay",
+        "u": "https://arxiv.org/abs/2108.13184",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 179
+      },
+      {
+        "t": "Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation",
+        "u": "https://arxiv.org/abs/2410.13232",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型，主要研究问题可概括为：Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 179
+      },
+      {
+        "t": "DrEureka: Language Model Guided Sim-To-Real Transfer",
+        "u": "https://arxiv.org/abs/2406.01967",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：DrEureka: Language Model Guided Sim-To-Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 179
+      },
+      {
+        "t": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
+        "u": "https://arxiv.org/abs/2607.08448",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/RLinf/RPent",
+        "cit": 178
+      },
+      {
+        "t": "LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition",
+        "u": "https://arxiv.org/abs/2109.08336",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/csiro-robotics/LoGG3D-Net",
+        "cit": 178
+      },
+      {
+        "t": "VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models",
+        "u": "https://arxiv.org/abs/2404.00210",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 177
+      },
+      {
+        "t": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
+        "u": "https://doi.org/10.52202/085713-1365",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 177
+      },
+      {
+        "t": "Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation",
+        "u": "https://doi.org/10.52202/068431-2764",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/PeihaoChen/WS-MGMap",
+        "cit": 176
+      },
+      {
+        "t": "AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents",
+        "u": "https://doi.org/10.52202/079017-3811",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 176
+      },
+      {
+        "t": "GOAT: GO to Any Thing",
+        "u": "https://doi.org/10.15607/rss.2024.xx.073",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：GOAT: GO to Any Thing。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 175
+      },
+      {
+        "t": "Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians",
+        "u": "https://arxiv.org/abs/2405.16544",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 175
+      },
+      {
+        "t": "Rapid Exploration for Open-World Navigation with Latent Goal Models",
+        "u": "https://arxiv.org/abs/2104.05859",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦主动感知与重建，主要研究问题可概括为：Rapid Exploration for Open-World Navigation with Latent Goal Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 173
+      },
+      {
+        "t": "Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey",
+        "u": "https://doi.org/10.1109/access.2022.3215975",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 172
+      },
+      {
+        "t": "Demonstrating MuJoCo Playground",
+        "u": "https://doi.org/10.15607/rss.2025.xxi.020",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：Demonstrating MuJoCo Playground。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 172
+      },
+      {
+        "t": "Envedit: Environment Editing for Vision-and-Language Navigation",
+        "u": "https://arxiv.org/abs/2203.15685",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：Envedit: Environment Editing for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/jialuli-luka/EnvEdit",
+        "cit": 171
+      },
+      {
+        "t": "A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment",
+        "u": "https://doi.org/10.1109/jiot.2022.3163367",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 170
+      },
+      {
+        "t": "SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments",
+        "u": "https://doi.org/10.1609/icaps.v34i1.31506",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、ObjectNav 目标搜索，主要研究问题可概括为：SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 169
+      },
+      {
+        "t": "Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation",
+        "u": "https://arxiv.org/abs/2403.08605",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、真机与 Sim2Real，主要研究问题可概括为：Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 169
+      },
+      {
+        "t": "A Survey of Human Gait-Based Artificial Intelligence Applications",
+        "u": "https://doi.org/10.3389/frobt.2021.749274",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：A Survey of Human Gait-Based Artificial Intelligence Applications。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 169
+      },
+      {
+        "t": "Foundations of spatial perception for robotics: Hierarchical representations and real-time systems",
+        "u": "https://doi.org/10.1177/02783649241229725",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：Foundations of spatial perception for robotics: Hierarchical representations and real-time systems。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/MIT-SPARK/Hydra",
+        "cit": 168
+      },
+      {
+        "t": "PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency",
+        "u": "https://arxiv.org/abs/2401.09101",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 168
+      },
+      {
+        "t": "Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis",
+        "u": "https://doi.org/10.3390/rs15041156",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "",
+        "cit": 168
       }
     ]
   }
