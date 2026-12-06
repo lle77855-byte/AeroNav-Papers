@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:00:01.157430+00:00",
+  "updated_at": "2026-12-06T00:36:20.810184+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -144,51 +144,6 @@
         "uav"
       ],
       "added_at": "2026-09-30T16:18:12.801693+00:00"
-    },
-    {
-      "id": "2609.06476",
-      "arxiv_id": "2609.06476",
-      "title": "One MLLM, One Call: Efficient Zero-Shot Vision-and-Language Navigation via Spatial-Aware Waypoints",
-      "authors": [
-        "Shiqi Pan",
-        "Qi Zheng",
-        "Hanqin Sun",
-        "Youjian Zhang",
-        "Daquan Feng",
-        "Xu Wang"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06476",
-      "pdf_url": "https://arxiv.org/pdf/2609.06476",
-      "code_url": "https://github.com/kkpsq/O2C-Nav-Code",
-      "categories": [],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 9,
-      "citation_count": 0,
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/d7b75e2a10493f6b31b52e9b931127ca95fec9bc",
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出零样本VLN-CE框架O2C-Nav，每步仅调用一次MLLM，将历史感知候选路点投影为图像标记供其选择，并由FMM规划器生成无碰撞路径，在R2R-CE与RxR-CE上超越现有零样本方法。",
-      "change_zh": "相比依赖预训练路点预测器或每步多次查询大模型的常见零样本路线，本文改为每步仅一次模型调用：免训练生成结构化历史感知路点并直接标注在RGB图像上，让MLLM基于显式空间标记选择目标，兼顾效率、空间感知与记忆。",
-      "why_it_matters": "该范式将候选动作显式空间化后交由MLLM一次决策，大幅降低推理延迟，对实时性敏感的UAV主动目标搜索与ObjectNav的直接高效大模型决策具参考价值；路点视觉标记提供空间记忆与感知接地，或可迁移至空域与目标条件导航。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 29,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "evaluation",
-        "instruction",
-        "mllm",
-        "r2r",
-        "waypoint"
-      ],
-      "added_at": "2026-09-10T14:02:34.779336+00:00"
     },
     {
       "id": "2610.10421",
@@ -2229,41 +2184,6 @@
         "world model"
       ],
       "added_at": "2026-09-15T09:35:39.587966+00:00"
-    },
-    {
-      "id": "2609.06424",
-      "arxiv_id": "2609.06424",
-      "title": "OVMAN: A Task and Benchmark for Open-Vocabulary Motion-Aware Navigation",
-      "authors": [
-        "Dibyendu Ghosh"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06424",
-      "pdf_url": "https://arxiv.org/pdf/2609.06424",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "ObjectNav 目标搜索"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "OVMAN提出感知场景变化的开放词汇导航任务与基准：智能体浏览场景后，场景经脚本化改变，需导航到由变化定义的目标（如被移动的椅子或花瓶原位），并发布219个经oracle验证可解的双访回合，现有系统表现不佳。",
-      "change_zh": "常见导航基准把目标定义在当前可见世界中，该工作把目标锚定在两次访问之间的变化上：目标可以是物体原来的空位置，那里已无可检测对象，迫使智能体依赖对首访场景的空间记忆与过去时态查询，而非仅靠在线感知重识别目标。",
-      "why_it_matters": "对ObjectNav，它把开放词汇目标导航从静态场景推进到时变场景，暴露现有零样本导航器与开放词汇地图在实例定位和时空记忆上的短板；对UAV重访式搜救中“目标曾在何处”的空位导航同样关键，提供了可借鉴的任务范式与严格的oracle认证评测方法。",
-      "relevance_rating": 9,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "benchmark",
-        "geometry"
-      ],
-      "added_at": "2026-09-09T09:55:29.376506+00:00"
     },
     {
       "id": "2610.12126",
@@ -4987,86 +4907,6 @@
         "multimodal large language model"
       ],
       "added_at": "2026-09-11T08:37:30.624512+00:00"
-    },
-    {
-      "id": "2609.06623",
-      "arxiv_id": "2609.06623",
-      "title": "CAVEAT: Recurrent Multimodal Diffusion Planning for Mapless Aerial Exploration",
-      "authors": [
-        "Steven Visch",
-        "Nicolò Botteghi",
-        "Antonio Franchi",
-        "Barbara Bazzana"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06623",
-      "pdf_url": "https://arxiv.org/pdf/2609.06623",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "topics": [
-        "UAV 目标搜索"
-      ],
-      "relevance_score": 9,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出无人机无图探索的循环多模态扩散策略：以激光雷达、视觉与位姿融合的循环状态为条件，模仿FUELv2专家生成航点，辅以滚动推理与局部SDF避障，并在实机上验证部分探索与目标伺服。",
-      "change_zh": "主流方案依赖持续维护的全局地图与前沿驱动规划；本文以固定维循环内部状态隐式承载探索记忆，把基于地图的FUELv2专家蒸馏为无图扩散策略，并以滚动推理温启动与局部SDF启发替代显式全局规划。",
-      "why_it_matters": "该工作直接服务UAV主动探索与搜救：摆脱全局地图降低机载内存与计算负担，为无人机目标搜索提供可实机部署的学习策略范式；其专家蒸馏与循环状态设计对ObjectNav无图端到端导航同样具参考价值。",
-      "relevance_rating": 9,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "aerial",
-        "exploration",
-        "uav",
-        "waypoint"
-      ],
-      "added_at": "2026-09-09T09:36:55.657221+00:00"
-    },
-    {
-      "id": "2609.06820",
-      "arxiv_id": "2609.06820",
-      "title": "Diagnosing and Dynamically Filtering Occupancy World Models for Active Mapping",
-      "authors": [
-        "Jiahui Zhang",
-        "Gongbo Liang",
-        "Yu Zhang"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06820",
-      "pdf_url": "https://arxiv.org/pdf/2609.06820",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文诊断占用世界模型误差对主动建图规划的影响，发现仅修正假阳性或假阴性并不能稳定提升覆盖率，并据此提出保留未知区域预测、抑制无观测支持的动态过滤策略。",
-      "change_zh": "常见路线追求更准的占用补全再喂给规划器；本文改变做法，用固定规划器加真值神谕对照实验分离占用误差影响，证明精度提升不必然改善建图，并按在线观测支持度动态保留或抑制预测。",
-      "why_it_matters": "对UAV主动目标搜索与ObjectNav中依赖占用补全的探索规划有直接启发：提升世界模型精度未必提升探索效率，可达性与规划才是瓶颈；动态过滤思路可用于抑制幻觉几何，引导视角朝向可达表面。",
-      "relevance_rating": 9,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "3d scene",
-        "geometry",
-        "world model"
-      ],
-      "added_at": "2026-09-09T09:43:38.581816+00:00"
     },
     {
       "id": "2610.11220",
@@ -11399,82 +11239,6 @@
         "uav"
       ],
       "added_at": "2026-09-10T08:41:59.905258+00:00"
-    },
-    {
-      "id": "2609.06535",
-      "arxiv_id": "2609.06535",
-      "title": "3DHarnessBench: Probing Agentic 3D-to-Code Capabilities of Frontier Vision-Language Models",
-      "authors": [
-        "Ling Liu",
-        "Bingchen Gong",
-        "Amal Dev Parakkat",
-        "Maks Ovsjanikov"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06535",
-      "pdf_url": "https://arxiv.org/pdf/2609.06535",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 7,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "3DHarnessBench是一个评测前沿视觉语言模型能否以Blender Python代码恢复3D几何的基准，通过单视图、多视图、主动视觉到完全3D交互四级递进的测试环境，考察模型的主动探索、工具调用与自我纠错能力。",
-      "change_zh": "以往3D重建评测多采用固定输入提示，本工作借助Blender MCP把「主动获取信息」本身作为评测变量，构建四级递进的agentic测试框架，系统量化了前沿模型在3D-to-code任务上参差不齐的主动推理与工具使用能力。",
-      "why_it_matters": "为空间智能与多模态智能体评测提供了新范式，量化VLM的主动3D感知、视角选择与自纠错能力，这些结论可指导UAV主动目标搜索与ObjectNav中依赖VLM的主动感知与决策模块的能力边界判断与系统设计。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "agentic",
-        "benchmark",
-        "evaluation",
-        "exploration",
-        "geometry",
-        "vlm"
-      ],
-      "added_at": "2026-09-10T14:03:02.809007+00:00"
-    },
-    {
-      "id": "2609.06837",
-      "arxiv_id": "2609.06837",
-      "title": "BinauralVAE: Spatial Audio Reconstruction For World Models",
-      "authors": [
-        "Luis Vitor Zerkowski",
-        "Luiz Velho"
-      ],
-      "published": "2026-09-06",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06837",
-      "pdf_url": "https://arxiv.org/pdf/2609.06837",
-      "code_url": "https://github.com/Luizerko/BinauralVAE",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "citation_count": 0,
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/ede8ddda5392a116de05606cbe6e23ba33e12a59",
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "本文提出开源的双耳空间音频重建管线BinauralVAE，评测多种含复数值VAE在内的架构以学习双耳信号鲁棒潜表征，数据由仿真机器人导航环境采集，为未来音频世界模型的状态表征奠定基础。",
-      "change_zh": "常见世界模型几乎均以视觉为中心，本文转向听觉模态，围绕导航动作与声学后果的因果关联构建音频状态表征，并系统比较复数值VAE等架构；但摘要未给出具体指标与下游导航验证，实际改变程度信息不足。",
-      "why_it_matters": "对UAV主动目标搜索与ObjectNav有潜在补充价值：声学可在视觉遮挡、低光等退化条件下辅助目标发现与空间感知，音频世界模型可望支撑无视觉导航决策；但目前仅为表征管线，尚无导航决策实验，价值偏方向性。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "spatial understanding",
-        "world model"
-      ],
-      "added_at": "2026-09-10T14:08:44.097377+00:00"
     },
     {
       "id": "2610.11308",
