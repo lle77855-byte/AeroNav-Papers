@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T00:47:13.222473+00:00",
+  "updated_at": "2026-12-07T14:44:26.202719+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -13673,6 +13673,446 @@
       "added_at": "2026-09-18T08:54:45.554191+00:00"
     },
     {
+      "id": "2612.07823",
+      "arxiv_id": "2612.07823",
+      "title": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+      "authors": [
+        "Xianbin Yang",
+        "Shan Zhang",
+        "Yifan Xu",
+        "Yaguang Song",
+        "Xiaoshan Yang",
+        "Changsheng Xu"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07823",
+      "pdf_url": "https://arxiv.org/pdf/2612.07823",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "主动感知与重建",
+        "空域 VLN"
+      ],
+      "relevance_score": 7,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Embodied agents need to locate the fine-grained functional elements that an interaction actually acts on.",
+      "why_it_matters": "与多模态大模型与智能体、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "active perception",
+        "instruction",
+        "localization",
+        "mllm"
+      ],
+      "added_at": "2026-12-07T14:43:49.429378+00:00"
+    },
+    {
+      "id": "2612.06974",
+      "arxiv_id": "2612.06974",
+      "title": "AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization",
+      "authors": [
+        "Si Wang",
+        "Yanjun Cao",
+        "Haojian Lu",
+        "Rong Xiong",
+        "Yue Wang"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06974",
+      "pdf_url": "https://arxiv.org/pdf/2612.06974",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Geometric ambiguity and unknown bearing associations make range-based localization difficult when initial poses are unavailable.",
+      "why_it_matters": "与状态估计与控制、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "geometry",
+        "localization",
+        "odometry"
+      ],
+      "added_at": "2026-12-07T14:43:55.574636+00:00"
+    },
+    {
+      "id": "2612.07016",
+      "arxiv_id": "2612.07016",
+      "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+      "authors": [
+        "Yitong Li",
+        "Zhen Luo",
+        "Luyang Mei",
+        "Jinchuan Zhang",
+        "Ziquan Lan",
+        "Wanyu Li",
+        "Xincheng Tang",
+        "Wenkang Hu",
+        "Lai Jiang",
+        "Zhengjie Shu",
+        "Ruigang Yang"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07016",
+      "pdf_url": "https://arxiv.org/pdf/2612.07016",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "世界模型",
+        "真机与 Sim2Real",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、真机与 Sim2Real，主要研究问题可概括为：EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence.",
+      "why_it_matters": "与世界模型、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "geometry",
+        "real robot",
+        "world model"
+      ],
+      "added_at": "2026-12-07T14:43:58.649771+00:00"
+    },
+    {
+      "id": "2612.07001",
+      "arxiv_id": "2612.07001",
+      "title": "Annealed Particle Consensus for Multimodal Motion Planning",
+      "authors": [
+        "Mizuho Aoki",
+        "Taku Okawara",
+        "Aoki Takanose",
+        "Kenji Koide",
+        "Shuji Oishi",
+        "Masashi Yokozuka"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07001",
+      "pdf_url": "https://arxiv.org/pdf/2612.07001",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：Annealed Particle Consensus for Multimodal Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Sampling-based model predictive control (MPC) requires efficient exploration of high-dimensional control-sequence spaces under a limited sampling budget.",
+      "why_it_matters": "与状态估计与控制、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "model predictive control",
+        "motion planning"
+      ],
+      "added_at": "2026-12-07T14:44:01.712356+00:00"
+    },
+    {
+      "id": "2612.07627",
+      "arxiv_id": "2612.07627",
+      "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "authors": [
+        "Kyungrae Kang",
+        "Hyunuk Shin",
+        "Dongwon Kim",
+        "Suha Kwak"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07627",
+      "pdf_url": "https://arxiv.org/pdf/2612.07627",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "空间智能",
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：MaskWM: Object-Centric World Modeling via Mask-Derived Geometry。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：A key question in visual world modeling is how to represent objects to predict their motion and interactions.",
+      "why_it_matters": "与空间智能、世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-07T14:44:04.768294+00:00"
+    },
+    {
+      "id": "2612.07926",
+      "arxiv_id": "2612.07926",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "authors": [
+        "Xinyu Guo",
+        "Zelin Zhao",
+        "Cassie S. Mitchell",
+        "Yongxin Chen"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07926",
+      "pdf_url": "https://arxiv.org/pdf/2612.07926",
+      "code_url": "https://github.com/Xinyu-XC/underpar",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "leaderboard",
+        "llm agent"
+      ],
+      "added_at": "2026-12-07T14:44:07.825689+00:00"
+    },
+    {
+      "id": "2612.06860",
+      "arxiv_id": "2612.06860",
+      "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+      "authors": [
+        "Banghai Zhang",
+        "Borui Xu",
+        "Wenyuan Shao",
+        "Xiaoyu Ma",
+        "Hantao Mei",
+        "Lianyu Hu",
+        "Zhanxi Wang",
+        "Yang Liu"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06860",
+      "pdf_url": "https://arxiv.org/pdf/2612.06860",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：SpecMotion: Toward Open-Ended Robot Motion Control。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Open-ended applications involve tasks and scenarios that cannot be exhaustively specified in advance.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "vlm"
+      ],
+      "added_at": "2026-12-07T14:44:10.911750+00:00"
+    },
+    {
+      "id": "2612.07365",
+      "arxiv_id": "2612.07365",
+      "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+      "authors": [
+        "Weijin Lv",
+        "Chaozheng Guo",
+        "Guodong Wang",
+        "Yuqi Jiang",
+        "Yunlong Zhang",
+        "Siyou Tang",
+        "Xichen Zhang",
+        "Huilin Li",
+        "Zhe Xin",
+        "Jiacheng Liu",
+        "Shilong Jin",
+        "Xiangyi Zheng",
+        "You Sun",
+        "Mengxin Pei",
+        "Li Zeng",
+        "Jialun Zhang",
+        "Xinmin Liu",
+        "Junjie Liu",
+        "Yinian Mao"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07365",
+      "pdf_url": "https://arxiv.org/pdf/2612.07365",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Reliable hand-object contact labels are essential for understanding contact-rich interactions, yet individual modalities are limited by visibility, sensor coverage, and geometric errors.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2026-12-07T14:44:13.974670+00:00"
+    },
+    {
+      "id": "2612.07976",
+      "arxiv_id": "2612.07976",
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "authors": [
+        "Alican Karaomer",
+        "Yordanka Velikova",
+        "Liming Kuang",
+        "Luca Collorone",
+        "Sarah Parisot",
+        "Mert Kiray",
+        "Weihang Li",
+        "HyunJun Jung",
+        "Benjamin Busam"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07976",
+      "pdf_url": "https://arxiv.org/pdf/2612.07976",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "世界模型",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、主动感知与重建，主要研究问题可概括为：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones.",
+      "why_it_matters": "与世界模型、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration",
+        "world model"
+      ],
+      "added_at": "2026-12-07T14:44:17.063538+00:00"
+    },
+    {
+      "id": "2612.07233",
+      "arxiv_id": "2612.07233",
+      "title": "Compositional Embodied World Models via Implicit Coupling",
+      "authors": [
+        "Shaopeng Yi",
+        "Chunyan Wang",
+        "Wei Dong"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07233",
+      "pdf_url": "https://arxiv.org/pdf/2612.07233",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Compositional Embodied World Models via Implicit Coupling。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：This paper proposes a compositional world modeling approach via differentiable implicit coupling.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "world model"
+      ],
+      "added_at": "2026-12-07T14:44:20.133062+00:00"
+    },
+    {
+      "id": "2612.07719",
+      "arxiv_id": "2612.07719",
+      "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+      "authors": [
+        "Luis Marchante Arjona",
+        "Protim Bhattacharjee",
+        "Peter Jung"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.07719",
+      "pdf_url": "https://arxiv.org/pdf/2612.07719",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "eess.IV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "deployment"
+      ],
+      "added_at": "2026-12-07T14:44:23.201665+00:00"
+    },
+    {
       "id": "2612.04919",
       "arxiv_id": "2612.04919",
       "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
@@ -14975,6 +15415,52 @@
         "deployment"
       ],
       "added_at": "2026-12-05T12:59:58.156558+00:00"
+    },
+    {
+      "id": "2612.06469",
+      "arxiv_id": "2612.06469",
+      "title": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+      "authors": [
+        "Juexiao Zhang",
+        "Luca Macesanu",
+        "Yanheng Zhu",
+        "Mohammed K Imam",
+        "Yaxi Wang",
+        "Greta Perez-Haiek",
+        "Prem Sukhadwala",
+        "Xinhao Liu",
+        "Jing Zhang",
+        "Chen Feng"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06469",
+      "pdf_url": "https://arxiv.org/pdf/2612.06469",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "空间智能",
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Long-term robot autonomy requires spatial memory that persists over time and adapts as the environment changes.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "geometry",
+        "spatial memory",
+        "state estimation"
+      ],
+      "added_at": "2026-12-07T14:43:52.486424+00:00"
     },
     {
       "id": "2612.04110",
@@ -50789,15 +51275,103 @@
   ],
   "briefing": {
     "text": "",
-    "added": 1,
-    "at": "2026-12-05T13:00:01.157453+00:00",
+    "added": 12,
+    "at": "2026-12-07T14:44:26.202739+00:00",
     "new": [
       {
-        "t": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
-        "u": "https://arxiv.org/abs/2612.05774",
+        "t": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
+        "u": "https://arxiv.org/abs/2612.07823",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
+        "u": "https://arxiv.org/abs/2612.06469",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization",
+        "u": "https://arxiv.org/abs/2612.06974",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+        "u": "https://arxiv.org/abs/2612.07016",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、真机与 Sim2Real，主要研究问题可概括为：EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Annealed Particle Consensus for Multimodal Motion Planning",
+        "u": "https://arxiv.org/abs/2612.07001",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：Annealed Particle Consensus for Multimodal Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+        "u": "https://arxiv.org/abs/2612.07627",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：MaskWM: Object-Centric World Modeling via Mask-Derived Geometry。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+        "u": "https://arxiv.org/abs/2612.07926",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Xinyu-XC/underpar"
+      },
+      {
+        "t": "SpecMotion: Toward Open-Ended Robot Motion Control",
+        "u": "https://arxiv.org/abs/2612.06860",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：SpecMotion: Toward Open-Ended Robot Motion Control。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+        "u": "https://arxiv.org/abs/2612.07365",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+        "u": "https://arxiv.org/abs/2612.07976",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、主动感知与重建，主要研究问题可概括为：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Compositional Embodied World Models via Implicit Coupling",
+        "u": "https://arxiv.org/abs/2612.07233",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Compositional Embodied World Models via Implicit Coupling。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+        "u": "https://arxiv.org/abs/2612.07719",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
