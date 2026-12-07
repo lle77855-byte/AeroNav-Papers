@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:36:20.810184+00:00",
+  "updated_at": "2026-12-07T00:47:13.222473+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -6944,50 +6944,6 @@
       "added_at": "2026-09-10T08:40:25.997177+00:00"
     },
     {
-      "id": "2609.06880",
-      "arxiv_id": "2609.06880",
-      "title": "Contextual Observer Grounding: Evaluating Situated Spatial Reasoning in Vision-Language Models",
-      "authors": [
-        "Mimo Shirasaka",
-        "Haochen Zhang",
-        "Yonatan Bisk"
-      ],
-      "published": "2026-09-07",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.06880",
-      "pdf_url": "https://arxiv.org/pdf/2609.06880",
-      "code_url": "",
-      "categories": [
-        "cs.CV",
-        "cs.CL",
-        "cs.LG",
-        "cs.RO"
-      ],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 7,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文提出语境观察者锚定概念，构建POVBench基准，用3D场景与多视角查询评估VLM从说话人视角理解空间关系并定位未指定目标的能力，发现显式分解观察者相对推理可提升定位。",
-      "change_zh": "不同于常规固定在全局或相机坐标系评测空间关系，该工作将观察者锚定分为隐含推断、明述、给定三形态，要求模型从语境线索推断说话人视角并据此定位目标，直指具身交流中被忽视的视角推断问题。",
-      "why_it_matters": "观察者视角推断是VLN指令与目标定位中方位词歧义的根源，POVBench为诊断改进MLLM空间推理提供可控基准，结论可迁移至无人机与地面目标搜索的人机指令理解，帮助智能体正确解析搜救者视角的方位描述。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "3d scene",
-        "benchmark",
-        "instruction",
-        "localization",
-        "spatial reasoning",
-        "vlm"
-      ],
-      "added_at": "2026-09-09T09:37:35.396346+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -11203,44 +11159,6 @@
       "added_at": "2026-09-09T09:52:18.758375+00:00"
     },
     {
-      "id": "2609.09234",
-      "arxiv_id": "2609.09234",
-      "title": "Learning to Fly: Stable Vision-Guided UAV Servoing with Compact Target-Centric Cues and Reinforcement Learning",
-      "authors": [
-        "Saurbh Singh Jamwal",
-        "Nived Chebrolu"
-      ],
-      "published": "2026-09-07",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.09234",
-      "pdf_url": "https://arxiv.org/pdf/2609.09234",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 7,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "该文面向长时程无人机视觉伺服，用轻量分割提取目标图像偏移与相对深度，结合机体速度和重力投影构成12维紧凑观测，比较PPO与三种课程策略，消融与扰动实验显示学习策略比经典控制器更鲁棒。",
-      "change_zh": "与直接从RGB端到端学习或依赖经典伺服控制器不同，该文把感知压缩为分割给出的目标偏移与深度等紧凑线索，加上速度和重力投影构成12维观测，避免高维视觉导致的策略不稳定，并系统对比三种课程对鲁棒性的增益。",
-      "why_it_matters": "对UAV搜救侦察等主动目标搜索任务，该工作提供发现目标后稳定接近与持续跟踪的控制基座；紧凑12维观测降低机载算力门槛，课程训练增强抗扰动能力，对目标搜索的末段接近与悬停监视有直接参考价值。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "aerial",
-        "exploration",
-        "uav"
-      ],
-      "added_at": "2026-09-10T08:41:59.905258+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -12111,48 +12029,6 @@
         "vlm"
       ],
       "added_at": "2026-09-10T08:45:08.663638+00:00"
-    },
-    {
-      "id": "2609.07091",
-      "arxiv_id": "2609.07091",
-      "title": "Human-Aware Target Tracking and Navigation: Fusing Kinematic State Estimation with Structural Map Constraints",
-      "authors": [
-        "Sagar Gupta",
-        "Don Gideon",
-        "Seng W. Loke",
-        "Kevin Lee",
-        "Bijo Sebastian"
-      ],
-      "published": "2026-09-07",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.07091",
-      "pdf_url": "https://arxiv.org/pdf/2609.07091",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "ObjectNav 目标搜索"
-      ],
-      "relevance_score": 6,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该系统面向行人跟随中的遮挡丢失，融合视觉跟踪、激光聚类与轮速/IMU状态估计；丢失后基于拓扑地图沿行走通道传播目标轨迹、预测直行或转向，驱动避障规划主动重获，真机7秒遮挡重获率71.4%。",
-      "change_zh": "相比依赖匀速运动预测或丢失即停的常见跟随方案，该方法用拓扑地图结构约束（行走通道、路口、左行惯例）生成目标的离散可行轨迹集，把地图级预测直接接入局部避障规划，实现遮挡期的主动重获而非被动等待。",
-      "why_it_matters": "目标因遮挡丢失是UAV主动搜索与ObjectNav的共同痛点，其以环境结构先验约束目标运动假设、主动规划重获的思路，可迁移至搜救目标重捕与实例导航搜索策略，真机实现亦有参考价值。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 20,
-      "keywords": [
-        "evaluation",
-        "localization",
-        "odometry",
-        "spatial reasoning",
-        "state estimation"
-      ],
-      "added_at": "2026-09-09T09:39:49.696260+00:00"
     },
     {
       "id": "2610.12458",
@@ -13477,49 +13353,6 @@
         "geometry"
       ],
       "added_at": "2026-09-09T09:48:09.773206+00:00"
-    },
-    {
-      "id": "2609.13270",
-      "arxiv_id": "2609.13270",
-      "title": "Conflict-Predictive Variable Horizons in Multi-Drone Distributed Model Predictive Control",
-      "authors": [
-        "Linda Mümken",
-        "Michael Schwung",
-        "Stefan Lier",
-        "Andreas Schwung"
-      ],
-      "published": "2026-09-07",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.13270",
-      "pdf_url": "https://arxiv.org/pdf/2609.13270",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "eess.SY"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 7,
-      "citation_count": 0,
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/401396b410d1cdd771993ef6d4e28e9e48e26032",
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "针对多机分布式MPC避撞固定时域的长短两难，提出冲突预测式可变时域：无人机外推邻机航线、闭式求冲突时间，选取覆盖最远冲突的最小时域，证明递归可行与渐近稳定，仿真中计算量下降且保持安全间隔。",
-      "change_zh": "常见路线用固定时域或启发式调域，本文把时域选择与控制器解耦：MPC本身不变，由外推邻机航线与置信漏斗闭式预测冲突，按最远冲突自适应放缩时域，并为该可变时域证明递归可行与稳定性，兼顾长时域预见性与短时域低成本。",
-      "why_it_matters": "在状态估计与控制线的多机运动规划与集群飞行上有直接价值：安全避撞与计算可行是无人机集群部署瓶颈，该方法在保持理论保证下显著降低在线求解成本，可支撑搜救侦察等多机目标搜索任务在高密度空域的实时安全执行。",
-      "relevance_rating": 6,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 19,
-      "keywords": [
-        "benchmark",
-        "drone",
-        "model predictive control"
-      ],
-      "added_at": "2026-09-15T19:59:16.625715+00:00"
     },
     {
       "id": "2610.03400",
