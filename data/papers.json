@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:44:26.202719+00:00",
+  "updated_at": "2026-12-07T23:35:40.778401+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -14113,6 +14113,82 @@
       "added_at": "2026-12-07T14:44:23.201665+00:00"
     },
     {
+      "id": "2612.06948",
+      "arxiv_id": "2612.06948",
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "authors": [
+        "Antony Samuel",
+        "Vignesh Kumar Kembu",
+        "Antonino Nocera",
+        "Vinod P."
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06948",
+      "pdf_url": "https://arxiv.org/pdf/2612.06948",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 5,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/8e5f8435c3ad2deeddb29ac1f797cbd50f401dfe",
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：SoK: Security Benchmarking for Autonomous AI Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure.",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "evaluation",
+        "instruction"
+      ],
+      "added_at": "2026-12-07T23:35:31.537309+00:00"
+    },
+    {
+      "id": "2612.06717",
+      "arxiv_id": "2612.06717",
+      "title": "RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion",
+      "authors": [
+        "Yihong Leng",
+        "Siming Zheng",
+        "Jinwei Chen",
+        "Bo Li",
+        "Jiaojiao Li",
+        "Peng-Tao Jiang"
+      ],
+      "published": "2026-12-04",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06717",
+      "pdf_url": "https://arxiv.org/pdf/2612.06717",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/49c9ced13f719ffa16926275d675eef1e2ed4879",
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Enhancing reconstruction performance on real data is essential for driving the practical deployment of CASSI in real-world scenes.",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-07T23:35:34.626260+00:00"
+    },
+    {
       "id": "2612.04919",
       "arxiv_id": "2612.04919",
       "title": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
@@ -15461,6 +15537,40 @@
         "state estimation"
       ],
       "added_at": "2026-12-07T14:43:52.486424+00:00"
+    },
+    {
+      "id": "2612.06606",
+      "arxiv_id": "2612.06606",
+      "title": "Sat360: Mask-Guided Text Alignment for Satellite Images",
+      "authors": [
+        "Brian Song",
+        "Aayush Dhakal",
+        "Nathan Jacobs"
+      ],
+      "published": "2026-12-03",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.06606",
+      "pdf_url": "https://arxiv.org/pdf/2612.06606",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/343914b5368a048e19a9066123152d0f2dfe9e70",
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Sat360: Mask-Guided Text Alignment for Satellite Images。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Understanding the relationship between satellite images and ground-level images is crucial for numerous geospatial applications, including autonomous navigation, urban planning, and search and rescue operations.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "search and rescue"
+      ],
+      "added_at": "2026-12-07T23:35:37.777455+00:00"
     },
     {
       "id": "2612.04110",
@@ -51275,103 +51385,31 @@
   ],
   "briefing": {
     "text": "",
-    "added": 12,
-    "at": "2026-12-07T14:44:26.202739+00:00",
+    "added": 3,
+    "at": "2026-12-07T23:35:40.778421+00:00",
     "new": [
       {
-        "t": "Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning",
-        "u": "https://arxiv.org/abs/2612.07823",
+        "t": "SoK: Security Benchmarking for Autonomous AI Agents",
+        "u": "https://arxiv.org/abs/2612.06948",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：SoK: Security Benchmarking for Autonomous AI Agents。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments",
-        "u": "https://arxiv.org/abs/2612.06469",
+        "t": "RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion",
+        "u": "https://arxiv.org/abs/2612.06717",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：DejaVenu: Metric-Free Dynamic Spatial Memory for Mobile Robots in Changing Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization",
-        "u": "https://arxiv.org/abs/2612.06974",
+        "t": "Sat360: Mask-Guided Text Alignment for Satellite Images",
+        "u": "https://arxiv.org/abs/2612.06606",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
-        "u": "https://arxiv.org/abs/2612.07016",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、真机与 Sim2Real，主要研究问题可概括为：EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Annealed Particle Consensus for Multimodal Motion Planning",
-        "u": "https://arxiv.org/abs/2612.07001",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：Annealed Particle Consensus for Multimodal Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
-        "u": "https://arxiv.org/abs/2612.07627",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：MaskWM: Object-Centric World Modeling via Mask-Derived Geometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
-        "u": "https://arxiv.org/abs/2612.07926",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/Xinyu-XC/underpar"
-      },
-      {
-        "t": "SpecMotion: Toward Open-Ended Robot Motion Control",
-        "u": "https://arxiv.org/abs/2612.06860",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：SpecMotion: Toward Open-Ended Robot Motion Control。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
-        "u": "https://arxiv.org/abs/2612.07365",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
-        "u": "https://arxiv.org/abs/2612.07976",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、主动感知与重建，主要研究问题可概括为：Re-Aim: Correcting Trajectory Drift in Frozen Video World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Compositional Embodied World Models via Implicit Coupling",
-        "u": "https://arxiv.org/abs/2612.07233",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Compositional Embodied World Models via Implicit Coupling。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
-        "u": "https://arxiv.org/abs/2612.07719",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Sat360: Mask-Guided Text Alignment for Satellite Images。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
