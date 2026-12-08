@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T15:13:14.990480+00:00",
+  "updated_at": "2026-12-08T21:45:17.030977+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -15046,6 +15046,157 @@
         "spatial memory"
       ],
       "added_at": "2026-12-08T05:38:32.511807+00:00"
+    },
+    {
+      "id": "2612.08574",
+      "arxiv_id": "2612.08574",
+      "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+      "authors": [
+        "Wenli Nong",
+        "Mingkang Zhou",
+        "Wenzhuo Zhou",
+        "Yixin Zhang",
+        "Lei Wang",
+        "Tianyu Wang",
+        "Yue Yao"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.08574",
+      "pdf_url": "https://arxiv.org/pdf/2612.08574",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "uav",
+        "world model"
+      ],
+      "added_at": "2026-12-08T21:45:04.795352+00:00"
+    },
+    {
+      "id": "2612.09080",
+      "arxiv_id": "2612.09080",
+      "title": "FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments",
+      "authors": [
+        "Xinyu Wang",
+        "Anindya Sarkar",
+        "Binglin Ji",
+        "Ilaria Patania",
+        "Federico Ugolini",
+        "Yevgeniy Vorobeychik"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.09080",
+      "pdf_url": "https://arxiv.org/pdf/2612.09080",
+      "code_url": "https://github.com/Wwxinyu/SeekFlow",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、具身基准与评测，主要研究问题可概括为：FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Finding target objects in unknown underwater scenes within a fixed exploration budget requires a robot to reason about both where to look and how to reach the goal using short-range sensing-often in environments that dif",
+      "why_it_matters": "与UAV 目标搜索、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "active search",
+        "evaluation",
+        "exploration"
+      ],
+      "added_at": "2026-12-08T21:45:07.892307+00:00"
+    },
+    {
+      "id": "2612.08977",
+      "arxiv_id": "2612.08977",
+      "title": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+      "authors": [
+        "Haodong Lu",
+        "Zejian Kang",
+        "Zekai Chen",
+        "Xunkai Li",
+        "Xiangru Huang"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.08977",
+      "pdf_url": "https://arxiv.org/pdf/2612.08977",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "地面 VLN",
+        "空域 VLN",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-and-language navigation (VLN) requires agents to follow language instructions in unknown environments using partial visual observations.",
+      "why_it_matters": "与地面 VLN、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "r2r",
+        "vlm",
+        "waypoint"
+      ],
+      "added_at": "2026-12-08T21:45:10.965164+00:00"
+    },
+    {
+      "id": "2612.08956",
+      "arxiv_id": "2612.08956",
+      "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "authors": [
+        "Ning Yang",
+        "Ziheng He",
+        "Jianhua Yang",
+        "Jiabing Yang",
+        "Qisen Ma",
+        "Bing Wang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.08956",
+      "pdf_url": "https://arxiv.org/pdf/2612.08956",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "地面 VLN"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Recent agentic vision-and-language navigation (VLN) methods improve the flexibility of conventional VLN by invoking general-purpose foundation models to interpret observations, select actions, and revise routes.",
+      "why_it_matters": "与多模态大模型与智能体、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "r2r",
+        "vlm"
+      ],
+      "added_at": "2026-12-08T21:45:14.030013+00:00"
     },
     {
       "id": "2612.07823",
@@ -52760,151 +52911,39 @@
   ],
   "briefing": {
     "text": "",
-    "added": 18,
-    "at": "2026-12-08T15:13:14.990500+00:00",
+    "added": 4,
+    "at": "2026-12-08T21:45:17.030997+00:00",
     "new": [
       {
-        "t": "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking",
-        "u": "https://arxiv.org/abs/2612.11224",
+        "t": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+        "u": "https://arxiv.org/abs/2612.08574",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory",
-        "u": "https://arxiv.org/abs/2612.11683",
+        "t": "FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments",
+        "u": "https://arxiv.org/abs/2612.09080",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：STEMFly: Enhancing UAV Vision-Language Navigation via Sensor Grounding, Temporal Diversity and Episodic Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、具身基准与评测，主要研究问题可概括为：FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Wwxinyu/SeekFlow"
+      },
+      {
+        "t": "TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation",
+        "u": "https://arxiv.org/abs/2612.08977",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：TRACE-J: Task-State Revision with Action-Conditioned Experience for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
-        "u": "https://arxiv.org/abs/2612.11628",
+        "t": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+        "u": "https://arxiv.org/abs/2612.08956",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
-        "u": "https://arxiv.org/abs/2612.11701",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Parallel Instance Decoding for Language-Guided Localization in Aerial Images。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
-        "u": "https://arxiv.org/abs/2612.11498",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
-        "u": "https://arxiv.org/abs/2612.11702",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation",
-        "u": "https://arxiv.org/abs/2612.11499",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：HoloCode: A Code-Centric Multi-Agent Framework for Image-to-3D Scene Generation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
-        "u": "https://arxiv.org/abs/2612.11069",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.11564",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、空间智能，主要研究问题可概括为：GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots",
-        "u": "https://arxiv.org/abs/2612.11650",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
-        "u": "https://arxiv.org/abs/2612.11606",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、地面 VLN，主要研究问题可概括为：Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots",
-        "u": "https://arxiv.org/abs/2612.11304",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：FM-RAG Fusion: Globally Consistent Open-Vocabulary Hierarchical Spatial Memory for Online Robots。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
-        "u": "https://arxiv.org/abs/2612.11112",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、地面 VLN，主要研究问题可概括为：ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
-        "u": "https://arxiv.org/abs/2612.11670",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
-        "u": "https://arxiv.org/abs/2612.11552",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting",
-        "u": "https://arxiv.org/abs/2612.10655",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：SparCity: Grounding 3D Generative Priors with Sparse Satellite Observations for Training-Free City-Scale Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
-        "u": "https://arxiv.org/abs/2612.11547",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：AI Safety: How Would We Know? Optimization, Evidence, and Assurance。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Placing the Bottleneck: Spatial Latent Scene Representations for World Models",
-        "u": "https://arxiv.org/abs/2612.11483",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Placing the Bottleneck: Spatial Latent Scene Representations for World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
