@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:38:35.512533+00:00",
+  "updated_at": "2026-12-08T06:18:49.514341+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -13436,6 +13436,190 @@
         "world model"
       ],
       "added_at": "2026-12-08T05:38:07.614936+00:00"
+    },
+    {
+      "id": "2612.10961",
+      "arxiv_id": "2612.10961",
+      "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+      "authors": [
+        "Michelle Li",
+        "Milan Ganai",
+        "Marco Pavone"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.10961",
+      "pdf_url": "https://arxiv.org/pdf/2612.10961",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：GUAVA: GUiding Adaptation to Virtually Any Modality。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The physical world contains a wide range of modalities that are largely absent from foundation model pre-training, many of which may never be represented in internet-scale datasets.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "uav"
+      ],
+      "added_at": "2026-12-08T06:18:33.912928+00:00"
+    },
+    {
+      "id": "2612.10677",
+      "arxiv_id": "2612.10677",
+      "title": "Population-Driven Evaluation for Automated Local Intrinsic Dimension Estimator Design",
+      "authors": [
+        "Chuhan Wang",
+        "Bokai Guo",
+        "Jingwen Fu"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.10677",
+      "pdf_url": "https://arxiv.org/pdf/2612.10677",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空间智能"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Population-Driven Evaluation for Automated Local Intrinsic Dimension Estimator Design。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Developing local intrinsic dimension (LID) estimators that remain accurate across diverse data geometries and finite-sample conditions is a challenging task that requires substantial domain expertise and extensive experi",
+      "why_it_matters": "与具身基准与评测、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry"
+      ],
+      "added_at": "2026-12-08T06:18:37.209361+00:00"
+    },
+    {
+      "id": "2612.10884",
+      "arxiv_id": "2612.10884",
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "authors": [
+        "Dongyang Fan",
+        "Alex Gronskiy",
+        "JP Vasseur",
+        "Besmira Nushi"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.10884",
+      "pdf_url": "https://arxiv.org/pdf/2612.10884",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present a large-scale study of agentic memory on $\\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic o",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "exploration"
+      ],
+      "added_at": "2026-12-08T06:18:40.303761+00:00"
+    },
+    {
+      "id": "2612.10684",
+      "arxiv_id": "2612.10684",
+      "title": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+      "authors": [
+        "Tianxing Yang",
+        "Hua Xu"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.10684",
+      "pdf_url": "https://arxiv.org/pdf/2612.10684",
+      "code_url": "",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Mixed-integer linear programming (MILP) instances are essential for developing and evaluating modern solvers, yet real-world datasets are often scarce and limited in coverage.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-08T06:18:43.406792+00:00"
+    },
+    {
+      "id": "2612.10615",
+      "arxiv_id": "2612.10615",
+      "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+      "authors": [
+        "Yihang Li",
+        "Tianyu Sun",
+        "Zhicheng Song",
+        "Sicheng Xuan",
+        "Shuo Jiang",
+        "Bin He"
+      ],
+      "published": "2026-12-07",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.10615",
+      "pdf_url": "https://arxiv.org/pdf/2612.10615",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "地面 VLN",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦地面 VLN、空间智能，主要研究问题可概括为：Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Dexterous manipulation requires tactile feedback to perceive and regulate physical contact.",
+      "why_it_matters": "与地面 VLN、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "geometry",
+        "waypoint"
+      ],
+      "added_at": "2026-12-08T06:18:46.513388+00:00"
     },
     {
       "id": "2612.09613",
@@ -51843,223 +52027,47 @@
   ],
   "briefing": {
     "text": "",
-    "added": 27,
-    "at": "2026-12-08T05:38:35.512561+00:00",
+    "added": 5,
+    "at": "2026-12-08T06:18:49.514362+00:00",
     "new": [
       {
-        "t": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
-        "u": "https://arxiv.org/abs/2612.09613",
+        "t": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+        "u": "https://arxiv.org/abs/2612.10961",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：GUAVA: GUiding Adaptation to Virtually Any Modality。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection",
-        "u": "https://arxiv.org/abs/2612.09481",
+        "t": "Population-Driven Evaluation for Automated Local Intrinsic Dimension Estimator Design",
+        "u": "https://arxiv.org/abs/2612.10677",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Rack-to-Bin Hierarchical Localization and Visual Refinement for Autonomous UAV Warehouse Inspection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Population-Driven Evaluation for Automated Local Intrinsic Dimension Estimator Design。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation",
-        "u": "https://arxiv.org/abs/2612.08660",
+        "t": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+        "u": "https://arxiv.org/abs/2612.10884",
         "r": null,
         "g": null,
-        "s": "该工作聚焦ObjectNav 目标搜索、主动感知与重建，主要研究问题可概括为：SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SwarmEQA: Multi-UAV Embodied Question Answering",
-        "u": "https://arxiv.org/abs/2612.08833",
+        "t": "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+        "u": "https://arxiv.org/abs/2612.10684",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：SwarmEQA: Multi-UAV Embodied Question Answering。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
-        "u": "https://arxiv.org/abs/2612.09691",
+        "t": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+        "u": "https://arxiv.org/abs/2612.10615",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Keep the Geometry, Update the Certificate: Recoverable Free-Space Mapping under Relative Pose Uncertainty",
-        "u": "https://arxiv.org/abs/2612.10264",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：Keep the Geometry, Update the Certificate: Recoverable Free-Space Mapping under Relative Pose Uncertainty。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans",
-        "u": "https://arxiv.org/abs/2612.10299",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：ScanRepair: Benchmarking Agentic Recovery of Missing Surfaces in LiDAR Scans。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs",
-        "u": "https://arxiv.org/abs/2612.09789",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter",
-        "u": "https://arxiv.org/abs/2612.09237",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Goal-Directed Monocular Navigation for a Micro-Aerial Vehicle in Unknown Indoor Clutter。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
-        "u": "https://arxiv.org/abs/2612.10326",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空域 VLN，主要研究问题可概括为：From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
-        "u": "https://arxiv.org/abs/2612.10240",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images",
-        "u": "https://arxiv.org/abs/2612.10350",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation",
-        "u": "https://arxiv.org/abs/2612.10313",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：PAGen: Policy-Aware Agentic 3D Scene Generation for Embodied Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Decoupling Spatial Memory in Navigation World Models",
-        "u": "https://arxiv.org/abs/2612.09794",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Decoupling Spatial Memory in Navigation World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing",
-        "u": "https://arxiv.org/abs/2612.10094",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、空间智能，主要研究问题可概括为：Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "High-Order Control Barrier Function Adaptation in SE(3)",
-        "u": "https://arxiv.org/abs/2612.09062",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：High-Order Control Barrier Function Adaptation in SE(3)。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting",
-        "u": "https://arxiv.org/abs/2612.10303",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants",
-        "u": "https://arxiv.org/abs/2612.10245",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：CodeRouteBench: A Quality-Constrained Benchmark for Cost-Optimal Model Routing in Coding Assistants。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/sangfor-ai-infra-research/CodeRouteBench"
-      },
-      {
-        "t": "SealWM: Structured Visual World Model for Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2612.10177",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：SealWM: Structured Visual World Model for Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "HumanWay: Human-Centric Social Reasoning and Trajectory-Guided Planning for Zero-Shot Vision-and-Language Navigation in Dynamic Multi-Human Environments",
-        "u": "https://arxiv.org/abs/2612.09913",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：HumanWay: Human-Centric Social Reasoning and Trajectory-Guided Planning for Zero-Shot Vision-and-Language Navigation in Dynamic Multi-Human Environments。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
-        "u": "https://arxiv.org/abs/2612.10030",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能，主要研究问题可概括为：NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
-        "u": "https://arxiv.org/abs/2612.10013",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CityLoop: Sandbox for Tool-Grounded Urban Navigation",
-        "u": "https://arxiv.org/abs/2612.09755",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：CityLoop: Sandbox for Tool-Grounded Urban Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/lalayang123456-ctrl/cityloop"
-      },
-      {
-        "t": "DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation",
-        "u": "https://arxiv.org/abs/2612.09639",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Adaptive Residual Transport for Counterfactual World Models",
-        "u": "https://arxiv.org/abs/2612.09871",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Adaptive Residual Transport for Counterfactual World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice",
-        "u": "https://arxiv.org/abs/2612.08837",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：RoboEden: Learning Reusable Robot Skills from Scene Observations through Self-Tasked Practice。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
-        "u": "https://arxiv.org/abs/2612.08651",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦地面 VLN、空间智能，主要研究问题可概括为：Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
