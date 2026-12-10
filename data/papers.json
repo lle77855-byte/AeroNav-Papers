@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:41:59.570666+00:00",
+  "updated_at": "2026-12-10T19:16:21.816891+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -13206,6 +13206,49 @@
       "added_at": "2026-12-10T06:41:56.569721+00:00"
     },
     {
+      "id": "2612.14252",
+      "arxiv_id": "2612.14252",
+      "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+      "authors": [
+        "Daniel Wang",
+        "Lan Wang",
+        "Yu-Jhe Li",
+        "Ayush Jain",
+        "Phillip Lee",
+        "Ruxiao Duan",
+        "Patrick Rim",
+        "Jui-Hsin Lai",
+        "Leonidas Guibas",
+        "Alex Wong",
+        "Ming-Hsuan Yang"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.14252",
+      "pdf_url": "https://arxiv.org/pdf/2612.14252",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Follow the BEEP: Belief over Entities for Embodied Spatial Perception。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views.",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "spatial reasoning",
+        "vlm"
+      ],
+      "added_at": "2026-12-10T19:16:12.598567+00:00"
+    },
+    {
       "id": "2612.12714",
       "arxiv_id": "2612.12714",
       "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
@@ -15015,6 +15058,41 @@
         "scene dynamics"
       ],
       "added_at": "2026-12-09T22:27:27.811968+00:00"
+    },
+    {
+      "id": "2612.13083",
+      "arxiv_id": "2612.13083",
+      "title": "EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators",
+      "authors": [
+        "Jiamei Ren",
+        "Zihao Mao",
+        "Peng Qiu",
+        "Chao Wang",
+        "Wenjie Song"
+      ],
+      "published": "2026-12-08",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.13083",
+      "pdf_url": "https://arxiv.org/pdf/2612.13083",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/cbe3fd639463fdc9e0c7c20aadc3c3c22d958b0b",
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦主动感知与重建，主要研究问题可概括为：EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Mobile manipulators equipped with articulated wrist cameras enable flexible observation of narrow recesses and occluded interiors beyond the view of chassis-mounted sensors.",
+      "why_it_matters": "与主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "active perception",
+        "exploration"
+      ],
+      "added_at": "2026-12-10T19:16:18.815858+00:00"
     },
     {
       "id": "2612.10264",
@@ -17470,6 +17548,40 @@
         "vlm"
       ],
       "added_at": "2026-12-08T21:45:14.030013+00:00"
+    },
+    {
+      "id": "2612.08790",
+      "arxiv_id": "2612.08790",
+      "title": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting",
+      "authors": [
+        "Ke Luo",
+        "Wei Zhai",
+        "Yang Cao"
+      ],
+      "published": "2026-12-05",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.08790",
+      "pdf_url": "https://arxiv.org/pdf/2612.08790",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Predicting how a dynamic 3D scene moves and appears from novel viewpoints in the future using only historical video frames is a central problem for robotic planning, physical simulation, and embodied world models.",
+      "why_it_matters": "与世界模型、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2026-12-10T19:16:15.705344+00:00"
     },
     {
       "id": "2612.07823",
@@ -55184,135 +55296,31 @@
   ],
   "briefing": {
     "text": "",
-    "added": 16,
-    "at": "2026-12-10T06:41:59.570690+00:00",
+    "added": 3,
+    "at": "2026-12-10T19:16:21.816913+00:00",
     "new": [
       {
-        "t": "Adaptive Spatial Reasoning with Evolving Visual Expert Selection",
-        "u": "https://arxiv.org/abs/2612.15172",
+        "t": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+        "u": "https://arxiv.org/abs/2612.14252",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Adaptive Spatial Reasoning with Evolving Visual Expert Selection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Follow the BEEP: Belief over Entities for Embodied Spatial Perception。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
-        "u": "https://arxiv.org/abs/2612.15254",
+        "t": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting",
+        "u": "https://arxiv.org/abs/2612.08790",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
-        "u": "https://arxiv.org/abs/2612.15093",
+        "t": "EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators",
+        "u": "https://arxiv.org/abs/2612.13083",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
-        "u": "https://arxiv.org/abs/2612.15479",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning",
-        "u": "https://arxiv.org/abs/2612.15255",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Soft Aerial Grasping with GP-Corrected Constant-Curvature Whole Body Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction",
-        "u": "https://arxiv.org/abs/2612.15179",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：AgentReconArena: Benchmarking VLM Agents on 3D Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction",
-        "u": "https://arxiv.org/abs/2612.15307",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Rotation-Robust Aerial Person Detection with Merged Per-Angle Adapters",
-        "u": "https://arxiv.org/abs/2612.15213",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Rotation-Robust Aerial Person Detection with Merged Per-Angle Adapters。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FAWN: Future-Aligned World-Model Navigation",
-        "u": "https://arxiv.org/abs/2612.14854",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、地面 VLN，主要研究问题可概括为：FAWN: Future-Aligned World-Model Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting",
-        "u": "https://arxiv.org/abs/2612.14445",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Artisan3D: Reconstructing 3D Indoor Scenes with Agents that Disambiguate Geometry, Materials, and Lighting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization",
-        "u": "https://arxiv.org/abs/2612.15206",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：H2RBoxGeo: Weakly Supervised Rotated Box Learning for Cross-View Object Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
-        "u": "https://arxiv.org/abs/2612.15131",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction",
-        "u": "https://arxiv.org/abs/2612.14553",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Gaze-Aware VLMs for Object Grounding in Human-Robot Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-        "u": "https://arxiv.org/abs/2612.14377",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、多模态大模型与智能体，主要研究问题可概括为：MobileRUA: An Agent Framework for Household Mobile Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-        "u": "https://arxiv.org/abs/2612.15487",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
-        "u": "https://arxiv.org/abs/2612.15336",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦主动感知与重建，主要研究问题可概括为：EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
