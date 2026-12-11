@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:16:21.816891+00:00",
+  "updated_at": "2026-12-11T03:02:51.090913+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -3453,54 +3453,6 @@
       "added_at": "2026-09-16T09:07:09.714246+00:00"
     },
     {
-      "id": "2609.13082",
-      "arxiv_id": "2609.13082",
-      "title": "Embodied-BenchForge: A Closed-Loop Agentic Workflow for Embodied Benchmark Construction",
-      "authors": [
-        "Baoyang Jiang",
-        "Fengchun Zhang",
-        "Leyuan Wang",
-        "Haotian Li",
-        "Yida Wang",
-        "Zhe Ji",
-        "Jinshan Lai",
-        "Xi Ren",
-        "Danyang Li",
-        "Zheng Yang",
-        "Jianwei Hu",
-        "Qiang Ma"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.13082",
-      "pdf_url": "https://arxiv.org/pdf/2609.13082",
-      "code_url": "",
-      "categories": [
-        "cs.AI"
-      ],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 6,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该文提出具身基准自动构建框架Embodied-BenchForge，以技能编排合成产物并用依赖图追踪，配合需求引导的验证与局部修复闭环，生成离线EQA与交互式具身基准，并评测多种模型能力。",
-      "change_zh": "相比只覆盖单一环节或固定环境的常规基准构建方式，本文将整条构建流水线统一为智能体闭环合成：以可复用技能编排产物生成，用依赖图记录中间产物，验证失败时按溯源做局部重执行或上游回滚，防止局部缺陷扩散至最终基准。",
-      "why_it_matters": "该工作直接充实具身基准与评测线，提供低成本、可验证地批量生成EQA与交互式具身评测的流水线，其闭环验证与修复机制亦可迁移到导航类评测数据生产；摘要未提UAV搜索或ObjectNav，直接关联待正文验证。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "agentic",
-        "benchmark",
-        "evaluation",
-        "mllm"
-      ],
-      "added_at": "2026-09-14T20:45:38.080032+00:00"
-    },
-    {
       "id": "2610.12411",
       "arxiv_id": "2610.12411",
       "title": "GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping",
@@ -6472,50 +6424,6 @@
       "added_at": "2026-09-16T19:53:11.782260+00:00"
     },
     {
-      "id": "2609.12456",
-      "arxiv_id": "2609.12456",
-      "title": "PATH: Continuous Target Sensing among Autonomous Cooperative Drones",
-      "authors": [
-        "Heegyeong Kim",
-        "Alice James",
-        "Avishkar Seth",
-        "Endrowednes Kuantama",
-        "Jane Williamson",
-        "Yimeng Feng",
-        "Richard Han"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12456",
-      "pdf_url": "https://arxiv.org/pdf/2609.12456",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "UAV 目标搜索"
-      ],
-      "relevance_score": 10,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "PATH提出几何辅助的双无人机目标跟踪交接框架：发送机以RGB-D将目标重建为度量3D点，接收机估计相对位姿后投影为图像空间先验，经交叉视角互认握手验证后完成跟踪权转移，真机实验误差达厘米级。",
-      "change_zh": "相比依赖全局定位或外观匹配的常见交接路线，PATH改走几何路线：以度量三维点重建与相对位姿投影生成空间先验，并以双向互认握手显式验证候选目标，规避视觉特征歧义，且通信量低于16kB/s。",
-      "why_it_matters": "对UAV持续目标搜索与侦察价值直接：单机续航受限是多机协同的动因，PATH使跟踪权能在异视角无人机间可靠交接，支撑长时程搜救与监视；其几何先验加双向验证思路亦可借鉴到多智能体目标发现的交接环节。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "aerial",
-        "drone",
-        "geometry",
-        "localization",
-        "uav"
-      ],
-      "added_at": "2026-09-14T09:57:24.744479+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -7728,42 +7636,6 @@
         "real robot"
       ],
       "added_at": "2026-09-15T20:07:55.593240+00:00"
-    },
-    {
-      "id": "2609.12345",
-      "arxiv_id": "2609.12345",
-      "title": "ParaRecover: A Process-Level Benchmark for Error Localization and Recovery in Parallel Tool-Use Agents",
-      "authors": [
-        "Bowen Guan",
-        "Zhentao Yin",
-        "Yanming Shen"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12345",
-      "pdf_url": "https://arxiv.org/pdf/2609.12345",
-      "code_url": "https://github.com/gbw206/ParaRecover",
-      "categories": [],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "ParaRecover是面向多轮并行工具使用智能体的过程级基准，基于14类错误类型构建10626个实例，提出SDE量规从结构完整性、诊断推理与策略演化三方面评估恢复能力，并发现十余个主流LLM在错误传播与重规划上仍有明显短板。",
-      "change_zh": "常规基准仅看最终任务成功或单次调用对错，本文转向过程级错误定位与恢复评估，聚焦多轮并行调用中错误跨依赖分支的级联传播，并以SDE量规把恢复能力拆解为结构完整性、诊断推理与策略演化，且该量规本身可作监督信号改进智能体。",
-      "why_it_matters": "属智能体工具使用与系统性评测技术线，直接价值在LLM智能体可靠性研究。对UAV主动目标搜索与ObjectNav等长程具身任务，其错误定位、反思恢复与重规划能力及过程级评测思路可迁移到导航智能体的失败处理与评测设计，但与导航本体无直接关联。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "localization"
-      ],
-      "added_at": "2026-09-15T09:40:44.070404+00:00"
     },
     {
       "id": "2610.12266",
@@ -10336,82 +10208,6 @@
       "added_at": "2026-09-15T09:41:22.868022+00:00"
     },
     {
-      "id": "2609.12837",
-      "arxiv_id": "2609.12837",
-      "title": "Parameter Sensitivity Analysis for Aerial LiDAR-Inertial Odometries in low-altitude flights",
-      "authors": [
-        "Robert Milijas",
-        "Jose Ramiro Martinez-de Dios",
-        "Stjepan Bogdan"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12837",
-      "pdf_url": "https://arxiv.org/pdf/2609.12837",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 7,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "在多种低空飞行LiDAR数据集上对FAST-LIO2与Cartographer做穷举网格搜索，结合皮尔逊相关与随机森林置换重要性量化各参数对ATE的影响，识别关键参数并给出简化调参流程与建议，94%案例ATE距最优仅5cm内。",
-      "change_zh": "常见LIO调参依赖人工经验试凑或单场景验证，本文改为系统性数据驱动的参数敏感性研究：穷举网格搜索加统计相关性与机器学习特征重要性分析，把调参经验转化为可复用的量化推荐和简化流程，而非提出新算法。",
-      "why_it_matters": "LIO是无人机低空自主飞行与目标搜索任务的定位基石，调参不当直接损害轨迹精度与任务可靠性；本文面向机载多类型LiDAR给出量化调参指南，可降低UAV真机部署与Sim2Real迁移的门槛，间接提升搜救、侦察等上层导航任务的定位稳定性。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "aerial",
-        "localization",
-        "odometry",
-        "slam"
-      ],
-      "added_at": "2026-09-14T09:57:54.102532+00:00"
-    },
-    {
-      "id": "2609.12502",
-      "arxiv_id": "2609.12502",
-      "title": "Communication-Constrained Multi-Robot Exploration With Adaptive Communication Windows",
-      "authors": [
-        "Ben Rossano",
-        "Jaein Lim",
-        "Jonathan P. How"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12502",
-      "pdf_url": "https://arxiv.org/pdf/2609.12502",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "MACE是去中心化多机器人探索框架，在预定通信窗口估计前往通信点的代价，将该决策建模为车辆定向问题变体，权衡通信收益与沿途探索，仿真中总探索时间最多降低23%。",
-      "change_zh": "常见路线依赖偶遇式通信或固定会合点，前者通信过少、后者绕行浪费。MACE将通信决策显式建模为带收益的定向问题，按需自适应安排通信窗口，并让赴约途中顺带探索，实现通信频率与探索效率的联合优化。",
-      "why_it_matters": "对主动感知与多机器人探索技术线有直接价值：真实搜救侦察中通信常受限，MACE的通信—探索权衡机制可迁移到多无人机协同搜索与分布式建图任务，为间歇通信下的导航智能体信息共享策略提供参考。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "exploration",
-        "geometry"
-      ],
-      "added_at": "2026-09-14T16:31:08.172509+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -12141,89 +11937,6 @@
       "added_at": "2026-09-16T19:52:47.787290+00:00"
     },
     {
-      "id": "2609.12959",
-      "arxiv_id": "2609.12959",
-      "title": "Distributed Stochastic Optimal Control for Pattern-Oriented Swarms",
-      "authors": [
-        "Qingrui Zhang",
-        "Chenghao Yu",
-        "Feng Xue",
-        "Xintong Wang"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12959",
-      "pdf_url": "https://arxiv.org/pdf/2609.12959",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出基于GRF的分布式随机最优控制框架，将集群协调表述为贝叶斯推断，用无迹变换传播不确定性实现安全避障，以隐式密度场编码队形支持自愈重构，经仿真与室内外真机集群实验验证。",
-      "change_zh": "常见集群编队依赖显式智能体-目标分配，本文把GRF扩展至时间域，将协调统一为贝叶斯推断，队形以密度场隐式表达并与分配解耦，从而天然获得分布式自愈与弹性重构，并显式传播动态障碍与邻机不确定性保障安全。",
-      "why_it_matters": "为UAV自主飞行提供不确定性感知的分布式安全避障与运动控制，可支撑搜救侦察中的多机协同搜索与目标安全接近；15机室内与4机室外真机部署体现扎实的sim2real验证，对状态估计与控制及真机部署线均有参考价值。",
-      "relevance_rating": 6,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 19,
-      "keywords": [
-        "deployment",
-        "uav"
-      ],
-      "added_at": "2026-09-14T09:59:14.250606+00:00"
-    },
-    {
-      "id": "2609.12747",
-      "arxiv_id": "2609.12747",
-      "title": "Assisted Spatial Cognition Through Vision-Language Models",
-      "authors": [
-        "H. Riaz",
-        "J. B. Fernandez",
-        "I. Mills",
-        "D. Hickey",
-        "F. Cleary",
-        "M. I. Ali"
-      ],
-      "published": "2026-09-11",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.12747",
-      "pdf_url": "https://arxiv.org/pdf/2609.12747",
-      "code_url": "",
-      "categories": [
-        "cs.AI"
-      ],
-      "topics": [
-        "空间智能"
-      ],
-      "relevance_score": 5,
-      "citation_count": 0,
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/c7b73ff227730bcaa2cc05d2f22e6193bc041879",
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "面向视障与神经多样性用户的辅助导航框架：手机单目RGB视频经SLAM3R实时生成稠密点云，SpatialLM输出结构化3D场景，本地LLM生成场景描述与目标距离，多环境视频验证3D场景理解与目标定位精度。",
-      "change_zh": "相比依赖预设路线、缺乏3D理解的常见助盲导航，该工作转向实时稠密重建与结构化场景理解：免参考点的多点云对齐后，由本地LLM对建筑元素和朝向目标框做空间推理与测距，注重端侧隐私；但组件多为已有模型，创新主要在系统组合层面。",
-      "why_it_matters": "其结构化3D场景（建筑元素+朝向目标框+精确距离）正是ObjectNav目标定位所需的空间先验；单目RGB实时稠密重建对载荷受限的UAV目标搜索有直接参考价值，端侧LLM部署契合机载低时延自主需求，为感知-推理一体化落地提供可复用管线。",
-      "relevance_rating": 7,
-      "rigor_rating": 5,
-      "venue_verified": false,
-      "score": 19,
-      "keywords": [
-        "3d scene",
-        "evaluation",
-        "slam",
-        "spatial reasoning",
-        "vlm"
-      ],
-      "added_at": "2026-09-14T20:46:51.476650+00:00"
-    },
-    {
       "id": "2610.03400",
       "arxiv_id": "2610.03400",
       "title": "Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning",
@@ -12540,6 +12253,195 @@
         "world model"
       ],
       "added_at": "2026-09-18T08:54:45.554191+00:00"
+    },
+    {
+      "id": "2612.16058",
+      "arxiv_id": "2612.16058",
+      "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
+      "authors": [
+        "Yelin Heo",
+        "Jin Hyun Kim",
+        "Sungeun Hong",
+        "Daekyum Kim"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.16058",
+      "pdf_url": "https://arxiv.org/pdf/2612.16058",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体",
+        "状态估计与控制"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Part grounding requires locating specific object parts while recognizing when they cannot be visually grounded.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "localization",
+        "vlm"
+      ],
+      "added_at": "2026-12-11T03:02:25.873885+00:00"
+    },
+    {
+      "id": "2612.16106",
+      "arxiv_id": "2612.16106",
+      "title": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+      "authors": [
+        "Peiran Peng",
+        "Zhenghao Hu",
+        "Shiqi Huang",
+        "Haolin Song",
+        "Runqin Xu",
+        "Pin Lv"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.16106",
+      "pdf_url": "https://arxiv.org/pdf/2612.16106",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Round-the-clock wide-area surveillance often requires detecting targets only a few pixels wide under varying illumination, motivating paired visible--thermal (RGBT) sensing.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "drone"
+      ],
+      "added_at": "2026-12-11T03:02:35.484891+00:00"
+    },
+    {
+      "id": "2612.16092",
+      "arxiv_id": "2612.16092",
+      "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+      "authors": [
+        "Songxiao Yang",
+        "Pengyu Dai",
+        "Haolin Wang",
+        "Junmu Peng",
+        "Jian Song",
+        "Hongruixuan Chen",
+        "Shinya Takamaeda-Yamazaki",
+        "Yafei Ou"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.16092",
+      "pdf_url": "https://arxiv.org/pdf/2612.16092",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Plain radiography is widely used for musculoskeletal (MSK) assessment, including inflammatory joint-damage scoring, skeletal-maturity estimation, fracture characterization, and bone tumor evaluation.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2026-12-11T03:02:38.609045+00:00"
+    },
+    {
+      "id": "2612.16083",
+      "arxiv_id": "2612.16083",
+      "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+      "authors": [
+        "Hyomin Kim",
+        "Seohwan Yun",
+        "Ye Rin Kim",
+        "Donghwan Chi",
+        "Yongjin Kim",
+        "Doyup Lee",
+        "Sungwoong Kim"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.16083",
+      "pdf_url": "https://arxiv.org/pdf/2612.16083",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：ShotFix: Agentic Tree Search for Multi-Shot Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left ",
+      "why_it_matters": "与多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "vlm"
+      ],
+      "added_at": "2026-12-11T03:02:41.716244+00:00"
+    },
+    {
+      "id": "2612.15966",
+      "arxiv_id": "2612.15966",
+      "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+      "authors": [
+        "Huanran Li",
+        "Zeinab Sadeghipour",
+        "Majid Laali",
+        "Sait Cakmak",
+        "Elizabeth Santorella",
+        "Maximilian Balandat",
+        "Houssam Nassif"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.15966",
+      "pdf_url": "https://arxiv.org/pdf/2612.15966",
+      "code_url": "https://github.com/facebookresearch/benchmarking-with-surrogates-paper",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Surrogate-based benchmarking replaces expensive function evaluations in black-box optimization (BBO) with a cheap regression model fit to logged data.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2026-12-11T03:02:44.967901+00:00"
     },
     {
       "id": "2612.15172",
@@ -13247,6 +13149,120 @@
         "vlm"
       ],
       "added_at": "2026-12-10T19:16:12.598567+00:00"
+    },
+    {
+      "id": "2612.15907",
+      "arxiv_id": "2612.15907",
+      "title": "Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation",
+      "authors": [
+        "Miguel Gil-Castilla",
+        "Mrunal Sarvaiya",
+        "Guillermo Heredia",
+        "Anibal Ollero",
+        "Giuseppe Loianno"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.15907",
+      "pdf_url": "https://arxiv.org/pdf/2612.15907",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Aerial robots are versatile platforms for efficient package transportation in safety-critical scenarios, but reliable long-horizon mission execution requires effective collaboration with human supervisors.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "vlm"
+      ],
+      "added_at": "2026-12-11T03:02:29.187944+00:00"
+    },
+    {
+      "id": "2612.15711",
+      "arxiv_id": "2612.15711",
+      "title": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+      "authors": [
+        "Armin Danesh Pazho",
+        "Ghazal Alinezhad Noghre",
+        "Shanle Yao",
+        "Babak Rahimi Ardabili",
+        "Dominick Reilly",
+        "Srijan Das",
+        "Hamed Tabkhi"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.15711",
+      "pdf_url": "https://arxiv.org/pdf/2612.15711",
+      "code_url": "https://github.com/TeCSAR-UNCC/ARAL",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Action recognition research has advanced rapidly, yet widely used benchmarks still underrepresent the conditions encountered in real-world surveillance, where cameras are elevated, viewpoints are oblique, and subjects ar",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-11T03:02:32.297282+00:00"
+    },
+    {
+      "id": "2612.15895",
+      "arxiv_id": "2612.15895",
+      "title": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+      "authors": [
+        "Ankita Nayak",
+        "Burak Bartan",
+        "Taras Sereda",
+        "Natalie Serrino"
+      ],
+      "published": "2026-12-09",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.15895",
+      "pdf_url": "https://arxiv.org/pdf/2612.15895",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.DC"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large language model (LLM) agents can now generate high-performance kernels for GPUs and other accelerators, reporting ever-larger speedups over reference baselines.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-11T03:02:48.090110+00:00"
     },
     {
       "id": "2612.12714",
@@ -55296,31 +55312,71 @@
   ],
   "briefing": {
     "text": "",
-    "added": 3,
-    "at": "2026-12-10T19:16:21.816913+00:00",
+    "added": 8,
+    "at": "2026-12-11T03:02:51.090939+00:00",
     "new": [
       {
-        "t": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-        "u": "https://arxiv.org/abs/2612.14252",
+        "t": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
+        "u": "https://arxiv.org/abs/2612.16058",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Follow the BEEP: Belief over Entities for Embodied Spatial Perception。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting",
-        "u": "https://arxiv.org/abs/2612.08790",
+        "t": "Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation",
+        "u": "https://arxiv.org/abs/2612.15907",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators",
-        "u": "https://arxiv.org/abs/2612.13083",
+        "t": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+        "u": "https://arxiv.org/abs/2612.15711",
         "r": null,
         "g": null,
-        "s": "该工作聚焦主动感知与重建，主要研究问题可概括为：EnRoute3D: Active 3D Exploration in Occluded Spaces with Mobile Manipulators。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/TeCSAR-UNCC/ARAL"
+      },
+      {
+        "t": "RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection",
+        "u": "https://arxiv.org/abs/2612.16106",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：RECON: A Recover-and-Convert Network for RGBT Tiny Object Detection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
+        "u": "https://arxiv.org/abs/2612.16092",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+        "u": "https://arxiv.org/abs/2612.16083",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：ShotFix: Agentic Tree Search for Multi-Shot Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+        "u": "https://arxiv.org/abs/2612.15966",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/facebookresearch/benchmarking-with-surrogates-paper"
+      },
+      {
+        "t": "Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation",
+        "u": "https://arxiv.org/abs/2612.15895",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
