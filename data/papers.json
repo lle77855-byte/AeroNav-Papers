@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:26:00.173791+00:00",
+  "updated_at": "2026-12-12T01:21:35.159799+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -6386,42 +6386,6 @@
         "world model"
       ],
       "added_at": "2026-09-17T14:38:57.862728+00:00"
-    },
-    {
-      "id": "2609.13845",
-      "arxiv_id": "2609.13845",
-      "title": "LePlanner: An Iterative Amortized Controller For World Models",
-      "authors": [
-        "Saksham Bansal",
-        "Om Naphade",
-        "Chayan Aggarwal",
-        "Vrishin M"
-      ],
-      "published": "2026-09-12",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.13845",
-      "pdf_url": "https://arxiv.org/pdf/2609.13845",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "LePlanner提出一种基于冻结世界模型的迭代摊销控制器，以到达并保持目标的目标函数训练，在导航、接触操作与连续控制环境中以远低于在线搜索的计算量匹配或超越CEM、MPPI等搜索规划器。",
-      "change_zh": "相比依赖CEM/MPPI在线搜索（高延迟）或单步前向摊销策略（多模态任务退化）的常见路线，该工作学习轻量迭代控制器在冻结世界模型潜空间中构造并精炼动作序列，用到达即保持目标解决滚动重规划下的拖延问题，把搜索结构摊销进策略。",
-      "why_it_matters": "直接推进'用于导航与规划的世界模型'核心线：将在线搜索摊销为低延迟控制器，对需高频重规划的UAV主动目标搜索与ObjectNav的实时决策有参考价值；但评测以操作与低维控制为主，导航环境占比较小，向真实具身导航迁移仍待验证。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "evaluation",
-        "world model"
-      ],
-      "added_at": "2026-09-16T19:53:11.782260+00:00"
     },
     {
       "id": "2610.10388",
