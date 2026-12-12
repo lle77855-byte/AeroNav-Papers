@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:21:35.159799+00:00",
+  "updated_at": "2026-12-12T19:19:36.732812+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -13189,6 +13189,50 @@
         "geometry"
       ],
       "added_at": "2026-12-11T08:25:57.172851+00:00"
+    },
+    {
+      "id": "2612.17181",
+      "arxiv_id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "authors": [
+        "Junwei He",
+        "Hongbo Ma",
+        "Qinfeng Xiao",
+        "Jiakui Hu",
+        "Heyuan Li",
+        "Xiangchen Yin",
+        "Meng Luo",
+        "Runyi Yang",
+        "Liaoyuan Fan",
+        "Yapeng Mi",
+        "Song Wang",
+        "Yanjun Zhao"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.17181",
+      "pdf_url": "https://arxiv.org/pdf/2612.17181",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "空间智能",
+        "世界模型"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing.",
+      "why_it_matters": "与具身基准与评测、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-12T19:19:33.731954+00:00"
     },
     {
       "id": "2612.15172",
@@ -56059,167 +56103,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 20,
-    "at": "2026-12-11T08:26:00.173811+00:00",
+    "added": 1,
+    "at": "2026-12-12T19:19:36.732839+00:00",
     "new": [
       {
-        "t": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
-        "u": "https://arxiv.org/abs/2612.16950",
+        "t": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+        "u": "https://arxiv.org/abs/2612.17181",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SOPAN: Turning Scene Understanding into Aerial Object Navigation",
-        "u": "https://arxiv.org/abs/2612.16723",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：SOPAN: Turning Scene Understanding into Aerial Object Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness",
-        "u": "https://arxiv.org/abs/2612.16456",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Adaptive Fast-Slow UAV Navigation with Scene Complexity Awareness。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "u": "https://arxiv.org/abs/2612.17347",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-        "u": "https://arxiv.org/abs/2612.17071",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
-        "u": "https://arxiv.org/abs/2612.17206",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
-        "u": "https://arxiv.org/abs/2612.16773",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
-        "u": "https://arxiv.org/abs/2612.17228",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins",
-        "u": "https://arxiv.org/abs/2612.17098",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：INSIGHTS: a High-Density, Multi-Metropolitan-Scale Aerial LiDAR Dataset for Transportation Digital Twins。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
-        "u": "https://arxiv.org/abs/2612.16866",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：REVEAL: Agentic In-Hand Manipulation for Visual Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents",
-        "u": "https://arxiv.org/abs/2612.17174",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/HiDream-ai/MM-SkillRouter"
-      },
-      {
-        "t": "Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision",
-        "u": "https://arxiv.org/abs/2612.16999",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Vfly: Learning Visual Dynamics for Drone Flight",
-        "u": "https://arxiv.org/abs/2612.16377",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Vfly: Learning Visual Dynamics for Drone Flight。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Bi-level Trajectory Optimization and Robustness Evaluation",
-        "u": "https://arxiv.org/abs/2612.16277",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：Bi-level Trajectory Optimization and Robustness Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents",
-        "u": "https://arxiv.org/abs/2612.16165",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦规划智能体、多模态大模型与智能体，主要研究问题可概括为：Spatially-Grounded Lifelong Memory for Safe Task Planning of Embodied Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
-        "u": "https://arxiv.org/abs/2612.17277",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents",
-        "u": "https://arxiv.org/abs/2612.17240",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2612.17077",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、空间智能，主要研究问题可概括为：L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
-        "u": "https://arxiv.org/abs/2612.17128",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Natural Emergence of Cross-Modal Features in VLM Residual Streams。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models",
-        "u": "https://arxiv.org/abs/2612.17065",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：CurlScore: Non-Conservative Geometry for OOD Detection in Diffusion Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
