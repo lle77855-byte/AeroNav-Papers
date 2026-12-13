@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:19:36.732812+00:00",
+  "updated_at": "2026-12-13T01:48:48.180381+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -1958,52 +1958,6 @@
         "multimodal agent"
       ],
       "added_at": "2026-09-15T09:38:06.339997+00:00"
-    },
-    {
-      "id": "2609.14561",
-      "arxiv_id": "2609.14561",
-      "title": "GLAM: Training a latent world model over global spatiotemporal memory for active exploration and navigation",
-      "authors": [
-        "I-Tak Ieong",
-        "Ruizhi Feng",
-        "Zhaoyang Lu",
-        "Yifei Cao",
-        "Jiayao Zhao",
-        "Leon Li",
-        "Senhua Zhu",
-        "Wenbo Ding"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.14561",
-      "pdf_url": "https://arxiv.org/pdf/2609.14561",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 8,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "GLAM在全局时空记忆上训练目标条件潜空间世界模型，以JEPA式潜预测联合预测未来地图token与机器人中心航点潜变量并解码为导航方案，在HM3D ObjectNav上超越复现的BSC-Nav。",
-      "change_zh": "常见导航世界模型多在RGB/图像空间重建未来观测，GLAM改为在全局时空记忆的地图级潜token上做JEPA式联合预测，让未来空间演化与导航意图共享同一潜空间，直接解出航点而非再经图像解码。摘要未提及消融实验，验证仅限受控子集与单一基线。",
-      "why_it_matters": "直接推进ObjectNav与导航世界模型：把记忆、预测与规划统一进地图潜空间，为主动探索提供可学习的前向模型；其「预测未来地图+航点」范式有望迁移到UAV主动目标搜索中的前瞻探索与目标接近决策。",
-      "relevance_rating": 10,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "exploration",
-        "objectnav",
-        "semantic navigation",
-        "spatial memory",
-        "waypoint",
-        "world model"
-      ],
-      "added_at": "2026-09-15T09:35:39.587966+00:00"
     },
     {
       "id": "2610.12126",
@@ -6343,51 +6297,6 @@
       "added_at": "2026-09-16T09:16:19.446349+00:00"
     },
     {
-      "id": "2609.16074",
-      "arxiv_id": "2609.16074",
-      "title": "World-Action Models for Robot Learning and Control: A Survey",
-      "authors": [
-        "Zuxing Lu",
-        "Hongjia Zhai",
-        "Guanzhi Wang",
-        "Huajian Zeng",
-        "Jiaqi Yang",
-        "Jingyu Liu",
-        "Lei Cheng",
-        "Yuantai Zhang",
-        "Yuheng Qiu",
-        "Zezhou Cheng",
-        "Ivan Laptev",
-        "Danfei Xu"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.16074",
-      "pdf_url": "https://arxiv.org/pdf/2609.16074",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文是世界-动作模型（WAM）的机器人导向综述，将未来世界预测与可执行动作生成耦合，给出统一分类法，并总结其在操控、导航与自动驾驶中的应用及数据集与评测基准。",
-      "change_zh": "相比孤立研究世界模型或反应式VLA策略的常见路线，本文将预测与动作生成统一为WAM框架，厘清其与世界模型、基于模型强化学习、动作条件视频生成及VLA的边界，系统梳理表征、转移建模、动作接口与训练范式。",
-      "why_it_matters": "该综述为导航与规划用世界模型技术线提供统一视角和评测梳理，预测加动作生成的思路可启发UAV主动目标搜索的前瞻规划与ObjectNav长程决策；但作为综述，其价值主要在于梳理脉络而非提出新方法。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "benchmark",
-        "instruction",
-        "world model"
-      ],
-      "added_at": "2026-09-17T14:38:57.862728+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -7561,45 +7470,6 @@
         "waypoint"
       ],
       "added_at": "2026-09-16T09:07:58.269227+00:00"
-    },
-    {
-      "id": "2609.14567",
-      "arxiv_id": "2609.14567",
-      "title": "Learning Multi-Agent Task Assignment and Navigation in the Factory: from Simulation to Real Robots",
-      "authors": [
-        "Abdalwhab Bakheet Mohamed Abdalwhab",
-        "Giovanni Beltrame",
-        "David St-Onge"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.14567",
-      "pdf_url": "https://arxiv.org/pdf/2609.14567",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.LG"
-      ],
-      "topics": [
-        "真机与 Sim2Real"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出融合2D激光雷达与任务状态的去中心化多智能体强化学习方法FMAPPO，用于工厂多机器人机床看管的任务分配与安全导航，完成高保真仿真到真机的完整部署验证。",
-      "change_zh": "相比将任务分配与导航割裂、依赖中心化调度的常见MARL路线，该方法把激光雷达测量与任务状态融合进MAPPO策略，一体化学习去中心化任务分配与导航，并给出完整sim2real流程及指令更新频率敏感性分析。",
-      "why_it_matters": "其去中心化多机导航与sim2real部署范式可迁移到UAV多机协同目标搜索与多机器人ObjectNav，激光与任务状态融合策略及真机部署经验，对降低相关导航任务落地风险具有直接参考价值。",
-      "relevance_rating": 7,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "deployment",
-        "evaluation",
-        "real robot"
-      ],
-      "added_at": "2026-09-15T20:07:55.593240+00:00"
     },
     {
       "id": "2610.12266",
@@ -10095,83 +9965,6 @@
       "added_at": "2026-09-16T09:15:36.559276+00:00"
     },
     {
-      "id": "2609.14426",
-      "arxiv_id": "2609.14426",
-      "title": "Learning-Based Dynamic Obstacle Avoidance for a UAV Using Only Three Range Sensors",
-      "authors": [
-        "Mohammad Reza Ranjbar Divkoti",
-        "A. Pedro Aguiar"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.14426",
-      "pdf_url": "https://arxiv.org/pdf/2609.14426",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "eess.SY"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 8,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出仅依赖三个定向测距传感器的无人机运动规划框架，将行为栅格地图与PPO深度强化学习结合，在未知动态环境中实现定高、仅偏航可控约束下的实时静动态避障与目标到达。",
-      "change_zh": "常见路线依赖激光雷达或视觉稠密感知并用MPC等经典规划；本文的改变在于状态表征与策略协同设计：用行为栅格图聚合三路稀疏测距构建结构化局部表示，使PPO在极端部分可观测、非完整约束下实现可靠避障，摆脱稠密传感器依赖。",
-      "why_it_matters": "对UAV主动目标搜索支撑直接：搜救与侦察中无人机需在动态杂乱环境安全接近目标，该方案以三个低成本测距实现实时避障与到达并经真机验证，为小型平台的接近阶段与sim2real部署提供轻量基线；与ObjectNav的语义目标导航关联较弱。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "aerial",
-        "model predictive control",
-        "motion planning",
-        "uav"
-      ],
-      "added_at": "2026-09-15T09:36:19.207470+00:00"
-    },
-    {
-      "id": "2609.14297",
-      "arxiv_id": "2609.14297",
-      "title": "Multi-Task Visual Perception Network with LLM Conditioning for Autonomous Navigation",
-      "authors": [
-        "Praveen Kumar",
-        "K. R. Guruprasad",
-        "Tushar Sandhan"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.14297",
-      "pdf_url": "https://arxiv.org/pdf/2609.14297",
-      "code_url": "https://github.com/PraveenSingh24/VL-Navigation",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出免全局地图的服务机器人导航框架：多任务视觉感知网络结合LLM理解文本/语音指令，依据局部视觉线索生成顺序动作计划，并相对即时目标重置定位以抑制里程计漂移，真机与仿真实验均优于对比方法。",
-      "change_zh": "常见路线依赖全局一致地图加全局路径规划，漂移累积会使其长期失效；本文彻底放弃全局地图，用LLM把指令转为基于局部视觉与自中心几何的顺序动作计划，并以即时目标为参考重置定位，把漂移控制为最小累积。",
-      "why_it_matters": "对地面VLN与ObjectNav提供了免全局地图的长期运行思路：以局部视觉和即时目标重置定位可缓解长时程漂移，LLM解析指令降低对精确地图先验的依赖，对UAV大范围搜救等缺乏可靠全局定位场景的主动目标搜索亦有借鉴价值。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "instruction",
-        "localization",
-        "odometry"
-      ],
-      "added_at": "2026-09-15T09:41:22.868022+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -10835,43 +10628,6 @@
         "exploration"
       ],
       "added_at": "2026-09-15T20:12:30.150701+00:00"
-    },
-    {
-      "id": "2609.14806",
-      "arxiv_id": "2609.14806",
-      "title": "Belief-Adaptive Online Autonomy for Quadrotor UAV Navigation under GNSS Degradation in Urban Environments",
-      "authors": [
-        "Deepak Kumar Panda",
-        "Weisi Guo"
-      ],
-      "published": "2026-09-13",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.14806",
-      "pdf_url": "https://arxiv.org/pdf/2609.14806",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "eess.SY"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 5,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "针对城市空域GNSS多径、遮挡与延迟引入的非平稳相关误差，该文在EKF融合框架中加入GNSS信任隐状态建模、二阶在线信念自适应与延迟感知乱序量测处理，仿真场景中估计与跟踪误差低于朴素、自适应与一阶基线。",
-      "change_zh": "相比常见的反应式协方差调节或依赖离线训练的GNSS质量评估，本文将GNSS信任显式建模为潜变量信念状态，利用EKF一致性信号做二阶在线更新，同时调制量测权重与多径偏差不确定性，并处理乱序延迟量测，无需环境先验或离线训练，可直插现有飞控管线。",
-      "why_it_matters": "城市低空的UAV目标搜索、侦察与航迹跟随高度依赖GNSS-IMU融合的可靠性；该工作为多径与随机延迟退化场景提供无需先验的信任自适应估计底座，有望提升空域自主任务在复杂城市环境下的鲁棒性，但对地面ObjectNav等路线的直接价值有限。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 20,
-      "keywords": [
-        "evaluation",
-        "uav"
-      ],
-      "added_at": "2026-09-15T20:03:31.260911+00:00"
     },
     {
       "id": "2610.12458",
