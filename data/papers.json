@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:22:10.776096+00:00",
+  "updated_at": "2026-12-14T20:28:27.417435+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -12314,6 +12314,44 @@
         "evaluation"
       ],
       "added_at": "2026-12-14T08:22:04.624027+00:00"
+    },
+    {
+      "id": "2612.17885",
+      "arxiv_id": "2612.17885",
+      "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+      "authors": [
+        "Amirhossein Dabiriaghdam",
+        "Amirhossein Abaskohi",
+        "Mir Rayat Imtiaz Hossain",
+        "Adyesha Singhdeo",
+        "Lele Wang",
+        "Giuseppe Carenini"
+      ],
+      "published": "2026-12-11",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.17885",
+      "pdf_url": "https://arxiv.org/pdf/2612.17885",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DashWorld: Benchmarking Visual World Modeling on Dashboards。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Interactive dashboards are critical for data analysis in healthcare, business, and other domains.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "vlm",
+        "world model"
+      ],
+      "added_at": "2026-12-14T20:28:24.416630+00:00"
     },
     {
       "id": "2612.16058",
@@ -56275,23 +56313,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 2,
-    "at": "2026-12-14T08:22:10.776122+00:00",
+    "added": 1,
+    "at": "2026-12-14T20:28:27.417459+00:00",
     "new": [
       {
-        "t": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
-        "u": "https://arxiv.org/abs/2612.18644",
+        "t": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+        "u": "https://arxiv.org/abs/2612.17885",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
-        "u": "https://arxiv.org/abs/2612.17692",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DashWorld: Benchmarking Visual World Modeling on Dashboards。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
