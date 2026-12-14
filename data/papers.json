@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:40:51.070195+00:00",
+  "updated_at": "2026-12-14T08:22:10.776096+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -12282,6 +12282,40 @@
       "added_at": "2026-12-14T07:40:48.069266+00:00"
     },
     {
+      "id": "2612.18644",
+      "arxiv_id": "2612.18644",
+      "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+      "authors": [
+        "Bill Kay",
+        "Bhaskarjit Sarmah",
+        "Stefano Pasquali"
+      ],
+      "published": "2026-12-11",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.18644",
+      "pdf_url": "https://arxiv.org/pdf/2612.18644",
+      "code_url": "",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "evaluation"
+      ],
+      "added_at": "2026-12-14T08:22:04.624027+00:00"
+    },
+    {
       "id": "2612.16058",
       "arxiv_id": "2612.16058",
       "title": "Point or Abstain: A Benchmark and Training-Free Method for Part Grounding with LVLMs",
@@ -13333,6 +13367,44 @@
         "waypoint"
       ],
       "added_at": "2026-12-14T07:40:16.537874+00:00"
+    },
+    {
+      "id": "2612.17692",
+      "arxiv_id": "2612.17692",
+      "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+      "authors": [
+        "Itamar Mishani",
+        "Mukund Krishnakumar",
+        "Oren Salzman",
+        "Maxim Likhachev"
+      ],
+      "published": "2026-12-10",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.17692",
+      "pdf_url": "https://arxiv.org/pdf/2612.17692",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "topics": [
+        "世界模型",
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Composing diverse skills enables robots to solve long-horizon manipulation tasks.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "evaluation",
+        "world model"
+      ],
+      "added_at": "2026-12-14T08:22:07.775226+00:00"
     },
     {
       "id": "2612.15172",
@@ -56203,248 +56275,24 @@
   ],
   "briefing": {
     "text": "",
-    "added": 30,
-    "at": "2026-12-14T07:40:51.070218+00:00",
+    "added": 2,
+    "at": "2026-12-14T08:22:10.776122+00:00",
     "new": [
       {
-        "t": "ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.17877",
+        "t": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+        "u": "https://arxiv.org/abs/2612.18644",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：ViewFly: Semantic Viewpoint Goal Planning for Zero-Shot Aerial Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing",
-        "u": "https://arxiv.org/abs/2612.19001",
+        "t": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+        "u": "https://arxiv.org/abs/2612.17692",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
-      },
-      {
-        "t": "MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding",
-        "u": "https://arxiv.org/abs/2612.18889",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework",
-        "u": "https://arxiv.org/abs/2612.18392",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-        "u": "https://arxiv.org/abs/2612.18693",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-        "u": "https://arxiv.org/abs/2612.19038",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：ArcheOne-3D: Grounding Any 3D Object in the Wild。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/ArcheOne-AI/ArcheOne-3D"
-      },
-      {
-        "t": "SCOUT: A Robot-Aware Deployment Framework for Open-Vocabulary Detection on Resource-Constrained Mobile Robots",
-        "u": "https://arxiv.org/abs/2612.18078",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：SCOUT: A Robot-Aware Deployment Framework for Open-Vocabulary Detection on Resource-Constrained Mobile Robots。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
-        "u": "https://arxiv.org/abs/2612.18343",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation",
-        "u": "https://arxiv.org/abs/2612.18284",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、多模态大模型与智能体，主要研究问题可概括为：TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
-        "u": "https://arxiv.org/abs/2612.18237",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.18229",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CoSeek: Belief-Guided Regional Coordination for Decentralized Multi-Robot Target Search under Limited Communication",
-        "u": "https://arxiv.org/abs/2612.18679",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、具身基准与评测，主要研究问题可概括为：CoSeek: Belief-Guided Regional Coordination for Decentralized Multi-Robot Target Search under Limited Communication。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-        "u": "https://arxiv.org/abs/2612.19026",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
-        "u": "https://arxiv.org/abs/2612.18837",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification",
-        "u": "https://arxiv.org/abs/2612.17922",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Training-Free Open-Vocabulary Dense Mapping with Exchanged Semantic-Geometric Proposal-Verification。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-        "u": "https://arxiv.org/abs/2612.19037",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Compact Crack Skeletal Graph Vectorization via Learned Structural-Node Localization for Engineering Analysis",
-        "u": "https://arxiv.org/abs/2612.18799",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：Compact Crack Skeletal Graph Vectorization via Learned Structural-Node Localization for Engineering Analysis。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges",
-        "u": "https://arxiv.org/abs/2612.18928",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Agentic Intelligence at the Edge: Lifecycles, Orchestration, and System-Level Challenges。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges",
-        "u": "https://arxiv.org/abs/2612.18915",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2612.17761",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search",
-        "u": "https://arxiv.org/abs/2612.18940",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ST2Nav: Learning Spatio-Temporal Relations for Topological Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.18219",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、真机与 Sim2Real，主要研究问题可概括为：ST2Nav: Learning Spatio-Temporal Relations for Topological Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
-        "u": "https://arxiv.org/abs/2612.18892",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders",
-        "u": "https://arxiv.org/abs/2612.18818",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：Finding CAD Parts from Pictures: A Training-Free Benchmark of Open Image Encoders。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files",
-        "u": "https://arxiv.org/abs/2612.18809",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Exact-Geometry Retrieval of Mechanical Parts from B-rep CAD Files。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
-        "u": "https://arxiv.org/abs/2612.19017",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、具身基准与评测，主要研究问题可概括为：Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems",
-        "u": "https://arxiv.org/abs/2612.18882",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、具身基准与评测，主要研究问题可概括为：Beyond Better Algorithms: A European Perspective on AI Deployment for Distributed Energy Systems。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Agentic Artificial Intelligence for Distributed Large Multimodal Models",
-        "u": "https://arxiv.org/abs/2612.18534",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Agentic Artificial Intelligence for Distributed Large Multimodal Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2612.18798",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
-        "u": "https://arxiv.org/abs/2612.18769",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/hypervolve-ai/rsi-compass"
       }
     ]
   }
