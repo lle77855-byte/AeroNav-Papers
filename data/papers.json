@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:28:27.417435+00:00",
+  "updated_at": "2026-12-15T07:20:56.044347+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -3224,55 +3224,6 @@
       "added_at": "2026-09-17T09:14:23.267056+00:00"
     },
     {
-      "id": "2609.17198",
-      "arxiv_id": "2609.17198",
-      "title": "TIO-Former: Ultra-Lightweight 6-Directional ToF-Inertial Odometry for Nano-UAVs via a Streaming Causal Transformer",
-      "authors": [
-        "Yang Liu",
-        "Yifan He",
-        "Wenhao Zhao",
-        "Xiangyu Mo",
-        "Yang Xu",
-        "Hao Wei",
-        "Mingze Ma",
-        "Huan Li",
-        "Yifan Wu",
-        "Zipeng Dai",
-        "Xin Zhou",
-        "Fei Gao"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17198",
-      "pdf_url": "https://arxiv.org/pdf/2609.17198",
-      "code_url": "https://github.com/Ly041021/TIO-Former",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 10,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "提出面向纳米无人机的测距-惯性里程计TIO-Former：以IMU与六个轻量多区ToF阵列替代相机与光流，经双侧门控差分与IMU引导交叉注意力，流式因果Transformer保证算力内存有界，真机飞行显著降低位置误差。",
-      "change_zh": "相比光流与学习型惯性等纳米机常规路线，改用六个正交ToF阵列的稀疏测距与IMU紧耦合，并以局部KV缓存加Chunk-FIFO压缩记忆的流式因果Transformer，使推理开销与内存不随飞行时长增长，适配边缘端常时运行。",
-      "why_it_matters": "作为状态估计与控制线的核心工作，为纳米无人机提供15克级负载下的度量自运动锚点，是搜救侦察等UAV主动目标搜索与空中VLN在微型平台落地的底层前提；其有界内存流式架构与RISC-V真机部署也为边缘侧具身智能提供可复用范式。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "aerial",
-        "evaluation",
-        "odometry",
-        "state estimation",
-        "uav"
-      ],
-      "added_at": "2026-09-16T09:07:09.714246+00:00"
-    },
-    {
       "id": "2610.12411",
       "arxiv_id": "2610.12411",
       "title": "GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping",
@@ -4195,97 +4146,6 @@
         "r2r"
       ],
       "added_at": "2026-09-18T09:01:41.711093+00:00"
-    },
-    {
-      "id": "2609.16610",
-      "arxiv_id": "2609.16610",
-      "title": "EgoPathBench: Evaluating Zero-Shot Egocentric Waypoint Decision-Making in Vision-Language Models",
-      "authors": [
-        "Yang Zhao",
-        "Zhuo Chen",
-        "Xubo Yang"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.16610",
-      "pdf_url": "https://arxiv.org/pdf/2609.16610",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 7,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出EgoPathBench，一个第一人称路标导航决策基准，含五类任务与逾3.4万条数据，评测VLM在给定RGB图像与语言目标下选择可行路标和有序路线的能力；九个VLM最高仅28.3分，微调Qwen后大幅提升并泛化到外部空间基准。",
-      "change_zh": "相比以往只孤立评测方向、关系或目标识别的空间智能基准，该工作转为评测目标识别、动作后果评估、距离估计与路径规划相整合的第一人称路标决策，并在点智能体与具身几何两种约束下检验候选可行性与相邻边合法性，且每条路线题均附几何验证的参考路径并开放训练资源。",
-      "why_it_matters": "该基准量化暴露了当前VLM在具身约束下形成完整目标一致路线的短板（具身路径成功率仅2.9%），为地面VLN/ObjectNav乃至UAV目标搜索所依赖的VLM空间决策能力提供诊断工具；配套训练数据可将模型分数从3.9提升至38.9并泛化到外部空间基准，是改进导航基础模型的有效资源。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "geometry",
-        "spatial intelligence",
-        "vlm",
-        "waypoint"
-      ],
-      "added_at": "2026-09-16T09:08:22.219003+00:00"
-    },
-    {
-      "id": "2609.16697",
-      "arxiv_id": "2609.16697",
-      "title": "World Models for Embodied Intelligence: From Plausible to Controllable to Actionable",
-      "authors": [
-        "Nanjie Yao",
-        "Hao Wang",
-        "Chong Cheng",
-        "Zhikang Chen",
-        "Wenzhe Li",
-        "Jiafei Lyu",
-        "Li Shen",
-        "Peilin Zhao",
-        "Zongqing Lu",
-        "Gao Huang",
-        "Steven Hoi",
-        "Dacheng Tao",
-        "Deheng Ye"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.16697",
-      "pdf_url": "https://arxiv.org/pdf/2609.16697",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该综述为具身智能世界模型提出Plausible-Controllable-Actionable三级能力框架，以及几何/物理/动作与数据/奖励/策略/模型改进环交叉的3×4矩阵，梳理操控、导航、自动驾驶等领域进展与挑战，主张按行为改进而非视觉保真度评价世界模型。",
-      "change_zh": "相比常见按架构、输出模态或应用领域组织的世界模型综述，本文以“预测能力如何改进行为”为主线，将模型分为可信、可控、可行动三个递进层级，并把评测重心从视觉逼真度转向任务相关状态捕捉、干预效应预测与闭环行为收益，为领域提供了新的分类与评价标准。",
-      "why_it_matters": "世界模型属收录范围核心基础线，与UAV主动目标搜索及ObjectNav直接相关：二者均需预测观测与干预后果来选择动作和视角。该文的能力分级与评测框架可直接指导导航世界模型的基准设计、评测协议与闭环验证，是导航与规划世界模型研究的重要参考综述。",
-      "relevance_rating": 9,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "geometry",
-        "world model"
-      ],
-      "added_at": "2026-09-16T09:12:24.521800+00:00"
     },
     {
       "id": "2610.11220",
@@ -6080,46 +5940,6 @@
       "added_at": "2026-09-22T20:00:55.464454+00:00"
     },
     {
-      "id": "2609.17499",
-      "arxiv_id": "2609.17499",
-      "title": "ENCP: Episode-Normalized Conformal Prediction for Vision-and-Language Navigation",
-      "authors": [
-        "Vicky Feliren",
-        "A. Taufiq Asyhari",
-        "Muhamad Risqi U. Saputra"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17499",
-      "pdf_url": "https://arxiv.org/pdf/2609.17499",
-      "code_url": "",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.RO"
-      ],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "ENCP针对VLN回合序列难以保形校准的问题，用策略残差置信度重标非一致性分数并按回合校准，在步骤相依下保证逐步覆盖率，R2R与REVERIE上跨四种策略验证。",
-      "change_zh": "常见保形预测按独立单步样本校准，在变长且步骤相依的VLN回合上失去覆盖保证；ENCP改为按回合归一化残差置信度并校准单一最大非一致性分数，把覆盖率保证从样本级扩展到逐步级。",
-      "why_it_matters": "为地面VLN提供模型无关且带统计保证的逐步不确定性量化，支持安全决策与人机交接；该框架与任务解耦，可迁移到UAV目标搜索与ObjectNav，支撑何时求助、何时终止等可信自主机制。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "evaluation",
-        "r2r",
-        "reverie"
-      ],
-      "added_at": "2026-09-16T09:16:19.446349+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -7169,49 +6989,6 @@
         "localization"
       ],
       "added_at": "2026-09-23T14:41:56.337819+00:00"
-    },
-    {
-      "id": "2609.17387",
-      "arxiv_id": "2609.17387",
-      "title": "PanoGS-SLAM: Panoramic 3D Gaussian Splatting SLAM",
-      "authors": [
-        "Yongqi Mao",
-        "Hao Shi",
-        "Yufan Zhang",
-        "Zhonghua Yi",
-        "Xiangfei Guo",
-        "Kaiwei Wang"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17387",
-      "pdf_url": "https://arxiv.org/pdf/2609.17387",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 6,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "PanoGS-SLAM是首个基于3D高斯泼溅的全景稠密SLAM系统，在球面域直接进行可微渲染与位姿优化，提出球面一致光度损失和深度引导高斯初始化，实现实时稳定跟踪与高质量建图。",
-      "change_zh": "多数3DGS-SLAM面向窄视场针孔相机，本文将可微渲染与位姿优化搬到球面域，用球面一致光度损失修正等距柱状投影的面积畸变，并以深度引导初始化稳定增量建图，还通过控制视场实验揭示感知几何对优化收敛性的根本影响。",
-      "why_it_matters": "全景稠密SLAM对无人机全向感知尤其有价值：大视场提升快速机动与大视角变化下的位姿可观测性与跟踪稳定性，为UAV主动目标搜索提供更鲁棒的定位与建图底座；高质量稠密地图也可服务ObjectNav的场景理解与目标定位。",
-      "relevance_rating": 7,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "benchmark",
-        "geometry",
-        "localization",
-        "mental map",
-        "slam"
-      ],
-      "added_at": "2026-09-16T09:08:52.250900+00:00"
     },
     {
       "id": "2610.12266",
@@ -9263,124 +9040,6 @@
       "added_at": "2026-09-17T09:36:31.112607+00:00"
     },
     {
-      "id": "2609.17269",
-      "arxiv_id": "2609.17269",
-      "title": "Semantic-Spatial Agreement Verification for Mitigating Object Hallucination in Multimodal Large Language Models",
-      "authors": [
-        "Ziheng Ren",
-        "Qian Gao",
-        "Jun Fan",
-        "Guohui Ding",
-        "Zhenyu Yang",
-        "Yuteng Xiao"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17269",
-      "pdf_url": "https://arxiv.org/pdf/2609.17269",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文提出免训练的SSAV方法校验MLLM的物体声称：聚合多个语义等价查询估计语义支持，并用QIRV考察跨查询区域定位的持续性、重叠度与候选优势，以几何平均融合语义与空间证据，在POPE、CHAIR等评测中显著缓解物体幻觉。",
-      "change_zh": "常见幻觉缓解多依赖解码干预或对比微调；本文转向事后外部校验路线：把物体声称视为可用视觉证据检验的命题，以跨查询语义稳定性与区域定位一致性双路证据几何融合来打分，任一分支缺乏支持即压低分数，免训练且证据可解释。",
-      "why_it_matters": "MLLM正日益成为ObjectNav与UAV主动目标搜索中的感知与决策组件，物体幻觉会直接导致误报目标与错误接近行为。SSAV提供免训练、可解释的声称校验与空间定位一致性证据，可用于提升导航智能体感知输出可信度，降低幻觉目标对空间决策的误导。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "evaluation",
-        "localization",
-        "multimodal large language model"
-      ],
-      "added_at": "2026-09-16T09:13:28.419410+00:00"
-    },
-    {
-      "id": "2609.17039",
-      "arxiv_id": "2609.17039",
-      "title": "Bi-FlowGS: Bridging Generative View Completion and Gaussian Geometry through Bidirectional Flow Co-Refinement",
-      "authors": [
-        "Yuetong Wang",
-        "Jinsheng Quan",
-        "Yi Yang",
-        "Yawei Luo"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17039",
-      "pdf_url": "https://arxiv.org/pdf/2609.17039",
-      "code_url": "",
-      "categories": [
-        "cs.CV"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "针对稀疏视角3DGS中渲染好但几何错的Geometry Cheating失效，用光流桥接视频补全与几何正则，V2G与G2V双向精炼使补全视频与场景迭代互促，提升渲染与几何一致性。",
-      "change_zh": "既有方法或仅在观测视角上正则几何，或把视频补全视角只作RGB伪监督；本文用光流作双向桥梁：将恢复视频的时序对应蒸馏进几何，再用几何引导视频修复，二者迭代互促，把单向伪监督变为闭环共精炼。",
-      "why_it_matters": "为主动感知与重建线提供新工具：稀疏视角几何可靠重建可支撑无人机快速侦察测绘与搜救建图，几何正确性也关系ObjectNav场景记忆与距离推理，几何约束生成监督的思路可迁移至导航生成先验利用。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "3d scene",
-        "benchmark",
-        "geometry"
-      ],
-      "added_at": "2026-09-16T09:14:59.977199+00:00"
-    },
-    {
-      "id": "2609.17145",
-      "arxiv_id": "2609.17145",
-      "title": "LiLi: Lie Theory Based 3D LiDAR Scan Alignment Degeneracy Detection",
-      "authors": [
-        "Vsevolod Hulchuk",
-        "Jan Bayer",
-        "Jan Faigl"
-      ],
-      "published": "2026-09-15",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.17145",
-      "pdf_url": "https://arxiv.org/pdf/2609.17145",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "LiLi利用李群李代数理论检测3D激光扫描配准退化，对优化解施加扰动并比较重优化位姿，系统刻画SE(3)中退化变换全集，在合成与真实长走廊、隧道数据中定位精度显著优于基于Hessian的退化检测。",
-      "change_zh": "常见退化检测基于Hessian/法向量特征值分析，假设数据关联固定，易受噪声与复合退化影响；LiLi转而考虑数据点的重新关联，通过扰动优化解并比较所得位姿识别退化方向，并用se(3)生成元系统描述全部退化变换，检测更鲁棒。",
-      "why_it_matters": "激光里程计在长走廊、隧道等退化场景的鲁棒性是机器人自主落地的关键瓶颈。该检测器可直接嵌入LiDAR里程计，提升无人机与地面平台在GNSS拒止、结构缺失环境下的定位建图可靠性，为搜救侦察及目标搜索导航提供状态估计支撑。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "evaluation",
-        "localization",
-        "odometry"
-      ],
-      "added_at": "2026-09-16T09:19:31.698910+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -11137,6 +10796,1054 @@
         "world model"
       ],
       "added_at": "2026-09-18T08:54:45.554191+00:00"
+    },
+    {
+      "id": "2612.22019",
+      "arxiv_id": "2612.22019",
+      "title": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
+      "authors": [
+        "Panagiotis Kontopoulos",
+        "Ilias Psychogios"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22019",
+      "pdf_url": "https://arxiv.org/pdf/2612.22019",
+      "code_url": "",
+      "categories": [
+        "cs.NI",
+        "cs.AI"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 12,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Wildfire monitoring for public protection and disaster relief (PPDR) combines aerial sensing, wireless transport, artificial intelligence (AI), event geolocation, and operator interaction in a single operational workflow",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "deployment",
+        "drone",
+        "evaluation",
+        "uav"
+      ],
+      "added_at": "2026-12-15T07:19:33.624427+00:00"
+    },
+    {
+      "id": "2612.22550",
+      "arxiv_id": "2612.22550",
+      "title": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+      "authors": [
+        "Davide Risi",
+        "Cristian Brugnara",
+        "Manas Mejari",
+        "Marco Forgione",
+        "Loris Roveda",
+        "Dario Piga"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22550",
+      "pdf_url": "https://arxiv.org/pdf/2612.22550",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、UAV 目标搜索，主要研究问题可概括为：Agentic Controller Design from Quantitative and Natural-Language Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Desired closed-loop behaviours are often easier to describe in words than to encode in a scalar cost function.",
+      "why_it_matters": "与多模态大模型与智能体、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "drone",
+        "model predictive control"
+      ],
+      "added_at": "2026-12-15T07:19:49.471322+00:00"
+    },
+    {
+      "id": "2612.21997",
+      "arxiv_id": "2612.21997",
+      "title": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
+      "authors": [
+        "Haochen Shi",
+        "Jiaming Lei",
+        "Lin Li",
+        "Xinhao Cai",
+        "Lukai Li",
+        "Kwunhang Wong",
+        "Song Jin",
+        "Han-Jia Ye",
+        "Long Chen"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21997",
+      "pdf_url": "https://arxiv.org/pdf/2612.21997",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：FunFrame: Function-Centric Role Frames for Embodied Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Functional scene understanding is essential for embodied robots to follow task instructions and identify the physical components required to accomplish intended interactions.",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "evaluation",
+        "instruction",
+        "localization"
+      ],
+      "added_at": "2026-12-15T07:19:52.595264+00:00"
+    },
+    {
+      "id": "2612.22564",
+      "arxiv_id": "2612.22564",
+      "title": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+      "authors": [
+        "Zheng Jiang",
+        "Dongyu Chen",
+        "Rui Zhu",
+        "Yiming Chen",
+        "Houde Qian",
+        "Chaoyang Li",
+        "He Wang",
+        "Ling Li",
+        "Bo Peng",
+        "Yuxuan Liu",
+        "Lifeng Sun"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22564",
+      "pdf_url": "https://arxiv.org/pdf/2612.22564",
+      "code_url": "",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "topics": [
+        "世界模型",
+        "具身基准与评测",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Coding agents can now write executable programs that synthesize three-dimensional scenes and animations.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2026-12-15T07:19:55.760716+00:00"
+    },
+    {
+      "id": "2612.21936",
+      "arxiv_id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "authors": [
+        "Chaozhuo Li",
+        "Xin Yao",
+        "Yuhui Wang",
+        "Zihao Xiao",
+        "Zelong Yu",
+        "You Wu",
+        "Yuanbo Zhao",
+        "Chenxi Li",
+        "Litian Zhang",
+        "Yiming Hei",
+        "Lin Shi",
+        "Zhiwei Yu",
+        "Tian Tian",
+        "Huanran Wang",
+        "Zheng Liu",
+        "Qiwei Ye",
+        "Zhongyuan Wang"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21936",
+      "pdf_url": "https://arxiv.org/pdf/2612.21936",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.HC"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment.",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-15T07:19:58.888582+00:00"
+    },
+    {
+      "id": "2612.22048",
+      "arxiv_id": "2612.22048",
+      "title": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
+      "authors": [
+        "Aysu Aylin Kaplan",
+        "Özgür Erkent"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22048",
+      "pdf_url": "https://arxiv.org/pdf/2612.22048",
+      "code_url": "https://github.com/aysukaplan/SumDiff",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "地面 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、地面 VLN，主要研究问题可概括为：SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Generating collision-free motions for robotic manipulators in cluttered workspaces remains challenging, especially when the arrangement of obstacles differs from the problems seen during training.",
+      "why_it_matters": "与状态估计与控制、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "motion planning",
+        "waypoint"
+      ],
+      "added_at": "2026-12-15T07:20:02.200942+00:00"
+    },
+    {
+      "id": "2612.22634",
+      "arxiv_id": "2612.22634",
+      "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "authors": [
+        "Zifei Shan",
+        "Yao Zhou",
+        "Haolin Yan",
+        "Dahai Peng",
+        "Lifan Zhao",
+        "Jizhan Fang",
+        "Qian Chen"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22634",
+      "pdf_url": "https://arxiv.org/pdf/2612.22634",
+      "code_url": "",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体",
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "evaluation",
+        "localization"
+      ],
+      "added_at": "2026-12-15T07:20:05.379936+00:00"
+    },
+    {
+      "id": "2612.22444",
+      "arxiv_id": "2612.22444",
+      "title": "MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences",
+      "authors": [
+        "Alessandro Verdiesen",
+        "H. Peter Hofstee",
+        "Zaid Al-Ars"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22444",
+      "pdf_url": "https://arxiv.org/pdf/2612.22444",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：While 3D Gaussian Splatting (3DGS) has revolutionized real-time rendering, its potential for spatial-temporal understanding remains underexplored.",
+      "why_it_matters": "与具身基准与评测、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2026-12-15T07:20:08.488063+00:00"
+    },
+    {
+      "id": "2612.22378",
+      "arxiv_id": "2612.22378",
+      "title": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
+      "authors": [
+        "Taiyo Shimada",
+        "Takahiro Nozaki"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22378",
+      "pdf_url": "https://arxiv.org/pdf/2612.22378",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "topics": [
+        "世界模型",
+        "空间智能",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World models (WMs) predict the effects of actions.",
+      "why_it_matters": "与世界模型、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-15T07:20:11.661533+00:00"
+    },
+    {
+      "id": "2612.22756",
+      "arxiv_id": "2612.22756",
+      "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+      "authors": [
+        "Mohammad Asadolahi",
+        "Amirfarhad Farhadi",
+        "Azadeh Zamanifar",
+        "Touraj BaniRostam",
+        "Samira Talebi"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22756",
+      "pdf_url": "https://arxiv.org/pdf/2612.22756",
+      "code_url": "",
+      "categories": [
+        "cs.CL"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description.",
+      "why_it_matters": "与多模态大模型与智能体、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "instruction",
+        "llm agent"
+      ],
+      "added_at": "2026-12-15T07:20:14.796170+00:00"
+    },
+    {
+      "id": "2612.22655",
+      "arxiv_id": "2612.22655",
+      "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+      "authors": [
+        "Yaxuan Wang",
+        "Zeming Li",
+        "Ruizi Yu",
+        "Yaoming Li",
+        "Yangyujia Wang",
+        "BoWen Ye",
+        "Ruiqi Ma",
+        "Wenming Zhou",
+        "Tong Yang"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22655",
+      "pdf_url": "https://arxiv.org/pdf/2612.22655",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.MA"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Multi-agent embodied systems can accomplish complex tasks through coordinated perception and action.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "vlm"
+      ],
+      "added_at": "2026-12-15T07:20:18.093144+00:00"
+    },
+    {
+      "id": "2612.21781",
+      "arxiv_id": "2612.21781",
+      "title": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+      "authors": [
+        "Zhongben Gong",
+        "Zicheng Huang",
+        "Kangwen Sun",
+        "Xiaoqun Wu",
+        "Mingyang Zhou",
+        "Hui Huang"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21781",
+      "pdf_url": "https://arxiv.org/pdf/2612.21781",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "空域 VLN",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、空间智能，主要研究问题可概括为：Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Robotic manipulation requires both flexible instruction understanding and precise geometric execution, from numerical placement constraints and object-attribute comparisons to ordered multi-step operations.",
+      "why_it_matters": "与空域 VLN、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "instruction"
+      ],
+      "added_at": "2026-12-15T07:20:21.278591+00:00"
+    },
+    {
+      "id": "2612.21728",
+      "arxiv_id": "2612.21728",
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "authors": [
+        "ZhiYuan Feng",
+        "Zhenhua Liu",
+        "Yu Deng",
+        "Jianfeng Xiang",
+        "Sicheng Xu",
+        "Qixiu Li",
+        "Sen Ye",
+        "Chengbo Yuan",
+        "Zelong Lv",
+        "Lin Luo",
+        "Jiaolong Yang",
+        "Baining Guo"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21728",
+      "pdf_url": "https://arxiv.org/pdf/2612.21728",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "空间智能",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation.",
+      "why_it_matters": "与空间智能、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "geometry"
+      ],
+      "added_at": "2026-12-15T07:20:24.468086+00:00"
+    },
+    {
+      "id": "2612.22628",
+      "arxiv_id": "2612.22628",
+      "title": "DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry",
+      "authors": [
+        "Fuling Lin",
+        "Weipeng Guan",
+        "Peiyu Chen",
+        "Yi Zhou",
+        "Peng Lu"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22628",
+      "pdf_url": "https://arxiv.org/pdf/2612.22628",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Event cameras offer a promising solution for pose tracking during high-speed motion and high dynamic range situations.",
+      "why_it_matters": "与状态估计与控制、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "odometry"
+      ],
+      "added_at": "2026-12-15T07:20:27.591651+00:00"
+    },
+    {
+      "id": "2612.22613",
+      "arxiv_id": "2612.22613",
+      "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+      "authors": [
+        "Zhenjie Yang",
+        "Xinqi Wang",
+        "Haochen Tian",
+        "Caojun Wang",
+        "Shaofeng Zhang",
+        "Xiaosong Jia"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22613",
+      "pdf_url": "https://arxiv.org/pdf/2612.22613",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "世界模型",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "scene dynamics"
+      ],
+      "added_at": "2026-12-15T07:20:30.721222+00:00"
+    },
+    {
+      "id": "2612.22806",
+      "arxiv_id": "2612.22806",
+      "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "authors": [
+        "Juan Diego Toscano",
+        "Qile Jiang",
+        "George Em Karniadakis"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22806",
+      "pdf_url": "https://arxiv.org/pdf/2612.22806",
+      "code_url": "",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.NA",
+        "physics.comp-ph"
+      ],
+      "topics": [
+        "世界模型",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Operator Language Model: a world model of PDEs with the precision of numerical solvers。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions.",
+      "why_it_matters": "与世界模型、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "llm agent",
+        "world model"
+      ],
+      "added_at": "2026-12-15T07:20:34.152268+00:00"
+    },
+    {
+      "id": "2612.22775",
+      "arxiv_id": "2612.22775",
+      "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+      "authors": [
+        "Jinwei Zhang",
+        "Mengdi Yu",
+        "Yu Zhang",
+        "Jidong Tian",
+        "Xiaokang Yang",
+        "Yaohui Jin",
+        "Yanyan Xu"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22775",
+      "pdf_url": "https://arxiv.org/pdf/2612.22775",
+      "code_url": "",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule.",
+      "why_it_matters": "与具身基准与评测、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "exploration"
+      ],
+      "added_at": "2026-12-15T07:20:37.295885+00:00"
+    },
+    {
+      "id": "2612.22667",
+      "arxiv_id": "2612.22667",
+      "title": "TTRG-Planner: A Robust Multi-Story Global Path Planner",
+      "authors": [
+        "Liam Boyle",
+        "Davide Plozza",
+        "Luca Tognoni",
+        "Maurice Brunner",
+        "Tommaso Polonelli",
+        "Michele Magno"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22667",
+      "pdf_url": "https://arxiv.org/pdf/2612.22667",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：TTRG-Planner: A Robust Multi-Story Global Path Planner。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Effective global planning using only onboard sensors is essential for autonomous robots operating in large-scale, multi-story environments, particularly in areas too hazardous for humans.",
+      "why_it_matters": "与状态估计与控制、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "localization",
+        "slam"
+      ],
+      "added_at": "2026-12-15T07:20:40.419981+00:00"
+    },
+    {
+      "id": "2612.22443",
+      "arxiv_id": "2612.22443",
+      "title": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
+      "authors": [
+        "Lei Yang",
+        "Yingchen Tian",
+        "Li Wang",
+        "Ziying Song",
+        "Shaoqing Xu",
+        "Haibao Yu",
+        "Jiahuan Zhang",
+        "Kaicheng Yu",
+        "Chen Lv"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22443",
+      "pdf_url": "https://arxiv.org/pdf/2612.22443",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Embodied systems require dynamic scene representations in which objects retain complete geometry, scene-relative size, and temporal state, rather than only the surfaces visible in each frame.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "geometry"
+      ],
+      "added_at": "2026-12-15T07:20:43.545917+00:00"
+    },
+    {
+      "id": "2612.22428",
+      "arxiv_id": "2612.22428",
+      "title": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+      "authors": [
+        "Liang Su",
+        "Zining Wang",
+        "Xinhua Lai",
+        "Jungang Xu"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22428",
+      "pdf_url": "https://arxiv.org/pdf/2612.22428",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "空域 VLN",
+        "地面 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Most continuous vision-and-language navigation (VLN-CE) methods cast control as autoregressive text generation, decoding a single action sequence token by token.",
+      "why_it_matters": "与空域 VLN、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "r2r"
+      ],
+      "added_at": "2026-12-15T07:20:46.681017+00:00"
+    },
+    {
+      "id": "2612.22002",
+      "arxiv_id": "2612.22002",
+      "title": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
+      "authors": [
+        "Wei Zhang",
+        "Chengjin Li",
+        "Guanlin Huang",
+        "Yui Lo",
+        "Ye Wu",
+        "Li Yin",
+        "Yuqian Chen",
+        "Fan Zhang"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22002",
+      "pdf_url": "https://arxiv.org/pdf/2612.22002",
+      "code_url": "https://github.com/NeuroDMRI/dMRI-Agent",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Diffusion MRI (dMRI) is essential for characterizing white-matter connectivity and brain tissue microstructure, supporting a wide range of neuroscientific and clinical investigations.",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "instruction"
+      ],
+      "added_at": "2026-12-15T07:20:49.924479+00:00"
+    },
+    {
+      "id": "2612.22581",
+      "arxiv_id": "2612.22581",
+      "title": "Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs",
+      "authors": [
+        "Xiaohan Wang",
+        "Ziyu Xu",
+        "Chenlong Wang",
+        "Xuyi Yang",
+        "Anning Hu",
+        "Xiaoxing Wang",
+        "Zheng Ji"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22581",
+      "pdf_url": "https://arxiv.org/pdf/2612.22581",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：A video stream can continue indefinitely, yet memory is always limited.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "added_at": "2026-12-15T07:20:53.043361+00:00"
+    },
+    {
+      "id": "2612.20706",
+      "arxiv_id": "2612.20706",
+      "title": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry",
+      "authors": [
+        "Yangfan Xu",
+        "Jun Mao",
+        "Tianci Liu",
+        "Xiaofeng He",
+        "Wenqi Wu",
+        "Lilian Zhang"
+      ],
+      "published": "2026-12-13",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.20706",
+      "pdf_url": "https://arxiv.org/pdf/2612.20706",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Visual-inertial odometry (VIO) fuses two-view visual geometry with inherently stateful inertial kinematics governed by velocity, gravity, and sensor biases.",
+      "why_it_matters": "与状态估计与控制、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "geometry",
+        "odometry"
+      ],
+      "added_at": "2026-12-15T07:19:43.185555+00:00"
+    },
+    {
+      "id": "2612.21203",
+      "arxiv_id": "2612.21203",
+      "title": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms",
+      "authors": [
+        "Bryan Lew",
+        "Alexandre Nguyen",
+        "Evan Tran",
+        "Siavash Farzan"
+      ],
+      "published": "2026-12-13",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21203",
+      "pdf_url": "https://arxiv.org/pdf/2612.21203",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Drift-Aware Cooperative Localization on SE(3) for MAV Swarms。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Micro aerial vehicle (MAV) swarms operating in GPS-denied environments require a shared coordinate frame for coordinated flight, formation keeping, and collision avoidance, yet odometry drift can corrupt alignment betwee",
+      "why_it_matters": "与状态估计与控制、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "geometry",
+        "localization",
+        "odometry"
+      ],
+      "added_at": "2026-12-15T07:19:46.344620+00:00"
+    },
+    {
+      "id": "2612.20084",
+      "arxiv_id": "2612.20084",
+      "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+      "authors": [
+        "Yu Liu",
+        "Bosijin Zhang",
+        "Hubert Lim",
+        "Xu Liu",
+        "Xida Liu",
+        "Manni Cui",
+        "Zhouhui Lian"
+      ],
+      "published": "2026-12-12",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.20084",
+      "pdf_url": "https://arxiv.org/pdf/2612.20084",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "空域 VLN",
+        "UAV 目标搜索",
+        "具身基准与评测"
+      ],
+      "relevance_score": 12,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Enabling UAVs to follow natural-language instructions and navigate safely through complex indoor environments remains a challenge.",
+      "why_it_matters": "与空域 VLN、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "instruction",
+        "instruction following",
+        "uav"
+      ],
+      "added_at": "2026-12-15T07:19:36.893562+00:00"
+    },
+    {
+      "id": "2612.20068",
+      "arxiv_id": "2612.20068",
+      "title": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+      "authors": [
+        "Le Liu",
+        "Yiheng Zhang",
+        "Zefan Tian",
+        "Shizhou Zhang",
+        "Yuhang Yang",
+        "Yuteng Ye",
+        "Xueqiang Lv",
+        "Xuan Gao",
+        "Di Xu"
+      ],
+      "published": "2026-12-12",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.20068",
+      "pdf_url": "https://arxiv.org/pdf/2612.20068",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "空间智能"
+      ],
+      "relevance_score": 9,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：ReMemGeo: Recurrent Memory of Geometry for UAV Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Language-guided UAV navigation requires integrating current observations with historical spatial information to plan flight paths that meet task requirements and environmental constraints.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "uav",
+        "vision language model",
+        "vlm"
+      ],
+      "added_at": "2026-12-15T07:19:40.036523+00:00"
     },
     {
       "id": "2612.17877",
@@ -56313,15 +57020,215 @@
   ],
   "briefing": {
     "text": "",
-    "added": 1,
-    "at": "2026-12-14T20:28:27.417459+00:00",
+    "added": 26,
+    "at": "2026-12-15T07:20:56.044375+00:00",
     "new": [
       {
-        "t": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
-        "u": "https://arxiv.org/abs/2612.17885",
+        "t": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
+        "u": "https://arxiv.org/abs/2612.22019",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DashWorld: Benchmarking Visual World Modeling on Dashboards。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+        "u": "https://arxiv.org/abs/2612.20084",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
+        "u": "https://arxiv.org/abs/2612.20068",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：ReMemGeo: Recurrent Memory of Geometry for UAV Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry",
+        "u": "https://arxiv.org/abs/2612.20706",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms",
+        "u": "https://arxiv.org/abs/2612.21203",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Drift-Aware Cooperative Localization on SE(3) for MAV Swarms。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+        "u": "https://arxiv.org/abs/2612.22550",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、UAV 目标搜索，主要研究问题可概括为：Agentic Controller Design from Quantitative and Natural-Language Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
+        "u": "https://arxiv.org/abs/2612.21997",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：FunFrame: Function-Centric Role Frames for Embodied Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
+        "u": "https://arxiv.org/abs/2612.22564",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "u": "https://arxiv.org/abs/2612.21936",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
+        "u": "https://arxiv.org/abs/2612.22048",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、地面 VLN，主要研究问题可概括为：SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/aysukaplan/SumDiff"
+      },
+      {
+        "t": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+        "u": "https://arxiv.org/abs/2612.22634",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences",
+        "u": "https://arxiv.org/abs/2612.22444",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
+        "u": "https://arxiv.org/abs/2612.22378",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+        "u": "https://arxiv.org/abs/2612.22756",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+        "u": "https://arxiv.org/abs/2612.22655",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+        "u": "https://arxiv.org/abs/2612.21781",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、空间智能，主要研究问题可概括为：Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+        "u": "https://arxiv.org/abs/2612.21728",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry",
+        "u": "https://arxiv.org/abs/2612.22628",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+        "u": "https://arxiv.org/abs/2612.22613",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+        "u": "https://arxiv.org/abs/2612.22806",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Operator Language Model: a world model of PDEs with the precision of numerical solvers。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+        "u": "https://arxiv.org/abs/2612.22775",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "TTRG-Planner: A Robust Multi-Story Global Path Planner",
+        "u": "https://arxiv.org/abs/2612.22667",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：TTRG-Planner: A Robust Multi-Story Global Path Planner。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
+        "u": "https://arxiv.org/abs/2612.22443",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
+        "u": "https://arxiv.org/abs/2612.22428",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
+        "u": "https://arxiv.org/abs/2612.22002",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/NeuroDMRI/dMRI-Agent"
+      },
+      {
+        "t": "Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs",
+        "u": "https://arxiv.org/abs/2612.22581",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
