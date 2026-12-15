@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:20:56.044347+00:00",
+  "updated_at": "2026-12-15T13:15:06.893339+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -11676,6 +11676,92 @@
         "vlm"
       ],
       "added_at": "2026-12-15T07:20:53.043361+00:00"
+    },
+    {
+      "id": "2612.22951",
+      "arxiv_id": "2612.22951",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22951",
+      "pdf_url": "https://arxiv.org/pdf/2612.22951",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "世界模型",
+        "多模态大模型与智能体",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Just-in-Time Worlds: An Agentic World Model That Grows Where You Go。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We aim for a world that is not authored in advance but grows wherever the user goes.",
+      "why_it_matters": "与世界模型、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-15T13:15:00.690711+00:00"
+    },
+    {
+      "id": "2612.22933",
+      "arxiv_id": "2612.22933",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22933",
+      "pdf_url": "https://arxiv.org/pdf/2612.22933",
+      "code_url": "",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers.",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "instruction"
+      ],
+      "added_at": "2026-12-15T13:15:03.892170+00:00"
     },
     {
       "id": "2612.20706",
@@ -57020,215 +57106,23 @@
   ],
   "briefing": {
     "text": "",
-    "added": 26,
-    "at": "2026-12-15T07:20:56.044375+00:00",
+    "added": 2,
+    "at": "2026-12-15T13:15:06.893364+00:00",
     "new": [
       {
-        "t": "Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution",
-        "u": "https://arxiv.org/abs/2612.22019",
+        "t": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+        "u": "https://arxiv.org/abs/2612.22951",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Operational UAV Wildfire Monitoring System over Cellular Networks: Deployment, Evaluation, and Evolution。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Just-in-Time Worlds: An Agentic World Model That Grows Where You Go。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
-        "u": "https://arxiv.org/abs/2612.20084",
+        "t": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+        "u": "https://arxiv.org/abs/2612.22933",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ReMemGeo: Recurrent Memory of Geometry for UAV Navigation",
-        "u": "https://arxiv.org/abs/2612.20068",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：ReMemGeo: Recurrent Memory of Geometry for UAV Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry",
-        "u": "https://arxiv.org/abs/2612.20706",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Drift-Aware Cooperative Localization on SE(3) for MAV Swarms",
-        "u": "https://arxiv.org/abs/2612.21203",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Drift-Aware Cooperative Localization on SE(3) for MAV Swarms。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
-        "u": "https://arxiv.org/abs/2612.22550",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、UAV 目标搜索，主要研究问题可概括为：Agentic Controller Design from Quantitative and Natural-Language Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FunFrame: Function-Centric Role Frames for Embodied Interaction",
-        "u": "https://arxiv.org/abs/2612.21997",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：FunFrame: Function-Centric Role Frames for Embodied Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling",
-        "u": "https://arxiv.org/abs/2612.22564",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "u": "https://arxiv.org/abs/2612.21936",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning",
-        "u": "https://arxiv.org/abs/2612.22048",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、地面 VLN，主要研究问题可概括为：SumDiff: Sum-of-Costs Guided Diffusion for Collision-Free Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/aysukaplan/SumDiff"
-      },
-      {
-        "t": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-        "u": "https://arxiv.org/abs/2612.22634",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences",
-        "u": "https://arxiv.org/abs/2612.22444",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：MambaSplat-4D: Rotation-Invariant 4D Classification of Gaussian Splatting Sequences。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection",
-        "u": "https://arxiv.org/abs/2612.22378",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
-        "u": "https://arxiv.org/abs/2612.22756",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
-        "u": "https://arxiv.org/abs/2612.22655",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
-        "u": "https://arxiv.org/abs/2612.21781",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、空间智能，主要研究问题可概括为：Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-        "u": "https://arxiv.org/abs/2612.21728",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry",
-        "u": "https://arxiv.org/abs/2612.22628",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：DEMO: Deep patch proposal network and multi-factor optimization for event-inertial odometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
-        "u": "https://arxiv.org/abs/2612.22613",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
-        "u": "https://arxiv.org/abs/2612.22806",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Operator Language Model: a world model of PDEs with the precision of numerical solvers。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
-        "u": "https://arxiv.org/abs/2612.22775",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TTRG-Planner: A Robust Multi-Story Global Path Planner",
-        "u": "https://arxiv.org/abs/2612.22667",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：TTRG-Planner: A Robust Multi-Story Global Path Planner。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction",
-        "u": "https://arxiv.org/abs/2612.22443",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Beyond Observed Surfaces: Grounding Complete Object Geometry in 4D Scene Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.22428",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows",
-        "u": "https://arxiv.org/abs/2612.22002",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：dMRI-Agent: An LLM-Driven Intelligent Agent for Automating Computational Diffusion MRI Workflows。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/NeuroDMRI/dMRI-Agent"
-      },
-      {
-        "t": "Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs",
-        "u": "https://arxiv.org/abs/2612.22581",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Keep the Recent, Tier the Past: Bounded KV Memory for Streaming Video with Hybrid VLMs。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
