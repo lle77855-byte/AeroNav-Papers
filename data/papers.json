@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:40:34.351812+00:00",
+  "updated_at": "2026-12-16T07:57:12.197660+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -11200,6 +11200,355 @@
         "geometry"
       ],
       "added_at": "2026-12-16T04:40:31.350786+00:00"
+    },
+    {
+      "id": "2612.25006",
+      "arxiv_id": "2612.25006",
+      "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
+      "authors": [
+        "Cong Pan",
+        "Yueqiang Tang",
+        "Wentong Li",
+        "Jie Qin"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25006",
+      "pdf_url": "https://arxiv.org/pdf/2612.25006",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satelli",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "localization",
+        "uav"
+      ],
+      "added_at": "2026-12-16T07:56:43.471919+00:00"
+    },
+    {
+      "id": "2612.24920",
+      "arxiv_id": "2612.24920",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "authors": [
+        "Atul Dev",
+        "Shivank Garg",
+        "Gaurav Kumar Nayak"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.24920",
+      "pdf_url": "https://arxiv.org/pdf/2612.24920",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "UAV 目标搜索"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "agentic",
+        "benchmark",
+        "evaluation",
+        "spatial understanding",
+        "vlm"
+      ],
+      "added_at": "2026-12-16T07:56:46.713564+00:00"
+    },
+    {
+      "id": "2612.25144",
+      "arxiv_id": "2612.25144",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "authors": [
+        "Yuze Cai",
+        "Zehao Wen",
+        "Justin Ely",
+        "Tuhin Basu",
+        "Yash Jangir",
+        "Homanga Bharadhwaj"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25144",
+      "pdf_url": "https://arxiv.org/pdf/2612.25144",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "真机与 Sim2Real",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：PokeBot: Physics-Ready Digital Twins from a Phone and a Poke。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution.",
+      "why_it_matters": "与多模态大模型与智能体、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "geometry",
+        "real robot",
+        "sim2real",
+        "vlm"
+      ],
+      "added_at": "2026-12-16T07:56:49.968988+00:00"
+    },
+    {
+      "id": "2612.24915",
+      "arxiv_id": "2612.24915",
+      "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+      "authors": [
+        "Tianrun Gou",
+        "Qingyao Yang",
+        "Vincent Xu",
+        "Charles Chen",
+        "Kevin Li",
+        "Bei Yu",
+        "Ngai Wong",
+        "Elvis Zhang"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.24915",
+      "pdf_url": "https://arxiv.org/pdf/2612.24915",
+      "code_url": "",
+      "categories": [
+        "cs.AR",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Binary verification gives no credit for repairing a broken connection if another remains open.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "llm agent"
+      ],
+      "added_at": "2026-12-16T07:56:53.207902+00:00"
+    },
+    {
+      "id": "2612.25045",
+      "arxiv_id": "2612.25045",
+      "title": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+      "authors": [
+        "Zeyu Jiang",
+        "Xinhao Liu",
+        "Yubin Kuang",
+        "Yunsheng Tian",
+        "Jiayuan Mao",
+        "Jitendra Malik",
+        "Chen Feng"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25045",
+      "pdf_url": "https://arxiv.org/pdf/2612.25045",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-language models (VLMs) are increasingly used for robot navigation, yet evaluating them in the open world remains difficult: indoor simulations lack real-world visual complexity, real-robot trials are costly to sca",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "vlm"
+      ],
+      "added_at": "2026-12-16T07:56:56.402944+00:00"
+    },
+    {
+      "id": "2612.24939",
+      "arxiv_id": "2612.24939",
+      "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "authors": [
+        "Jixin Yan",
+        "Simon Sinong Zhan",
+        "Yiyan Peng",
+        "Feishi Wang",
+        "Changhe Chen",
+        "Xiangyu Shi",
+        "Philip Wang",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Qi Zhu"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.24939",
+      "pdf_url": "https://arxiv.org/pdf/2612.24939",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "real world"
+      ],
+      "added_at": "2026-12-16T07:56:59.632093+00:00"
+    },
+    {
+      "id": "2612.25148",
+      "arxiv_id": "2612.25148",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "authors": [
+        "Ardalan Aryashad",
+        "Parsa Razmara",
+        "Tina Khezresmaeilzadeh",
+        "Sajjad Ghiasvand",
+        "Seyedarmin Azizi"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25148",
+      "pdf_url": "https://arxiv.org/pdf/2612.25148",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：ReSight: Agentic Tracking for Referring Video Object Segmentation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video.",
+      "why_it_matters": "与多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "multimodal large language model"
+      ],
+      "added_at": "2026-12-16T07:57:02.827662+00:00"
+    },
+    {
+      "id": "2612.25136",
+      "arxiv_id": "2612.25136",
+      "title": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+      "authors": [
+        "Tianye Ding",
+        "Qixing Huang",
+        "Georgios Pavlakos"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25136",
+      "pdf_url": "https://arxiv.org/pdf/2612.25136",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Animal pose estimation typically localizes predefined anatomical landmarks, but the diversity of animal anatomy makes this assumption limiting.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "vlm"
+      ],
+      "added_at": "2026-12-16T07:57:06.014363+00:00"
+    },
+    {
+      "id": "2612.25099",
+      "arxiv_id": "2612.25099",
+      "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+      "authors": [
+        "Xuan Zhong Feng",
+        "Keying Lyu",
+        "Anas H. Alzahrani"
+      ],
+      "published": "2026-12-15",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25099",
+      "pdf_url": "https://arxiv.org/pdf/2612.25099",
+      "code_url": "",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Clinical practice guidelines require repeated evidence retrieval, screening, appraisal, synthesis, recommendation formulation, and document preparation.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-16T07:57:09.196628+00:00"
     },
     {
       "id": "2612.22019",
@@ -57742,159 +58091,79 @@
   ],
   "briefing": {
     "text": "",
-    "added": 19,
-    "at": "2026-12-16T04:40:34.351850+00:00",
+    "added": 9,
+    "at": "2026-12-16T07:57:12.197684+00:00",
     "new": [
       {
-        "t": "Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search",
-        "u": "https://arxiv.org/abs/2612.23820",
+        "t": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
+        "u": "https://arxiv.org/abs/2612.25006",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
-        "u": "https://arxiv.org/abs/2612.24283",
+        "t": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+        "u": "https://arxiv.org/abs/2612.24920",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization",
-        "u": "https://arxiv.org/abs/2612.24413",
+        "t": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+        "u": "https://arxiv.org/abs/2612.25144",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：PokeBot: Physics-Ready Digital Twins from a Phone and a Poke。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction",
-        "u": "https://arxiv.org/abs/2612.23870",
+        "t": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+        "u": "https://arxiv.org/abs/2612.24915",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation",
-        "u": "https://arxiv.org/abs/2612.24430",
+        "t": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
+        "u": "https://arxiv.org/abs/2612.25045",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：QR Code Relocalization of Mobile Robots in 2D LiDAR Maps Using Depth-Based SVD Plane Normal Estimation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Plann3r: Predicting Planning Costs Grounded in 3D",
-        "u": "https://arxiv.org/abs/2612.24826",
+        "t": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+        "u": "https://arxiv.org/abs/2612.24939",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、空间智能，主要研究问题可概括为：Plann3r: Predicting Planning Costs Grounded in 3D。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
-        "u": "https://arxiv.org/abs/2612.24503",
+        "t": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+        "u": "https://arxiv.org/abs/2612.25148",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：ReSight: Agentic Tracking for Referring Video Object Segmentation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
-        "u": "https://arxiv.org/abs/2612.24609",
+        "t": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
+        "u": "https://arxiv.org/abs/2612.25136",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/StevenXuf/MLLMBasedCIR4GLAM"
-      },
-      {
-        "t": "Monocular Autonomous Drone Racing From Lab to Field: Lessons From the A2RL x DCL 2025 Championship",
-        "u": "https://arxiv.org/abs/2612.24436",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Monocular Autonomous Drone Racing From Lab to Field: Lessons From the A2RL x DCL 2025 Championship。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination",
-        "u": "https://arxiv.org/abs/2612.23458",
+        "t": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+        "u": "https://arxiv.org/abs/2612.25099",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
-        "u": "https://arxiv.org/abs/2612.23722",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications",
-        "u": "https://arxiv.org/abs/2612.24759",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
-        "u": "https://arxiv.org/abs/2612.23828",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、世界模型，主要研究问题可概括为：Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration",
-        "u": "https://arxiv.org/abs/2612.24837",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、多模态大模型与智能体，主要研究问题可概括为：Thinking with Whole Slide Images: Learning to Reason through Interactive Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures",
-        "u": "https://arxiv.org/abs/2612.24575",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/yanglei18/RoboTouch"
-      },
-      {
-        "t": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
-        "u": "https://arxiv.org/abs/2612.24687",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning",
-        "u": "https://arxiv.org/abs/2612.24029",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Benchmarking vision-language models for surgical action anticipation",
-        "u": "https://arxiv.org/abs/2612.24762",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Benchmarking vision-language models for surgical action anticipation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields",
-        "u": "https://arxiv.org/abs/2612.24706",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
