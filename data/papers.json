@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:57:12.197660+00:00",
+  "updated_at": "2026-12-16T08:54:19.965543+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -12557,6 +12557,118 @@
       "added_at": "2026-12-16T04:40:02.732028+00:00"
     },
     {
+      "id": "2612.22279",
+      "arxiv_id": "2612.22279",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "authors": [
+        "Lin Zhao",
+        "Xiangxian Li",
+        "Yang Gu",
+        "Anran Lu",
+        "Yawen Zheng",
+        "Haiyan Li",
+        "Juan Liu",
+        "Yulong Bian",
+        "Di Huang"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.22279",
+      "pdf_url": "https://arxiv.org/pdf/2612.22279",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空域 VLN",
+        "UAV 目标搜索",
+        "具身基准与评测"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-Language Navigation (VLN) is progressing toward instruction-driven UAV agents for autonomous inspection.",
+      "why_it_matters": "与空域 VLN、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "semantic navigation",
+        "uav"
+      ],
+      "added_at": "2026-12-16T08:54:04.318032+00:00"
+    },
+    {
+      "id": "2612.21493",
+      "arxiv_id": "2612.21493",
+      "title": "RACER: Role-Aligned Construction for Exploration Rules in LLM Agents",
+      "authors": [
+        "Haotian Xiang",
+        "Heng Zhang",
+        "Qin Lu"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21493",
+      "pdf_url": "https://arxiv.org/pdf/2612.21493",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/928ee4ad2ecaf68464c057bc93b7c601c5514e3b",
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：RACER: Role-Aligned Construction for Exploration Rules in LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large language models (LLMs) have been adapted to sequential decision-making through prompting, reflection, and in-context learning, yet these mechanisms do not reliably produce the efficient exploration that RL demands.",
+      "why_it_matters": "与多模态大模型与智能体、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration",
+        "llm agent"
+      ],
+      "added_at": "2026-12-16T08:54:13.807952+00:00"
+    },
+    {
+      "id": "2612.21859",
+      "arxiv_id": "2612.21859",
+      "title": "MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions",
+      "authors": [
+        "Chuyue Wang",
+        "Zhen Han Tu",
+        "Yuru Li",
+        "Hongsheng Wu",
+        "Yuxi Wu",
+        "Jie Feng",
+        "Ruifang Li"
+      ],
+      "published": "2026-12-14",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.21859",
+      "pdf_url": "https://arxiv.org/pdf/2612.21859",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Online map search is moving beyond keyword retrieval toward conversational and agentic interaction, where users express spatial constraints, local-service needs, and multi-step planning intents in natural language.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2026-12-16T08:54:16.964520+00:00"
+    },
+    {
       "id": "2612.20706",
       "arxiv_id": "2612.20706",
       "title": "PhysVIO: Embedding Explicit Navigation Dynamics into Recurrent Visual-Inertial Odometry",
@@ -12634,6 +12746,74 @@
         "odometry"
       ],
       "added_at": "2026-12-15T07:19:46.344620+00:00"
+    },
+    {
+      "id": "2612.20422",
+      "arxiv_id": "2612.20422",
+      "title": "Dual-Timescale Constrained Reinforcement Learning for Reliable Multi-UAV Communications",
+      "authors": [
+        "Haoran Peng",
+        "William Weijia Zheng",
+        "Hang Liu",
+        "Ying–Jun Angela Zhang"
+      ],
+      "published": "2026-12-13",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.20422",
+      "pdf_url": "https://arxiv.org/pdf/2612.20422",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dual-Timescale Constrained Reinforcement Learning for Reliable Multi-UAV Communications。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Shared-spectrum unmanned aerial vehicle (UAV) swarms must sustain payload uplinks while delivering safety broadcasts to every designated receiver under separation and battery requirements.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "uav"
+      ],
+      "added_at": "2026-12-16T08:54:07.474179+00:00"
+    },
+    {
+      "id": "2612.20497",
+      "arxiv_id": "2612.20497",
+      "title": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+      "authors": [
+        "Lei Zhang"
+      ],
+      "published": "2026-12-13",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.20497",
+      "pdf_url": "https://arxiv.org/pdf/2612.20497",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空域 VLN",
+        "ObjectNav 目标搜索",
+        "地面 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、ObjectNav 目标搜索，主要研究问题可概括为：Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：A practical indoor service robot must handle diverse, sequential requests -- mapping an unfamiliar home, recalling a previously observed object, searching for a new target from scratch, or following natural-language rout",
+      "why_it_matters": "与空域 VLN、ObjectNav 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "objectnav",
+        "r2r",
+        "spatial memory",
+        "vlm"
+      ],
+      "added_at": "2026-12-16T08:54:10.650014+00:00"
     },
     {
       "id": "2612.20084",
@@ -58091,79 +58271,47 @@
   ],
   "briefing": {
     "text": "",
-    "added": 9,
-    "at": "2026-12-16T07:57:12.197684+00:00",
+    "added": 5,
+    "at": "2026-12-16T08:54:19.965563+00:00",
     "new": [
       {
-        "t": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
-        "u": "https://arxiv.org/abs/2612.25006",
+        "t": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+        "u": "https://arxiv.org/abs/2612.22279",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
-        "u": "https://arxiv.org/abs/2612.24920",
+        "t": "Dual-Timescale Constrained Reinforcement Learning for Reliable Multi-UAV Communications",
+        "u": "https://arxiv.org/abs/2612.20422",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dual-Timescale Constrained Reinforcement Learning for Reliable Multi-UAV Communications。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
-        "u": "https://arxiv.org/abs/2612.25144",
+        "t": "Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks",
+        "u": "https://arxiv.org/abs/2612.20497",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：PokeBot: Physics-Ready Digital Twins from a Phone and a Poke。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空域 VLN、ObjectNav 目标搜索，主要研究问题可概括为：Nav-RUA: A Robot-Use Agent for Generalized Navigation Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
-        "u": "https://arxiv.org/abs/2612.24915",
+        "t": "RACER: Role-Aligned Construction for Exploration Rules in LLM Agents",
+        "u": "https://arxiv.org/abs/2612.21493",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：RACER: Role-Aligned Construction for Exploration Rules in LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models",
-        "u": "https://arxiv.org/abs/2612.25045",
+        "t": "MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions",
+        "u": "https://arxiv.org/abs/2612.21859",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
-        "u": "https://arxiv.org/abs/2612.24939",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-        "u": "https://arxiv.org/abs/2612.25148",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：ReSight: Agentic Tracking for Referring Video Object Segmentation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy",
-        "u": "https://arxiv.org/abs/2612.25136",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
-        "u": "https://arxiv.org/abs/2612.25099",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：MapSearchBench: Evaluating and Enhancing LLMs for Intelligent Map Search with Real-World User Interactions。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
