@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:15:17.245563+00:00",
+  "updated_at": "2026-12-17T10:48:27.059305+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -10079,6 +10079,500 @@
         "evaluation"
       ],
       "added_at": "2026-12-17T02:15:04.484253+00:00"
+    },
+    {
+      "id": "2612.27072",
+      "arxiv_id": "2612.27072",
+      "title": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+      "authors": [
+        "Artem Siryk",
+        "Roman Pflugfelder",
+        "Andraz Frelih",
+        "Daniel Cremers",
+        "Florian Holzapfel"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.27072",
+      "pdf_url": "https://arxiv.org/pdf/2612.27072",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 9,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The ability to track rapidly moving drones in real time using Long-Wave Infrared (LWIR) videos is crucial for civil and military applications.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "drone",
+        "evaluation",
+        "uav"
+      ],
+      "added_at": "2026-12-17T10:47:45.717609+00:00"
+    },
+    {
+      "id": "2612.26252",
+      "arxiv_id": "2612.26252",
+      "title": "RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks",
+      "authors": [
+        "Kai Ye",
+        "Songyang Ding",
+        "Hongru Zhang",
+        "Zewei Ye",
+        "Chengyang Dong",
+        "Kai Wang",
+        "Yanzhi Hua",
+        "Songyuan Wu",
+        "Jie Zhao",
+        "Bo Zhao"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26252",
+      "pdf_url": "https://arxiv.org/pdf/2612.26252",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Most robotic manipulation benchmarks evaluate short-horizon execution on tidy tabletops where targets are fully visible, target counts are known, and the simulator automatically terminates upon physical success.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "multimodal agent"
+      ],
+      "added_at": "2026-12-17T10:47:48.869429+00:00"
+    },
+    {
+      "id": "2612.26173",
+      "arxiv_id": "2612.26173",
+      "title": "WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials",
+      "authors": [
+        "Qingping Ling",
+        "Jinxin Yang",
+        "Wenzhe Deng",
+        "Jianhui Wu",
+        "Bo Li",
+        "Libo Zhang",
+        "Yunkai Yue",
+        "Rui Yu",
+        "Dejun Han",
+        "Qingdong Zeng",
+        "Tingting Wu"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26173",
+      "pdf_url": "https://arxiv.org/pdf/2612.26173",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "q-bio.QM"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Wheat stripe rust causes significant yield losses worldwide, yet resistance assessment in breeding trials relies on labor-intensive manual scoring.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "uav"
+      ],
+      "added_at": "2026-12-17T10:47:51.987911+00:00"
+    },
+    {
+      "id": "2612.26667",
+      "arxiv_id": "2612.26667",
+      "title": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar",
+      "authors": [
+        "Jan Steckel"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26667",
+      "pdf_url": "https://arxiv.org/pdf/2612.26667",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Marine X-band radar is installed on virtually every commercial vessel, and it keeps working in fog, rain and at night, which makes it an attractive sensor for navigation when satellite positioning is jammed, spoofed or s",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "localization",
+        "odometry",
+        "slam"
+      ],
+      "added_at": "2026-12-17T10:47:55.109997+00:00"
+    },
+    {
+      "id": "2612.26985",
+      "arxiv_id": "2612.26985",
+      "title": "VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding",
+      "authors": [
+        "Yuhao Qin",
+        "Junbo Wang",
+        "Yuke Li",
+        "Yining Zhu"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26985",
+      "pdf_url": "https://arxiv.org/pdf/2612.26985",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Multimodal large language models (MLLMs) often need to locate brief visual cues among thousands of frames to answer questions about long videos.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "mllm",
+        "multimodal large language model",
+        "vlm"
+      ],
+      "added_at": "2026-12-17T10:47:58.401139+00:00"
+    },
+    {
+      "id": "2612.25832",
+      "arxiv_id": "2612.25832",
+      "title": "WorldMax: Agentic Long Video Generation from a Code World",
+      "authors": [
+        "Renhua Ding",
+        "Jingwen Zhang",
+        "Xiao Yang",
+        "Kun He",
+        "Zhengwei Fang",
+        "Kang Zhao"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.25832",
+      "pdf_url": "https://arxiv.org/pdf/2612.25832",
+      "code_url": "https://github.com/jankinf/WorldMax",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：WorldMax: Agentic Long Video Generation from a Code World。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Long-form video generation holds immense promise for automated filmmaking.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "agentic",
+        "exploration"
+      ],
+      "added_at": "2026-12-17T10:48:01.513982+00:00"
+    },
+    {
+      "id": "2612.26544",
+      "arxiv_id": "2612.26544",
+      "title": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+      "authors": [
+        "Xander Yap",
+        "Boyang Sun",
+        "Esteban Padilla-Cerdio",
+        "Sunghwan Hong",
+        "Marc Pollefeys",
+        "Hermann Blum",
+        "Zuria Bauer"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26544",
+      "pdf_url": "https://arxiv.org/pdf/2612.26544",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "主动感知与重建",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦主动感知与重建、真机与 Sim2Real，主要研究问题可概括为：MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：To find an object, a robot must either search for it by exploring its environment or retrieve useful hints from its past observations.",
+      "why_it_matters": "与主动感知与重建、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "exploration"
+      ],
+      "added_at": "2026-12-17T10:48:04.779764+00:00"
+    },
+    {
+      "id": "2612.26116",
+      "arxiv_id": "2612.26116",
+      "title": "From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage",
+      "authors": [
+        "Muhammad Junayed Hasan Zahed",
+        "Garegin Mazmanyan",
+        "Hossein Rastgoftar"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26116",
+      "pdf_url": "https://arxiv.org/pdf/2612.26116",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "eess.SY"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：This paper presents an experimental evaluation of a learning-based, deep and decentralized framework for multi-UAS coverage using physical aerial robots.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "evaluation"
+      ],
+      "added_at": "2026-12-17T10:48:07.925414+00:00"
+    },
+    {
+      "id": "2612.26008",
+      "arxiv_id": "2612.26008",
+      "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+      "authors": [
+        "Zonghui Hua",
+        "Hao Su",
+        "Yuehao Huang",
+        "Jingke Wang",
+        "Xiaoman Wang",
+        "Yong Liu",
+        "Jiajun Lv"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26008",
+      "pdf_url": "https://arxiv.org/pdf/2612.26008",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "空间智能",
+        "世界模型",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Image-goal visual navigation requires balancing fast reactive control with forward planning: end-to-end policies lack action verification, whereas generative world models incur high diffusion latency.",
+      "why_it_matters": "与空间智能、世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-17T10:48:11.227655+00:00"
+    },
+    {
+      "id": "2612.27153",
+      "arxiv_id": "2612.27153",
+      "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+      "authors": [
+        "Junyu Xie",
+        "Tengda Han",
+        "Viorica Pătrăucean",
+        "Maks Ovsjanikov"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.27153",
+      "pdf_url": "https://arxiv.org/pdf/2612.27153",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：SSUP3R: Geometric 3D Vision That Surpasses Its Supervision。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-trained 3D networks.",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "domain transfer",
+        "evaluation"
+      ],
+      "added_at": "2026-12-17T10:48:14.357473+00:00"
+    },
+    {
+      "id": "2612.27022",
+      "arxiv_id": "2612.27022",
+      "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+      "authors": [
+        "Junzhou Chen",
+        "Yuchen Wang",
+        "Huajie Shao",
+        "Gang Zhou",
+        "Jindong Wang",
+        "Kaiwen Guo",
+        "Teresa Lyu"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.27022",
+      "pdf_url": "https://arxiv.org/pdf/2612.27022",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Reconstructing 3D hand motion from RGB videos is fundamental to turning human demonstrations into data for robot learning.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2026-12-17T10:48:17.662212+00:00"
+    },
+    {
+      "id": "2612.27085",
+      "arxiv_id": "2612.27085",
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "authors": [
+        "Dai Ba Nguyen",
+        "Tin Van Huynh",
+        "Kiet Van Nguyen",
+        "Ngan Luu-Thuy Nguyen"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.27085",
+      "pdf_url": "https://arxiv.org/pdf/2612.27085",
+      "code_url": "",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Question answering systems increasingly cite the passages they read, yet few resources can check whether each statement is supported by the sentences it cites, and none exists for Vietnamese.",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction"
+      ],
+      "added_at": "2026-12-17T10:48:20.931007+00:00"
+    },
+    {
+      "id": "2612.26938",
+      "arxiv_id": "2612.26938",
+      "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+      "authors": [
+        "Alberto Dorizza",
+        "Giulia Marchiori Pietrosanti",
+        "Giulio Rossolini",
+        "Alessandro Biondi"
+      ],
+      "published": "2026-12-16",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.26938",
+      "pdf_url": "https://arxiv.org/pdf/2612.26938",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "topics": [
+        "空间智能",
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Deep learning models for endoscopic image analysis must cope with degradations such as blur, noise and uneven illumination, which often affect only part of the frame.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "geometry"
+      ],
+      "added_at": "2026-12-17T10:48:24.058255+00:00"
     },
     {
       "id": "2612.23820",
@@ -58080,79 +58574,111 @@
   ],
   "briefing": {
     "text": "",
-    "added": 9,
-    "at": "2026-12-17T02:15:17.245584+00:00",
+    "added": 13,
+    "at": "2026-12-17T10:48:27.059326+00:00",
     "new": [
       {
-        "t": "Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors",
-        "u": "https://arxiv.org/abs/2612.25705",
+        "t": "Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR",
+        "u": "https://arxiv.org/abs/2612.27072",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Towards Performance Evaluation of Object Tracking for Rapid Drone Motion in LWIR。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
-        "u": "https://arxiv.org/abs/2612.25417",
+        "t": "RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks",
+        "u": "https://arxiv.org/abs/2612.26252",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、规划智能体，主要研究问题可概括为：SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Improving Counterfactual Action Faithfulness for Surgical World Models",
-        "u": "https://arxiv.org/abs/2612.25474",
+        "t": "WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials",
+        "u": "https://arxiv.org/abs/2612.26173",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Improving Counterfactual Action Faithfulness for Surgical World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
-        "u": "https://arxiv.org/abs/2612.25719",
+        "t": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar",
+        "u": "https://arxiv.org/abs/2612.26667",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
-        "u": "https://arxiv.org/abs/2612.25718",
+        "t": "VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding",
+        "u": "https://arxiv.org/abs/2612.26985",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：VideoScale: Uncovering Decisive Moments by Tracking Evidence Balance in Long Video Understanding。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
-        "u": "https://arxiv.org/abs/2612.25729",
+        "t": "WorldMax: Agentic Long Video Generation from a Code World",
+        "u": "https://arxiv.org/abs/2612.25832",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：WorldMax: Agentic Long Video Generation from a Code World。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/jankinf/WorldMax"
+      },
+      {
+        "t": "MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation",
+        "u": "https://arxiv.org/abs/2612.26544",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦主动感知与重建、真机与 Sim2Real，主要研究问题可概括为：MemFrontier: Unifying Memory and Exploration for Long-Term Robot Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Automated Space Mission Design via Agentic Loops",
-        "u": "https://arxiv.org/abs/2612.25639",
+        "t": "From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage",
+        "u": "https://arxiv.org/abs/2612.26116",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Automated Space Mission Design via Agentic Loops。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
-        "u": "https://arxiv.org/abs/2612.25603",
+        "t": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+        "u": "https://arxiv.org/abs/2612.26008",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Model Specializer: An Agentic System to Democratize LLM Fine-Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Cross-Dataset Transfer in Open-Set Writer Identification: From Hand-Drawn Circles to Handwritten Pages",
-        "u": "https://arxiv.org/abs/2612.25488",
+        "t": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+        "u": "https://arxiv.org/abs/2612.27153",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：Cross-Dataset Transfer in Open-Set Writer Identification: From Hand-Drawn Circles to Handwritten Pages。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：SSUP3R: Geometric 3D Vision That Surpasses Its Supervision。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+        "u": "https://arxiv.org/abs/2612.27022",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+        "u": "https://arxiv.org/abs/2612.27085",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
+        "u": "https://arxiv.org/abs/2612.26938",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
