@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:27:17.588891+00:00",
+  "updated_at": "2026-12-19T10:01:32.469629+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -2836,43 +2836,6 @@
         "mllm"
       ],
       "added_at": "2026-09-22T09:09:48.294958+00:00"
-    },
-    {
-      "id": "2609.22925",
-      "arxiv_id": "2609.22925",
-      "title": "\"Dear LLaVA, Please Drive\": A Depth-Aware Vision-Language Agent for Closed-Loop Robotic Control",
-      "authors": [
-        "Sebastian Berger",
-        "Katharina Winter",
-        "Fabian B. Flohr"
-      ],
-      "published": "2026-09-19",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.22925",
-      "pdf_url": "https://arxiv.org/pdf/2609.22925",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文以LLaVA为底座构建深度感知导航智能体，用命令式学习优化可微几何代价场替代轨迹标签，借助LoRA打通语义目标选择到无碰撞轨迹规划的语言驱动端到端控制，并验证仿真到真机迁移。",
-      "change_zh": "常见路线依赖模仿学习与标注轨迹且感知规划分立。本文改用命令式学习直接优化可微几何代价场，仅凭双目深度生成无碰撞路径，共享VLM骨干加任务LoRA，以不到1%参数更新打通语义到轨迹的统一闭环。",
-      "why_it_matters": "对ObjectNav与地面VLN，免轨迹标签的命令式学习缓解数据瓶颈，端到端语义到控制方案可参考；对UAV主动目标搜索，仅凭深度避障与不到1%参数微调契合机载算力限制，代价场优化思路可迁移到目标接近与绕障。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "language agent",
-        "semantic navigation",
-        "trajectory planning",
-        "vlm"
-      ],
-      "added_at": "2026-09-23T14:41:23.550053+00:00"
     },
     {
       "id": "2610.12411",
@@ -6171,48 +6134,6 @@
         "world model"
       ],
       "added_at": "2026-09-22T09:20:15.040824+00:00"
-    },
-    {
-      "id": "2609.23003",
-      "arxiv_id": "2609.23003",
-      "title": "M3GA-Wild: A Large-Scale Dataset and Benchmark for Multi-Modal Multi-session Ground-to-Aerial Place Recognition in Forests",
-      "authors": [
-        "Ethan Griffiths",
-        "Maryam Haghighat",
-        "Simon Denman",
-        "Clinton Fookes",
-        "Milad Ramezani"
-      ],
-      "published": "2026-09-19",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23003",
-      "pdf_url": "https://arxiv.org/pdf/2609.23003",
-      "code_url": "",
-      "categories": [
-        "cs.CV",
-        "cs.RO"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 8,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "M3GA-Wild是首个森林场景多模态多会话地空跨视角地点识别基准，整合36公里地面RGB与LiDAR、370公顷航拍影像及精确6自由度位姿，系统评测视觉、激光、跨模态与多模态方法。",
-      "change_zh": "常见地点识别基准多为单一模态、单一平台或近似视角；本文统一并扩展已有森林数据集，构建地空跨视角、跨模态、多会话的统一评测，并借航拍LiDAR检验基础模型单目深度估计，暴露出跨模态对齐差与域差距大的核心难题。",
-      "why_it_matters": "森林等非结构化环境的鲁棒定位是无人机搜救侦察与长期自主的底层支撑；该基准的地空跨视角匹配任务与高精度位姿真值，可用于检验无人机航拍与既有地图的跨模态关联，为视点剧变下的重定位与导航系统提供系统性评测基础。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 22,
-      "keywords": [
-        "aerial",
-        "benchmark",
-        "evaluation",
-        "geometry"
-      ],
-      "added_at": "2026-09-22T09:03:19.600172+00:00"
     },
     {
       "id": "2610.12266",
