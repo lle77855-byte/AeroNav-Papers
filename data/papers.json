@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:22:32.169351+00:00",
+  "updated_at": "2026-12-20T10:04:23.951461+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -487,53 +487,6 @@
       "added_at": "2026-09-23T09:07:04.815098+00:00"
     },
     {
-      "id": "2609.23656",
-      "arxiv_id": "2609.23656",
-      "title": "WOLF: World Model Guided LiDAR Exploration with Predictive Frontiers",
-      "authors": [
-        "Yuyang Tian",
-        "Penghui Yang",
-        "Pengyuan Wu",
-        "Haoran Yang",
-        "Chenhui Li",
-        "Pengfei Han",
-        "Dong Wang",
-        "Zhigang Wang",
-        "Bin Zhao",
-        "Xuelong Li"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23656",
-      "pdf_url": "https://arxiv.org/pdf/2609.23656",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 9,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出WOLF框架，用循环世界模型从UAV探索轨迹学习观测动态，结合观测历史与候选运动预测局部占据与可见性，生成预测性frontier与实测frontier共同引导视点选择与轨迹规划，加速LiDAR自主探索。",
-      "change_zh": "传统探索依赖已测地图的frontier或信息增益，难以预见遮挡后方。该文改用学习的世界模型预测未来占据与可见性，并按置信度、分支一致性与观测质量融合为预测性frontier，使感知决策具备前瞻性，且模型可机载在线推理。",
-      "why_it_matters": "直接推进UAV自主探索与主动感知：预测性frontier让无人机更早识别遮挡后的高价值方向，缩短建图时间；也是世界模型用于导航规划的落地实证，机载在线推理验证了sim2real可行性，对搜救侦察等UAV主动目标搜索有直接借鉴价值。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 28,
-      "keywords": [
-        "aerial",
-        "deployment",
-        "exploration",
-        "uav",
-        "world model"
-      ],
-      "added_at": "2026-09-22T09:02:03.293913+00:00"
-    },
-    {
       "id": "2610.06958",
       "arxiv_id": "2610.06958",
       "title": "Learning Modular Policy for Multi-Floor Object Navigation:A Factorized Framework for Diagnostic Study",
@@ -792,51 +745,6 @@
         "localization"
       ],
       "added_at": "2026-09-22T09:10:08.722764+00:00"
-    },
-    {
-      "id": "2609.23407",
-      "arxiv_id": "2609.23407",
-      "title": "OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents",
-      "authors": [
-        "Ruixun Liu",
-        "Yuxuan Wang",
-        "Jiacheng Xie",
-        "Yuhuan You",
-        "Donghua Cai",
-        "Junming Lin",
-        "Xiong-Hui Chen",
-        "Zhifang Guo",
-        "Yunfei Chu",
-        "Qize Yang",
-        "Xize Cheng",
-        "Jin Xu"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23407",
-      "pdf_url": "https://arxiv.org/pdf/2609.23407",
-      "code_url": "https://github.com/PKU-VaLuE-Lab/OmniEcho/tree/main",
-      "categories": [],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该文提出统一基准OmniEchoBench，覆盖197个真实场景、六项音视频空间感知及音视语言导航任务，并构建融合FOA空间音频编码与语义音频通路的全模态模型OmniEcho，感知性能领先。",
-      "change_zh": "常见音视觉具身研究多依赖仿真双耳音频与单一任务；该文改用真实采集的一阶Ambisonic音频与几何一致的可控渲染管线，在模型中并行设置FOA空间编码与语义音频通路，并把空间声感知与音视语言导航纳入统一评测体系。",
-      "why_it_matters": "声音是目标发现的重要线索：声源引导导航与ObjectNav及UAV搜救中循声寻人高度契合，可作为视觉之外的先验缩小搜索空间；其真实数据基准与几何一致的音频渲染管线，也为空间智能与具身评测提供了可复用的数据基础。",
-      "relevance_rating": 9,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 27,
-      "keywords": [
-        "benchmark",
-        "localization",
-        "spatial understanding"
-      ],
-      "added_at": "2026-09-25T14:59:25.415237+00:00"
     },
     {
       "id": "2610.12368",
@@ -1696,45 +1604,6 @@
         "vlm"
       ],
       "added_at": "2026-09-22T09:10:41.159159+00:00"
-    },
-    {
-      "id": "2609.23841",
-      "arxiv_id": "2609.23841",
-      "title": "Structured World-State Reasoning for Agentic Robotic Search",
-      "authors": [
-        "Finley R. Holt",
-        "Luis A. Pabon",
-        "John Irvin Alora",
-        "Jonas Frey",
-        "Marco Pavone"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23841",
-      "pdf_url": "https://arxiv.org/pdf/2609.23841",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "UAV 目标搜索"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "WORLDS将地理先验初始化的持久图作为世界状态，由并行推理者维护竞争假设、多模态审查者主动取证、裁决者锁定目标，在CityNav上以51.8%成功率刷新纪录并完成四旋翼实飞验证。",
-      "change_zh": "常见路线让端到端模型或LLM一次性把指令映射为航点目标；WORLDS改为显式维护多个竞争目标假设，主动决定去哪里取证并用观测消歧，经审查—裁决闭环验证后才选定目标，将'先取证再决策'引入语言引导搜索。",
-      "why_it_matters": "对UAV主动目标搜索直接可用：CityNav大幅刷新SOTA、四旋翼实飞生成感知航点并定位地图外车辆，验证先验图加在线观测的搜索闭环可部署；竞争假设与主动取证机制也可借鉴到开放词汇ObjectNav的目标消歧。",
-      "relevance_rating": 9,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "agentic",
-        "waypoint"
-      ],
-      "added_at": "2026-09-22T09:23:53.734489+00:00"
     },
     {
       "id": "2610.12126",
@@ -3554,47 +3423,6 @@
       "added_at": "2026-09-22T09:14:35.254187+00:00"
     },
     {
-      "id": "2609.23695",
-      "arxiv_id": "2609.23695",
-      "title": "PhysAI-Bench: A Benchmark for LLM-Based Agentic Decision-Making in Autonomous UAV-Centric Physical AI",
-      "authors": [
-        "Mohamed Amine Ferrag",
-        "Merouane Debbah",
-        "Abderrahmane Lakas",
-        "Manu Perumkunnil",
-        "Norbert Tihanyi"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23695",
-      "pdf_url": "https://arxiv.org/pdf/2609.23695",
-      "code_url": "https://github.com/maferrag/physai-bench",
-      "categories": [],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 10,
-      "citation_count": 0,
-      "semantic_scholar_url": "https://www.semanticscholar.org/paper/272de92e29e7103e40f0d26569da3f086dc93a29",
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该基准面向无人机物理智能体决策评测，从自主无人机任务对话轨迹自动抽取10178个决策实例，保留任务上下文、工具调用、A2A交互与6G网络条件，两阶段评测29个基础模型，最优准确率仅52%。",
-      "change_zh": "不同于常见聚焦物理感知、直觉物理或导航的基准，它把评测重心转向无人机任务中的智能体决策本身：实例保留时序依赖、MCP工具调用、A2A交互与6G网络状态，且只暴露决策前信息以防未来事件泄露、逼近在线决策。",
-      "why_it_matters": "它为空域自主与LLM智能体提供了标准化决策评测：揭示最强模型在无人机任务决策上也仅约52%准确率，量化了工具使用、多智能体交互与网络约束下的决策短板，可指导UAV目标搜索等任务的模型选型与智能体能力提升。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "aerial",
-        "agentic",
-        "benchmark",
-        "uav"
-      ],
-      "added_at": "2026-09-23T14:39:15.176497+00:00"
-    },
-    {
       "id": "2610.11220",
       "arxiv_id": "2610.11220",
       "title": "Demonstrating Arena 5.0: A Photorealistic ROS2 Simulation Framework for Developing and Benchmarking Social Navigation",
@@ -5176,49 +5004,6 @@
         "llm agent"
       ],
       "added_at": "2026-09-22T09:21:15.518738+00:00"
-    },
-    {
-      "id": "2609.23423",
-      "arxiv_id": "2609.23423",
-      "title": "RiverVLN: Phase-Grounded Temporal Vision--Language Navigation for Unmanned Surface Vehicles",
-      "authors": [
-        "Jieling Wu",
-        "Yuehao Huang",
-        "Jiajun Lv",
-        "Tao Huang",
-        "Yong Liu",
-        "Weiwei Liu"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23423",
-      "pdf_url": "https://arxiv.org/pdf/2609.23423",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出首个无人艇长时程河流VLN基准RiverVLN与PGT-NAV框架：把指令分解为可视觉验证的有序语义阶段并在线维护，融合视觉运动证据预测连续SE(2)位姿增量、闭环重规划，经Unity-ROS仿真与真实艇验证。",
-      "change_zh": "相比把整条指令静态映射到动作、用离散动作近似运动的常见VLN路线，本方法显式建模指令语义进度：将长指令拆为可视觉验证的有序阶段并在线维护，据此预测连续SE(2)增量，在预测-执行-重观测循环中配合地图安全层重规划。",
-      "why_it_matters": "阶段接地的指令分解与在线进度维护可直接迁移至空域VLN与UAV目标搜索：无人机同样面临连续惯性运动、长时程指令与稀疏模糊地标，显式语义进度状态能抑制递归漂移并支撑安全重规划；对长时程ObjectNav的子目标验证亦有借鉴。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "evaluation",
-        "instruction"
-      ],
-      "added_at": "2026-09-22T09:15:18.050472+00:00"
     },
     {
       "id": "2610.10388",
@@ -7718,54 +7503,6 @@
       "added_at": "2026-09-22T09:04:48.716091+00:00"
     },
     {
-      "id": "2609.23486",
-      "arxiv_id": "2609.23486",
-      "title": "Cognitive Action Reasoning for Proactive Robots from Human-Centered Multimodal Observations",
-      "authors": [
-        "Zhihao Gu",
-        "Kechao Zhu",
-        "Yuanfeng Wu",
-        "Mohan Liu",
-        "Ankit Kumar Shaw",
-        "ChenDong Hong",
-        "Xuanyu Chen",
-        "Dengchen Mei",
-        "Xu Tianyi",
-        "Lin Wang"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23486",
-      "pdf_url": "https://arxiv.org/pdf/2609.23486",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出主动机器人动作推理任务ProRobo，构建含1万条视觉-音频-文本样本的真实数据集ProAction，以两阶段人机协同流程标注认知级高层动作，评测主流多模态大模型并提出基准模型MMC2Act。",
-      "change_zh": "多数机器人数据集将观测与显式指令或低层动作配对；该工作转向无指令的主动决策——从人的状态、紧急度、可行性与风险等线索推断应执行的高层动作，并用评价理论加情感心智理论的人机协同流程构建认知级监督。",
-      "why_it_matters": "为具身智能体评测补充了主动式高层决策这一新基准，揭示通用MLLM在无指令主动性推理上的短板；其『该做什么』的认知层可作为目标搜索与导航任务上游的目标选择信号，但与UAV目标搜索和ObjectNav的直接关联较弱，价值主要在基准与评测线。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "instruction",
-        "mllm",
-        "multimodal large language model"
-      ],
-      "added_at": "2026-09-22T09:11:23.563660+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -8964,47 +8701,6 @@
       "added_at": "2026-09-22T09:19:49.432713+00:00"
     },
     {
-      "id": "2609.23745",
-      "arxiv_id": "2609.23745",
-      "title": "FlockDiffusion: Assignment-Conditioned Diffusion for Multi-Drone Task Allocation and Completion",
-      "authors": [
-        "Iana Zhura",
-        "Satenik Akopyan",
-        "Roohan Ahmed Khan",
-        "Miguel Altamirano Cabrera",
-        "Aleksey Fedoseev",
-        "Dzmitry Tsetserukou"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23745",
-      "pdf_url": "https://arxiv.org/pdf/2609.23745",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "UAV 目标搜索"
-      ],
-      "relevance_score": 6,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "FlockDiffusion用场景图编码、显式分配头与分配条件扩散Transformer一次前向联合求解多无人机任务捆绑分配与机群轨迹生成，自回归教师提供离线监督，仿真中较经典流水线提速逾6倍。",
-      "change_zh": "传统路线将代价估计、任务分配与执行交给独立求解器串行完成，导致冗余图搜索与冗长急转路径；本文改为单一可学习框架，以分配结果为条件让扩散Transformer并行生成全机群轨迹，并经自回归教师离线监督。",
-      "why_it_matters": "对无人机机群搜索与侦察，该方法能在毫秒级延迟内同时完成多机任务分配与轨迹规划，可作为多机协同访问目标点的高效执行层，缓解经典流水线的算力时延瓶颈；但目标须预先已知且仅有仿真验证。",
-      "relevance_rating": 6,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 19,
-      "keywords": [
-        "benchmark",
-        "drone",
-        "evaluation"
-      ],
-      "added_at": "2026-09-22T09:07:10.940681+00:00"
-    },
-    {
       "id": "2610.03400",
       "arxiv_id": "2610.03400",
       "title": "Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning",
@@ -9201,44 +8897,6 @@
         "slam"
       ],
       "added_at": "2026-09-23T09:17:04.222437+00:00"
-    },
-    {
-      "id": "2609.23896",
-      "arxiv_id": "2609.23896",
-      "title": "BarrierFormer: Transformer-Guided Predictive Barrier Enforcement for Safe Robot Control",
-      "authors": [
-        "Anandsingh Chauhan",
-        "Kunal Garg"
-      ],
-      "published": "2026-09-20",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.23896",
-      "pdf_url": "https://arxiv.org/pdf/2609.23896",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "eess.SY"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "BarrierFormer以因果Transformer编码观测-动作历史，自回归生成预测rollout替代动力学模型，经barrier critic评估rollout上的CBF约束违反并由安全教师提供监督，学到推理时无需模型与在线优化的实时安全控制策略。",
-      "change_zh": "传统CBF只在当前步保证安全、易被逼入安全集边界死角；MPC虽覆盖预测时域却依赖已知模型并逐步在线求解、难以实时。BarrierFormer将rollout级CBF约束移入离线监督学习，用学到的rollout替代显式模型、前馈策略替代在线优化，改变安全控制依赖建模与在线求解的范式。",
-      "why_it_matters": "安全控制是UAV自主搜索与近距接近目标的基础能力：无人机低空穿行复杂空域、逼近目标或障碍时需硬实时安全约束。BarrierFormer提供免模型、低推理延迟的预测性安全执行，可作为UAV与移动机器人导航栈的底层安全滤波层，缓解MPC在线计算负担并规避短视CBF失效。",
-      "relevance_rating": 6,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 18,
-      "keywords": [
-        "deployment",
-        "evaluation",
-        "model predictive control"
-      ],
-      "added_at": "2026-09-22T09:23:08.570737+00:00"
     },
     {
       "id": "2609.25741",
