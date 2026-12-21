@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:33:43.008167+00:00",
+  "updated_at": "2026-12-21T19:41:47.216319+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -9191,6 +9191,147 @@
       "added_at": "2026-12-21T11:33:36.848159+00:00"
     },
     {
+      "id": "2612.30012",
+      "arxiv_id": "2612.30012",
+      "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
+      "authors": [
+        "Zhijie Lin",
+        "Shimao Chen",
+        "Duanchu Wang",
+        "Di Wang"
+      ],
+      "published": "2026-12-18",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.30012",
+      "pdf_url": "https://arxiv.org/pdf/2612.30012",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Understanding a 3D scene alone does not tell an embodied agent what it can safely do.",
+      "why_it_matters": "与空间智能、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "benchmark",
+        "evaluation",
+        "geometry"
+      ],
+      "added_at": "2026-12-21T19:41:31.943089+00:00"
+    },
+    {
+      "id": "2612.30051",
+      "arxiv_id": "2612.30051",
+      "title": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
+      "authors": [
+        "Shuyao Shi",
+        "Kang G. Shin"
+      ],
+      "published": "2026-12-18",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.30051",
+      "pdf_url": "https://arxiv.org/pdf/2612.30051",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "ObjectNav 目标搜索",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful obs",
+      "why_it_matters": "与ObjectNav 目标搜索、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "objectnav",
+        "vlm"
+      ],
+      "added_at": "2026-12-21T19:41:35.004797+00:00"
+    },
+    {
+      "id": "2612.29957",
+      "arxiv_id": "2612.29957",
+      "title": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+      "authors": [
+        "Hansheng Liang",
+        "Junyuan Liang",
+        "Yakun Fang",
+        "Xinting Jiang",
+        "Xueli Jiang",
+        "Peng Song",
+        "Ruifang Zhai"
+      ],
+      "published": "2026-12-18",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.29957",
+      "pdf_url": "https://arxiv.org/pdf/2612.29957",
+      "code_url": "https://github.com/Haidarshow/Canvas-VLN",
+      "categories": [],
+      "topics": [
+        "地面 VLN",
+        "空域 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-and-Language Navigation (VLN) requires an agent to make long-horizon, closed-loop decisions in continuous environments by following natural-language instructions.",
+      "why_it_matters": "与地面 VLN、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "r2r",
+        "waypoint"
+      ],
+      "added_at": "2026-12-21T19:41:38.077435+00:00"
+    },
+    {
+      "id": "2612.29963",
+      "arxiv_id": "2612.29963",
+      "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+      "authors": [
+        "Daichi Zhang",
+        "Tianyu Cui",
+        "Yong Xiao",
+        "Hang Su",
+        "Ke Xu",
+        "Qi Li"
+      ],
+      "published": "2026-12-18",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.29963",
+      "pdf_url": "https://arxiv.org/pdf/2612.29963",
+      "code_url": "https://github.com/Daisy-Zhang/CoEnv",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal the",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "added_at": "2026-12-21T19:41:41.148112+00:00"
+    },
+    {
       "id": "2612.28444",
       "arxiv_id": "2612.28444",
       "title": "Autonomous Aerial Man-Overboard Search Operations",
@@ -10260,6 +10401,40 @@
         "slam"
       ],
       "added_at": "2026-12-21T11:33:40.007064+00:00"
+    },
+    {
+      "id": "2612.29746",
+      "arxiv_id": "2612.29746",
+      "title": "JEPath: a world model for first-person navigation",
+      "authors": [
+        "Lounes Meddahi",
+        "Elias Ramzi",
+        "Yuan Yin",
+        "Olivier Sigaud",
+        "Nicolas Thome"
+      ],
+      "published": "2026-12-17",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.29746",
+      "pdf_url": "https://arxiv.org/pdf/2612.29746",
+      "code_url": "https://github.com/LounesMD/JEPath",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：JEPath: a world model for first-person navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：JEPA world models combined with test-time trajectory optimization have recently achieved strong results on tasks conditioned on a single goal image.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2026-12-21T19:41:44.215434+00:00"
     },
     {
       "id": "2612.25705",
@@ -59061,176 +59236,48 @@
   ],
   "briefing": {
     "text": "",
-    "added": 21,
-    "at": "2026-12-21T11:33:43.008187+00:00",
+    "added": 5,
+    "at": "2026-12-21T19:41:47.216345+00:00",
     "new": [
       {
-        "t": "Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning",
-        "u": "https://arxiv.org/abs/2612.30970",
+        "t": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
+        "u": "https://arxiv.org/abs/2612.30012",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.30655",
+        "t": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
+        "u": "https://arxiv.org/abs/2612.30051",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/Admire-ljb/AeroDive"
-      },
-      {
-        "t": "PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration",
-        "u": "https://arxiv.org/abs/2612.30857",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PIONEER: Panoramic Imagined Occupancy-guided Active Mapping for Efficient Aerial Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness",
-        "u": "https://arxiv.org/abs/2612.30218",
+        "t": "Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation",
+        "u": "https://arxiv.org/abs/2612.29957",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/I-ESC/Etak"
+        "s": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：Canvas-VLN: From Future Plans to Execution-Grounded Memories for Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Haidarshow/Canvas-VLN"
       },
       {
-        "t": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-        "u": "https://arxiv.org/abs/2612.31362",
+        "t": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+        "u": "https://arxiv.org/abs/2612.29963",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Daisy-Zhang/CoEnv"
       },
       {
-        "t": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
-        "u": "https://arxiv.org/abs/2612.14455",
+        "t": "JEPath: a world model for first-person navigation",
+        "u": "https://arxiv.org/abs/2612.29746",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
-        "u": "https://arxiv.org/abs/2612.31136",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding",
-        "u": "https://arxiv.org/abs/2612.30950",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/LandDreamer/SpatialAfford"
-      },
-      {
-        "t": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
-        "u": "https://arxiv.org/abs/2612.31152",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Villanova-2B: European Open Multilingual and Multimodal Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding",
-        "u": "https://arxiv.org/abs/2612.30523",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
-        "u": "https://arxiv.org/abs/2612.31243",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Targeted Reinforcement Learning via Agentic Programmatic Exploration",
-        "u": "https://arxiv.org/abs/2612.29497",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：Targeted Reinforcement Learning via Agentic Programmatic Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-        "u": "https://arxiv.org/abs/2612.31345",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、主动感知与重建，主要研究问题可概括为：AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
-        "u": "https://arxiv.org/abs/2612.31283",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、空间智能，主要研究问题可概括为：Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Code as Policies via Geometry-Conditioned Branching and Evolution",
-        "u": "https://arxiv.org/abs/2612.30258",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：Code as Policies via Geometry-Conditioned Branching and Evolution。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains",
-        "u": "https://arxiv.org/abs/2612.31010",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、空间智能，主要研究问题可概括为：Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "NaviWAM: Coupled World-Action Prediction for Embodied Navigation",
-        "u": "https://arxiv.org/abs/2612.30565",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：NaviWAM: Coupled World-Action Prediction for Embodied Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-        "u": "https://arxiv.org/abs/2612.30215",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-        "u": "https://arxiv.org/abs/2612.31360",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AION: Agentic Intent-Driven Orchestration for AI-Native 6G",
-        "u": "https://arxiv.org/abs/2612.30927",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：AION: Agentic Intent-Driven Orchestration for AI-Native 6G。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation",
-        "u": "https://arxiv.org/abs/2612.29779",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：JEPath: a world model for first-person navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/LounesMD/JEPath"
       }
     ]
   }
