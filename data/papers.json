@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:05:57.084211+00:00",
+  "updated_at": "2026-12-23T23:08:13.250082+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -8736,6 +8736,43 @@
       "added_at": "2026-12-23T17:05:54.083216+00:00"
     },
     {
+      "id": "2612.34831",
+      "arxiv_id": "2612.34831",
+      "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+      "authors": [
+        "Andrea Protopapa",
+        "Gabriele Tiboni",
+        "Julien Vandaele",
+        "Tatiana Tommasi",
+        "Raffaello Camoriano",
+        "Christian Duriez",
+        "Giuseppe Averta"
+      ],
+      "published": "2026-12-21",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.34831",
+      "pdf_url": "https://arxiv.org/pdf/2612.34831",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "真机与 Sim2Real",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、具身基准与评测，主要研究问题可概括为：RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation.",
+      "why_it_matters": "与真机与 Sim2Real、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "evaluation",
+        "real world"
+      ],
+      "added_at": "2026-12-23T23:08:10.249031+00:00"
+    },
+    {
       "id": "2612.33419",
       "arxiv_id": "2612.33419",
       "title": "Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs",
@@ -8767,6 +8804,44 @@
         "vlm"
       ],
       "added_at": "2026-12-23T17:05:47.785813+00:00"
+    },
+    {
+      "id": "2612.33436",
+      "arxiv_id": "2612.33436",
+      "title": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
+      "authors": [
+        "Kaifeng Zheng",
+        "Yiyang Jin",
+        "Ziyang Gong",
+        "Yun Hong",
+        "Guantian Huang",
+        "Xue Yang",
+        "Minghuan Liu"
+      ],
+      "published": "2026-12-20",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.33436",
+      "pdf_url": "https://arxiv.org/pdf/2612.33436",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-23T23:08:07.157651+00:00"
     },
     {
       "id": "2612.31889",
@@ -59762,31 +59837,23 @@
   ],
   "briefing": {
     "text": "",
-    "added": 3,
-    "at": "2026-12-23T17:05:57.084235+00:00",
+    "added": 2,
+    "at": "2026-12-23T23:08:13.250104+00:00",
     "new": [
       {
-        "t": "Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs",
-        "u": "https://arxiv.org/abs/2612.33419",
+        "t": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
+        "u": "https://arxiv.org/abs/2612.33436",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
-        "u": "https://arxiv.org/abs/2612.36406",
+        "t": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+        "u": "https://arxiv.org/abs/2612.34831",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-        "u": "https://arxiv.org/abs/2612.33998",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Where Thought Meets the World: Anatomy of Embodied Agent Harnesses。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦真机与 Sim2Real、具身基准与评测，主要研究问题可概括为：RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
