@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:50:58.424350+00:00",
+  "updated_at": "2026-12-23T17:05:57.084211+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -7988,6 +7988,36 @@
       "added_at": "2026-12-23T15:50:55.423380+00:00"
     },
     {
+      "id": "2612.36406",
+      "arxiv_id": "2612.36406",
+      "title": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
+      "authors": [
+        "ZYT AI Team"
+      ],
+      "published": "2026-12-22",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.36406",
+      "pdf_url": "https://arxiv.org/pdf/2612.36406",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：How close are general vision-language models (VLMs) to supporting the long-horizon mobility needed for autonomous parcel delivery and campus patrol?",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "added_at": "2026-12-23T17:05:50.931700+00:00"
+    },
+    {
       "id": "2612.35226",
       "arxiv_id": "2612.35226",
       "title": "STORM: Semantic Topological Object Retrieval and Mapping using Vision-Language Models",
@@ -8662,6 +8692,81 @@
         "exploration"
       ],
       "added_at": "2026-12-23T15:50:14.250027+00:00"
+    },
+    {
+      "id": "2612.33998",
+      "arxiv_id": "2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "authors": [
+        "Runyang Xia",
+        "Ziyi Zhang",
+        "Zihan Zhang",
+        "Linan Yue",
+        "Huirui Xu",
+        "Can Xie",
+        "Yizhi Wang",
+        "Yichen Xiao",
+        "Weibo Gao",
+        "Qisheng Su",
+        "Dongnan Gui",
+        "Zubin Zheng"
+      ],
+      "published": "2026-12-21",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.33998",
+      "pdf_url": "https://arxiv.org/pdf/2612.33998",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Where Thought Meets the World: Anatomy of Embodied Agent Harnesses。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems.",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-23T17:05:54.083216+00:00"
+    },
+    {
+      "id": "2612.33419",
+      "arxiv_id": "2612.33419",
+      "title": "Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs",
+      "authors": [
+        "Yudi Shi",
+        "Shangzhe Di",
+        "Jiayin Cai",
+        "Weidi Xie"
+      ],
+      "published": "2026-12-20",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.33419",
+      "pdf_url": "https://arxiv.org/pdf/2612.33419",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Despite strong general visual understanding, multimodal large language models (MLLMs) remain unreliable at identifying subtle differences between images.",
+      "why_it_matters": "与多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "mllm",
+        "multimodal large language model",
+        "vlm"
+      ],
+      "added_at": "2026-12-23T17:05:47.785813+00:00"
     },
     {
       "id": "2612.31889",
@@ -59657,127 +59762,31 @@
   ],
   "briefing": {
     "text": "",
-    "added": 15,
-    "at": "2026-12-23T15:50:58.424376+00:00",
+    "added": 3,
+    "at": "2026-12-23T17:05:57.084235+00:00",
     "new": [
       {
-        "t": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
-        "u": "https://arxiv.org/abs/2612.36200",
+        "t": "Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs",
+        "u": "https://arxiv.org/abs/2612.33419",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Diving in Pairs: Probing-Driven Injection for Difference Perception in MLLMs。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents",
-        "u": "https://arxiv.org/abs/2612.35882",
+        "t": "RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?",
+        "u": "https://arxiv.org/abs/2612.36406",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Exploration of a New Inter-Limb Coordination Training Paradigm using Socially Assistive Aerial Robots and Humanoid Synthetic Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RoamBench: What's Next for VLMs in General Mobility Beyond Arrival?。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding",
-        "u": "https://arxiv.org/abs/2612.37331",
+        "t": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+        "u": "https://arxiv.org/abs/2612.33998",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-        "u": "https://arxiv.org/abs/2612.37544",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
-        "u": "https://arxiv.org/abs/2612.37707",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Agentic Robotic Ultrasound with an LLM Coding Agent",
-        "u": "https://arxiv.org/abs/2612.37225",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Agentic Robotic Ultrasound with an LLM Coding Agent。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map",
-        "u": "https://arxiv.org/abs/2612.36778",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics",
-        "u": "https://arxiv.org/abs/2612.36513",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦规划智能体、具身基准与评测，主要研究问题可概括为：TempoPlan: Programmatic Task Planning with Online Scene Adaptation for Laboratory Robotics。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/hbhuiyou/TempoPlan"
-      },
-      {
-        "t": "FLEX: Online Polygon Exploration on Grids via Flow Matching",
-        "u": "https://arxiv.org/abs/2612.36295",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、空间智能，主要研究问题可概括为：FLEX: Online Polygon Exploration on Grids via Flow Matching。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment",
-        "u": "https://arxiv.org/abs/2612.37628",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：MORSE: Moving-Object Segmentation and Metric Localization via Radar-Visual Bundle Adjustment。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
-        "u": "https://arxiv.org/abs/2612.37206",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：When World Models Stall: Execution-Conditioned Planning in Latent Space。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
-        "u": "https://arxiv.org/abs/2612.37699",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、真机与 Sim2Real，主要研究问题可概括为：Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
-        "u": "https://arxiv.org/abs/2612.37570",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/microsoft/FocalRL"
-      },
-      {
-        "t": "Multimodal Unstructured Drive (MUDrive)",
-        "u": "https://arxiv.org/abs/2612.37446",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、UAV 目标搜索，主要研究问题可概括为：Multimodal Unstructured Drive (MUDrive)。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
-        "u": "https://arxiv.org/abs/2612.37373",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：VAgentX: Unifying Video Agent Capabilities and Evaluation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：Where Thought Meets the World: Anatomy of Embodied Agent Harnesses。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
