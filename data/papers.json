@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:13:33.419275+00:00",
+  "updated_at": "2026-12-24T17:02:41.245808+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -7916,6 +7916,130 @@
       "added_at": "2026-12-24T11:13:30.418122+00:00"
     },
     {
+      "id": "2612.38222",
+      "arxiv_id": "2612.38222",
+      "title": "STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking",
+      "authors": [
+        "Rui Yao",
+        "Qiuli Fan",
+        "Hancheng Zhu",
+        "Kunyang Sun",
+        "Xixi Li",
+        "Jiaqi Zhao",
+        "Yong Zhou"
+      ],
+      "published": "2026-12-23",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.38222",
+      "pdf_url": "https://arxiv.org/pdf/2612.38222",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 7,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In Unmanned Aerial Vehicle (UAV) object tracking, similar distractors, complex backgrounds, and target appearance variations can cause models to produce semantically correct but identity-incorrect matches, leading to tar",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "uav"
+      ],
+      "added_at": "2026-12-24T17:02:25.212766+00:00"
+    },
+    {
+      "id": "2612.38127",
+      "arxiv_id": "2612.38127",
+      "title": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+      "authors": [
+        "Hoseong Kim",
+        "Jay Shim",
+        "Junwon Son",
+        "Rakwon Choi",
+        "Younggi Kim",
+        "Hyungmo Koo",
+        "Seokjun Lee",
+        "Myeongsu Kang",
+        "Areum Kim",
+        "Wonseop Lee"
+      ],
+      "published": "2026-12-23",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.38127",
+      "pdf_url": "https://arxiv.org/pdf/2612.38127",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "citation_count": 0,
+      "semantic_scholar_url": "https://www.semanticscholar.org/paper/b37b7006f5d2b7a02297f5dbfc09b10af3cb6473",
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In human-aware vision-and-language navigation, an agent must follow route instructions while avoiding people in motion.",
+      "why_it_matters": "与多模态大模型与智能体、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "motion planning",
+        "vlm"
+      ],
+      "added_at": "2026-12-24T17:02:31.753019+00:00"
+    },
+    {
+      "id": "2612.38163",
+      "arxiv_id": "2612.38163",
+      "title": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+      "authors": [
+        "Wanqi Zhong",
+        "Tianyu Xin",
+        "Jiankun Zhong",
+        "Haoran Liao",
+        "Heyang Yu",
+        "Haomin Li",
+        "Mingkang Zhang",
+        "Xiaobiao Du",
+        "Jie Tan",
+        "Yiming Wang",
+        "Haotian Shen",
+        "Bo Peng"
+      ],
+      "published": "2026-12-23",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.38163",
+      "pdf_url": "https://arxiv.org/pdf/2612.38163",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Litchi: A Multiscale Agentic Simulator for Physical AI。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, checked, and improved.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "sim2real",
+        "spatial reasoning"
+      ],
+      "added_at": "2026-12-24T17:02:35.010294+00:00"
+    },
+    {
       "id": "2612.36200",
       "arxiv_id": "2612.36200",
       "title": "SkyWard: Learning Visual Lookahead Risk When Local Geometry Fails in UAV-VLN",
@@ -8463,6 +8587,91 @@
         "vlm"
       ],
       "added_at": "2026-12-23T17:05:50.931700+00:00"
+    },
+    {
+      "id": "2612.37792",
+      "arxiv_id": "2612.37792",
+      "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "authors": [
+        "Jing Zuo",
+        "Hongcan Xiao",
+        "Wanqi Yin",
+        "Beichen Wen",
+        "Oscar Qian",
+        "Liang Pan",
+        "Lei Yang",
+        "Zhongang Cai",
+        "Yonggang Qi"
+      ],
+      "published": "2026-12-22",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.37792",
+      "pdf_url": "https://arxiv.org/pdf/2612.37792",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "ObjectNav 目标搜索",
+        "空间智能",
+        "多模态大模型与智能体"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦ObjectNav 目标搜索、空间智能，主要研究问题可概括为：NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached.",
+      "why_it_matters": "与ObjectNav 目标搜索、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "exploration",
+        "object navigation",
+        "spatial memory",
+        "spatial understanding"
+      ],
+      "added_at": "2026-12-24T17:02:28.534901+00:00"
+    },
+    {
+      "id": "2612.38041",
+      "arxiv_id": "2612.38041",
+      "title": "Anytime Spatio-Semantic 3D Grounding for Online Navigation",
+      "authors": [
+        "Andrew Jong",
+        "Omar Alama",
+        "Junyang Zhang",
+        "Lihong Jin",
+        "Muhammad Fadhil Ginting",
+        "Andrzej Reinke",
+        "Shayegan Omidshafiei",
+        "Ali–akbar Agha–mohammadi",
+        "David D. Fan",
+        "Wenshan Wang",
+        "Sebastian Scherer"
+      ],
+      "published": "2026-12-22",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.38041",
+      "pdf_url": "https://arxiv.org/pdf/2612.38041",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "真机与 Sim2Real",
+        "空域 VLN",
+        "空间智能"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、空域 VLN，主要研究问题可概括为：Anytime Spatio-Semantic 3D Grounding for Online Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Safe robot navigation often requires satisfying semantic and spatial constraints disclosed via natural language, beyond the capabilities of existing works that focus on collision avoidance and goal reaching.",
+      "why_it_matters": "与真机与 Sim2Real、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "geometry",
+        "instruction",
+        "real world"
+      ],
+      "added_at": "2026-12-24T17:02:38.244627+00:00"
     },
     {
       "id": "2612.35226",
@@ -60284,191 +60493,47 @@
   ],
   "briefing": {
     "text": "",
-    "added": 23,
-    "at": "2026-12-24T11:13:33.419298+00:00",
+    "added": 5,
+    "at": "2026-12-24T17:02:41.245846+00:00",
     "new": [
       {
-        "t": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
-        "u": "https://arxiv.org/abs/2612.38689",
+        "t": "STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking",
+        "u": "https://arxiv.org/abs/2612.38222",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：STS-CD: Spatio-Temporal Semantic Causal Deconfounding for UAV Tracking。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
-        "u": "https://arxiv.org/abs/2612.38404",
+        "t": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+        "u": "https://arxiv.org/abs/2612.37792",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦ObjectNav 目标搜索、空间智能，主要研究问题可概括为：NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes",
-        "u": "https://arxiv.org/abs/2612.39461",
+        "t": "Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN",
+        "u": "https://arxiv.org/abs/2612.38127",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Propose, then Execute: A Fine-Tuned VLM Navigator with a Lattice Map Executor for Human-Aware VLN。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos",
-        "u": "https://arxiv.org/abs/2612.39166",
+        "t": "Litchi: A Multiscale Agentic Simulator for Physical AI",
+        "u": "https://arxiv.org/abs/2612.38163",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Re3D: Towards Agentic Spatial Reasoning via Recursive 3D-Guided Evolution from Videos。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Litchi: A Multiscale Agentic Simulator for Physical AI。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-        "u": "https://arxiv.org/abs/2612.39707",
+        "t": "Anytime Spatio-Semantic 3D Grounding for Online Navigation",
+        "u": "https://arxiv.org/abs/2612.38041",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation",
-        "u": "https://arxiv.org/abs/2612.38776",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：IFRoboEval: Compositional Evaluation of Fine-Grained Instruction Following in Robotic Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation",
-        "u": "https://arxiv.org/abs/2612.39734",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Active Spatial Reasoning Beyond Local Perception",
-        "u": "https://arxiv.org/abs/2612.38762",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Active Spatial Reasoning Beyond Local Perception。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
-        "u": "https://arxiv.org/abs/2612.39604",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs",
-        "u": "https://arxiv.org/abs/2612.38771",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦ObjectNav 目标搜索、空间智能，主要研究问题可概括为：Fast-CogNav: Efficient Cognitive Process Modeling for Object Goal Navigation with LLMs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CAMSPER: a governed agentic AI platform for data-intensive science",
-        "u": "https://arxiv.org/abs/2612.39236",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：CAMSPER: a governed agentic AI platform for data-intensive science。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MARPLE: Large Language Models Are Scalable Robot Policy Learners",
-        "u": "https://arxiv.org/abs/2612.39169",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：MARPLE: Large Language Models Are Scalable Robot Policy Learners。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Not Your Average Joe: Role-Guided Robot Acclimation at Deployment",
-        "u": "https://arxiv.org/abs/2612.38641",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、具身基准与评测，主要研究问题可概括为：Not Your Average Joe: Role-Guided Robot Acclimation at Deployment。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
-        "u": "https://arxiv.org/abs/2612.38632",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Memor: Scaling Flexible Memory Decoding for Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-        "u": "https://arxiv.org/abs/2612.39768",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping",
-        "u": "https://arxiv.org/abs/2612.38184",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、状态估计与控制，主要研究问题可概括为：Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement",
-        "u": "https://arxiv.org/abs/2612.38731",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空域 VLN，主要研究问题可概括为：Task and Motion Planning on Scene Graphs for Long-Horizon Object Rearrangement。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ALBUM: Asset Localization By Unified Matching",
-        "u": "https://arxiv.org/abs/2612.39740",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：ALBUM: Asset Localization By Unified Matching。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WorldVerse: Any Views To Compose, One World To Traverse",
-        "u": "https://arxiv.org/abs/2612.39578",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：WorldVerse: Any Views To Compose, One World To Traverse。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-        "u": "https://arxiv.org/abs/2612.39173",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/robbyant-research/DreamTamer"
-      },
-      {
-        "t": "Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning",
-        "u": "https://arxiv.org/abs/2612.39379",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-        "u": "https://arxiv.org/abs/2612.39200",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：See2Work: Benchmarking Working Agents in Realistic Visual Workspaces。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "u": "https://arxiv.org/abs/2612.39766",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、具身基准与评测，主要研究问题可概括为：WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦真机与 Sim2Real、空域 VLN，主要研究问题可概括为：Anytime Spatio-Semantic 3D Grounding for Online Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
