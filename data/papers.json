@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:17:38.286442+00:00",
+  "updated_at": "2026-12-25T17:03:58.626000+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -8204,6 +8204,50 @@
         "spatial reasoning"
       ],
       "added_at": "2026-12-24T17:02:35.010294+00:00"
+    },
+    {
+      "id": "2612.39846",
+      "arxiv_id": "2612.39846",
+      "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+      "authors": [
+        "Wanshui Gan",
+        "Jinghao Yan",
+        "Kaixu Chen",
+        "Xinyu Lian",
+        "Qiao Yu",
+        "Junjie Liu",
+        "Jinlong Jiang",
+        "Yingxiang Xu",
+        "Xueyuan Wei",
+        "Yixuan Yang",
+        "Xudong Xu",
+        "Peizhou Cao"
+      ],
+      "published": "2026-12-23",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.39846",
+      "pdf_url": "https://arxiv.org/pdf/2612.39846",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "sim2real",
+        "spatial understanding",
+        "vlm"
+      ],
+      "added_at": "2026-12-25T17:03:55.625132+00:00"
     },
     {
       "id": "2612.36200",
@@ -60659,111 +60703,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 13,
-    "at": "2026-12-25T16:17:38.286464+00:00",
+    "added": 1,
+    "at": "2026-12-25T17:03:58.626025+00:00",
     "new": [
       {
-        "t": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-        "u": "https://arxiv.org/abs/2612.41456",
+        "t": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+        "u": "https://arxiv.org/abs/2612.39846",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-        "u": "https://arxiv.org/abs/2612.41332",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
-        "u": "https://arxiv.org/abs/2612.40285",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Physics-informed Anomaly Detection for Unmanned Aerial Vehicles。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
-        "u": "https://arxiv.org/abs/2612.41209",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
-        "u": "https://arxiv.org/abs/2612.40468",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Mobility General Intelligence: A Conceptual Exploration",
-        "u": "https://arxiv.org/abs/2612.40144",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、UAV 目标搜索，主要研究问题可概括为：Mobility General Intelligence: A Conceptual Exploration。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
-        "u": "https://arxiv.org/abs/2612.40796",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、世界模型，主要研究问题可概括为：ORIGIN-0: Embracing Action-Centric Physical AI Pretraining。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping",
-        "u": "https://arxiv.org/abs/2612.41073",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning",
-        "u": "https://arxiv.org/abs/2612.40651",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦主动感知与重建、空间智能，主要研究问题可概括为：IntelX: Autonomous Indoor Exploration via Local Coverage Gain Prediction and Structure-Aware Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
-        "u": "https://arxiv.org/abs/2612.40565",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-        "u": "https://arxiv.org/abs/2612.41455",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、主动感知与重建，主要研究问题可概括为：WorldShop: Training-Free Scene Editing for Interactive World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
-        "u": "https://arxiv.org/abs/2612.41122",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-        "u": "https://arxiv.org/abs/2612.41084",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、主动感知与重建，主要研究问题可概括为：World2Code: Rethinking the Role of Video Diffusion in Code World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
