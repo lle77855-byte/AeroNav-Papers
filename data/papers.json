@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:03:58.626000+00:00",
+  "updated_at": "2026-12-26T10:50:20.943277+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -1229,42 +1229,6 @@
       "added_at": "2026-09-30T16:21:52.975023+00:00"
     },
     {
-      "id": "2609.32224",
-      "arxiv_id": "2609.32224",
-      "title": "RAO-Nav: Probing Omni-Language Models for Zero-shot Semantic Audio-Visual Navigation",
-      "authors": [
-        "Qilang Ye",
-        "Meng Liu",
-        "Yu Zhou"
-      ],
-      "published": "2026-09-26",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.32224",
-      "pdf_url": "https://arxiv.org/pdf/2609.32224",
-      "code_url": "https://github.com/rikeilong/OmniAV",
-      "categories": [],
-      "topics": [
-        "ObjectNav 目标搜索"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该文提出零样本语义视听导航管线RAO-Nav，直接调用全能语言模型让智能体听、看、推理并行动，并引入测试时解码空间内的潜在导航推理模块LNR，在公开SAVN基准上无需训练数据即超越SOTA基线。",
-      "change_zh": "常见SAVN路线依赖任务专属训练的专用视听模型，泛化受限；本文改为免训练直接调用OLM的隐式视听知识，并把推理搬到测试时解码空间（LNR模块），另提出全局导航指令新设定考察OLM作为具身智能体的能力。",
-      "why_it_matters": "对ObjectNav与语义目标搜索而言，它示范了免训练利用OLM隐式视听知识做目标导向导航的路径；LNR测试时推理思路可迁移到UAV搜救等声学线索辅助的主动目标搜索，为缺少标注数据场景提供零样本智能体方案。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "instruction"
-      ],
-      "added_at": "2026-09-30T16:29:51.358353+00:00"
-    },
-    {
       "id": "2610.12126",
       "arxiv_id": "2610.12126",
       "title": "SuperNav: An Agentic Navigation System for Any Task in Any Scene",
@@ -2109,88 +2073,6 @@
       "added_at": "2026-09-29T10:38:51.665424+00:00"
     },
     {
-      "id": "2609.32855",
-      "arxiv_id": "2609.32855",
-      "title": "FINE: Future-Informed Navigation Encoding for Data-Efficient Vision-Language Navigation",
-      "authors": [
-        "Khang H. Nguyen",
-        "Hoang Pham Quang Nguyen",
-        "Ha Phuong Nguyen",
-        "Khanh Dinh Binh",
-        "Xuan Ha Nguyen",
-        "Vien Ngo",
-        "Duy Ho Nguyen Minh",
-        "Huan Nguyen",
-        "An T. Le"
-      ],
-      "published": "2026-09-26",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.32855",
-      "pdf_url": "https://arxiv.org/pdf/2609.32855",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "FINE利用演示轨迹中的未来观测作为隐式监督，以显式地标token预测未来地标区域、以隐式未来token区分真实与反事实未来，提升R2R-CE/RxR-CE成功率与数据效率。",
-      "change_zh": "常见VLN训练只用观测到动作的模仿，浪费轨迹中已有的未来信息；FINE将其转为辅助监督：预测未来地标的2D语义与3D几何区域，并用视频世界模型的反事实对比学习未来token，显著提升少样本数据效率。",
-      "why_it_matters": "对地面VLN直接有价值；从演示的未来观测中挖掘地标级监督、用世界模型做反事实对比的思路，同样适合演示昂贵的ObjectNav与UAV目标搜索，有望在少样本下提升目标发现与接近策略的数据效率。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "instruction",
-        "r2r",
-        "world model"
-      ],
-      "added_at": "2026-09-30T16:27:31.828047+00:00"
-    },
-    {
-      "id": "2609.32313",
-      "arxiv_id": "2609.32313",
-      "title": "MemTransfer: Benchmarking Memory Beyond Matched Experience in Embodied Decision-Making",
-      "authors": [
-        "Haiming Tang",
-        "Xianjie Dai",
-        "Gujie Shao",
-        "Zuyi Guo",
-        "Jingguang Li",
-        "Kailang Ma",
-        "Yihong Tang",
-        "Heye Huang"
-      ],
-      "published": "2026-09-26",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.32313",
-      "pdf_url": "https://arxiv.org/pdf/2609.32313",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "MemTransfer提出具身导航记忆基准，在仿真仓库100个导航任务中，以共享冻结VLM策略统一对比六种记忆表示在起点、路径与历史经验失配下的迁移表现，发现记忆鲁棒性因失配类型而异。",
-      "change_zh": "常见记忆评测关注匹配条件下记忆是否提升性能，该基准固定冻结策略以隔离记忆变量，系统改变起点、路径可用性与历史数量及任务相关性，把'存储了什么'与'决策时能否正确使用'拆开评测。",
-      "why_it_matters": "为具身基准与评测线提供记忆维度的受控评测范式，对ObjectNav与地面VLN中的经验复用、跨起点与跨路径泛化问题有直接参考价值；对UAV主动搜索中的场景经验迁移亦有启示，提示记忆设计需兼顾存储与调用。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "benchmark",
-        "evaluation"
-      ],
-      "added_at": "2026-09-30T16:27:57.503876+00:00"
-    },
-    {
       "id": "2610.12411",
       "arxiv_id": "2610.12411",
       "title": "GLIO2: A GPU-Parallelized Tightly-Coupled LiDAR-Inertial-GNSS System for Robust and Real-Time Global Localization and Mapping",
@@ -2664,49 +2546,6 @@
         "vlm"
       ],
       "added_at": "2026-09-29T10:37:26.556192+00:00"
-    },
-    {
-      "id": "2609.32626",
-      "arxiv_id": "2609.32626",
-      "title": "World SLAM Model: Joint World Modeling for SLAM and Navigation",
-      "authors": [
-        "Minghui Qin",
-        "Yijun Yuan",
-        "Weicheng Zheng",
-        "Kenan Li",
-        "Weibang Wang",
-        "Chang Sun",
-        "Junhao Huang",
-        "Anmin Liu",
-        "Yicheng Yao",
-        "Hang Zhao"
-      ],
-      "published": "2026-09-26",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.32626",
-      "pdf_url": "https://arxiv.org/pdf/2609.32626",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "WSM将SLAM的增量状态更新、持久记忆与后端优化机制融入导航世界模型，依据观测与导航目标联合预测未来视觉状态、相机运动和稠密几何，以导航-SLAM联合目标端到端训练，同时改善导航与SLAM表现。",
-      "change_zh": "常见路线把SLAM当上游模块仅输出位姿或地图供导航使用，本文改为将SLAM机制（增量更新、持久记忆、后端误差优化）直接内化为导航世界模型的组件，通过联合目标同时优化视觉预测、几何估计与动作生成。",
-      "why_it_matters": "将几何一致的持久空间状态与后端纠偏注入导航世界模型，对ObjectNav等目标搜索的长时记忆与回环纠错很有价值；同一思路可迁移到UAV主动目标搜索，缓解长航程累积漂移导致的重复探索与目标漏检。",
-      "relevance_rating": 9,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "geometry",
-        "slam",
-        "world model"
-      ],
-      "added_at": "2026-09-30T16:22:31.183733+00:00"
     },
     {
       "id": "2610.11220",
@@ -6472,44 +6311,6 @@
         "geometry"
       ],
       "added_at": "2026-09-30T10:26:43.855474+00:00"
-    },
-    {
-      "id": "2609.32837",
-      "arxiv_id": "2609.32837",
-      "title": "Scanning While Imagining: A Scene-Graph World Model for Robotic Ultrasound Navigation",
-      "authors": [
-        "Xuesong Li",
-        "Shuai Chen",
-        "Feng Li",
-        "Zhongliang Jiang",
-        "Nassir Navab",
-        "Yuan Bi"
-      ],
-      "published": "2026-09-26",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.32837",
-      "pdf_url": "https://arxiv.org/pdf/2609.32837",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "提出SonoGraph-WM：以场景图表示解剖结构、不合成超声图像的动作与目标条件世界模型，用统一Transformer联合预测未来场景图与探头位姿，结合滚动时域规划实现目标视图闭环导航，在CT数据与机器人体模上验证。",
-      "change_zh": "多数机器人超声方法选动作时不显式预测解剖随探头运动的变化，本文改为预测结构化场景图而非生成超声图像，并用CT标注图沿体表轨迹合成场景图—位姿配对数据训练，减少对带标注真实超声序列的依赖。",
-      "why_it_matters": "用结构化场景图取代图像生成的目标条件世界模型，结合滚动想象与高频重规划，为ObjectNav目标搜索与UAV主动接近提供可解释的想象式规划范式；从CT合成配对数据缓解标注稀缺的思路亦可借鉴，但医学域方法向通用导航的迁移仍需验证。",
-      "relevance_rating": 6,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 18,
-      "keywords": [
-        "geometry",
-        "world model"
-      ],
-      "added_at": "2026-09-30T16:29:15.886164+00:00"
     },
     {
       "id": "2612.41456",
