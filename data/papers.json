@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:50:20.943277+00:00",
+  "updated_at": "2026-12-27T10:58:49.613717+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -105,45 +105,6 @@
         "objectnav"
       ],
       "added_at": "2026-09-29T10:28:05.385365+00:00"
-    },
-    {
-      "id": "2609.33581",
-      "arxiv_id": "2609.33581",
-      "title": "ForeFly: A Dual-Horizon World Action Model for Aerial Vision-Language Navigation",
-      "authors": [
-        "Kunhui Wang",
-        "Xintong Zhang",
-        "Junyu Gao",
-        "Changsheng Xu"
-      ],
-      "published": "2026-09-27",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.33581",
-      "pdf_url": "https://arxiv.org/pdf/2609.33581",
-      "code_url": "https://github.com/kunhuiW/ForeFly",
-      "categories": [],
-      "topics": [
-        "空域 VLN"
-      ],
-      "relevance_score": 9,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "ForeFly提出面向空域视觉语言导航的双视界潜在世界动作模型，通过近端未来与航路关键未来的前瞻查询及FGAR动作精炼机制，为无人机长航迹指令跟随提供多时间尺度的未来引导。",
-      "change_zh": "常见AVLN方法多为反应式或单一视界预测，ForeFly引入近端与航路关键双视界潜在预测，分别以近期与航路关键视觉记忆初始化前瞻查询，并通过FGAR非对称地利用两种前瞻，实现局部动作增强与航路级校正。",
-      "why_it_matters": "该工作直接命中空域VLN核心线，其双视界世界模型前瞻机制可为UAV主动目标搜索提供长航程路线引导，近端连续性与远端前瞻的分解思路也适用于ObjectNav的局部避障与长程目标推理协同。",
-      "relevance_rating": 10,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 29,
-      "keywords": [
-        "aerial",
-        "benchmark",
-        "instruction",
-        "instruction following",
-        "uav"
-      ],
-      "added_at": "2026-09-30T16:18:12.801693+00:00"
     },
     {
       "id": "2610.10421",
@@ -1189,46 +1150,6 @@
       "added_at": "2026-10-01T17:04:59.074692+00:00"
     },
     {
-      "id": "2609.33148",
-      "arxiv_id": "2609.33148",
-      "title": "DroneWAM: Efficient World Action Model for Drone Visual Navigation",
-      "authors": [
-        "Liang Yao",
-        "Fan Liu",
-        "Hongbo Lu",
-        "Wei Xu",
-        "Jianyu Jiang",
-        "Yijun Shen",
-        "Chuanyi Zhang",
-        "Pai Peng"
-      ],
-      "published": "2026-09-27",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.33148",
-      "pdf_url": "https://arxiv.org/pdf/2609.33148",
-      "code_url": "https://github.com/1e12Leon/DroneWAM",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 6,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "DroneWAM是无人机视觉导航的高效世界-动作模型：用JEPA在表征空间预测未来状态，Resampler压缩token，门控自适应分配预测深度，并在含6自由度轨迹与风扰的仿真集上验证。",
-      "change_zh": "相比常见的生成式世界模型逐帧渲染未来图像再决策，本工作在JEPA表征空间直接预测未来状态并用Resampler压缩token；并以偏好训练的门控按场景自适应分配推演深度，将固定深度变为按需计算。",
-      "why_it_matters": "世界-动作模型让无人机在表征空间前瞻动作后果，可为搜救侦察中的主动目标搜索与接近提供预测式规划基础；自适应推演深度与token压缩直击机载算力约束，6自由度风扰数据也补足了空域导航基准。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "aerial",
-        "drone"
-      ],
-      "added_at": "2026-09-30T16:21:52.975023+00:00"
-    },
-    {
       "id": "2610.12126",
       "arxiv_id": "2610.12126",
       "title": "SuperNav: An Agentic Navigation System for Any Task in Any Scene",
@@ -2027,50 +1948,6 @@
         "geometry"
       ],
       "added_at": "2026-09-30T16:24:37.617387+00:00"
-    },
-    {
-      "id": "2609.33218",
-      "arxiv_id": "2609.33218",
-      "title": "Scope-WM: Scoped Computation for Efficient Visual World Models",
-      "authors": [
-        "Chunzheng Li",
-        "Zesheng Jia",
-        "Hongda Zhang",
-        "Jiaying Tang",
-        "Yuntian Wang",
-        "Siao Liu",
-        "Jin Wang"
-      ],
-      "published": "2026-09-27",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.33218",
-      "pdf_url": "https://arxiv.org/pdf/2609.33218",
-      "code_url": "https://github.com/ChunZheng2022/Scope-WM",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.RO"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 4,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "Scope-WM将世界模型计算限定于预测相关的token子集与高价值动作序列，背景token以前景摘要更新，MPC复用优质动作序列，在Push-T上较稠密DINO-WM提速6.97倍且保持竞争性能。",
-      "change_zh": "相比无引导token稀疏化或笨重辅助模块加多阶段训练的既有加速路线，本文用一次性蒸馏的动作条件选择器定位预测相关token，仅需单次联合训练；背景token靠前景摘要感知动态并复用MPC优质动作序列。",
-      "why_it_matters": "世界模型属收录范围核心基础能力，本文把峰值显存与规划时间压缩一个数量级，使稠密潜空间世界模型有望实时运行于无人机等算力受限平台，对基于模型预测与想象rollout的UAV目标搜索及ObjectNav规划具有直接效率价值。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "deployment",
-        "evaluation",
-        "world model"
-      ],
-      "added_at": "2026-09-29T10:38:51.665424+00:00"
     },
     {
       "id": "2610.12411",
@@ -3747,46 +3624,6 @@
       "added_at": "2026-09-30T10:31:37.437985+00:00"
     },
     {
-      "id": "2609.33462",
-      "arxiv_id": "2609.33462",
-      "title": "SphMind: Towards Robust, Training-Free VLM-based Spatial Reasoning with a 360 Camera",
-      "authors": [
-        "Shriram Damodaran",
-        "Soumyaratna Debnath",
-        "Cheston Tan",
-        "Lin Wang"
-      ],
-      "published": "2026-09-27",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.33462",
-      "pdf_url": "https://arxiv.org/pdf/2609.33462",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "空间智能"
-      ],
-      "relevance_score": 8,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "SphMind提出免训练即插即用框架，用球谐函数空间图与推理时几何接地将语义感知与球面几何解耦，使主要在透视图上训练的MLLM能在360度全景下完成鲁棒的方向与空间推理。",
-      "change_zh": "常见路线要么微调MLLM适应全景数据，要么依赖提示工程；该工作改为将语义与几何解耦：MLLM只负责语义，球面几何由等变球谐空间图与推理时闭环优化在外部处理，从而免训练、模型无关地适配全景空间推理。",
-      "why_it_matters": "360度相机广泛用于无人机与地面机器人，鲁棒的全景方向推理可直接支撑UAV目标搜索中的目标方位判断与ObjectNav中的朝向决策和指令理解，为具身导航的空间认知能力提供免训练、可插拔的增强方案，是空间智能技术线上的核心进展。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "geometry",
-        "mllm",
-        "spatial reasoning",
-        "vlm"
-      ],
-      "added_at": "2026-09-30T16:19:18.209727+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -5378,47 +5215,6 @@
         "llm planner"
       ],
       "added_at": "2026-09-30T16:24:05.224720+00:00"
-    },
-    {
-      "id": "2609.33939",
-      "arxiv_id": "2609.33939",
-      "title": "EpiTransfer: Sparse, Training-Free Long-Range Depth Estimation from Temporal Monocular Aerial Frames",
-      "authors": [
-        "Diksha Aggarwal",
-        "Rutvik Dagadkhair",
-        "Sanjana Srivastava",
-        "Bradley Denby",
-        "Kevin Kochersberger"
-      ],
-      "published": "2026-09-27",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2609.33939",
-      "pdf_url": "https://arxiv.org/pdf/2609.33939",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 7,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "提出免训练的EpiTransfer方法，仅用两帧单目图像与相机位姿，通过极线转移将时序对应合成为任意基线的虚拟立体对，实现约90米远距稀疏深度估计，并在室外无人机与室内OptiTrack实验中以LiDAR真值验证。",
-      "change_zh": "常见路线是端到端学习深度或直接两视图三角化；本文完全不训练，凭极线转移构造自由基线的虚拟立体对，把时序对应转为立体三角化并缓解直接三角化的几何退化，在远距离与新高度视角下保持更大比例的有效深度，明显优于未适配的ZoeDepth等模型。",
-      "why_it_matters": "远航程UAV目标搜索与避障急需跨高度、跨视角稳健的远距稀疏深度先验；该免训练几何方法可作为无人机主动搜索、aerial VLN与在线建图的即插即用深度引擎，规避学习模型域外失效问题，且已获90米级真机飞行验证，具备落地价值。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "aerial",
-        "drone",
-        "spatial understanding"
-      ],
-      "added_at": "2026-09-29T10:29:22.273725+00:00"
     },
     {
       "id": "2610.11308",
