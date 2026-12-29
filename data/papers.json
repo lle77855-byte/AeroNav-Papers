@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:41:09.984820+00:00",
+  "updated_at": "2026-12-29T12:03:21.318420+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -4337,6 +4337,641 @@
       "added_at": "2026-10-05T11:18:16.818273+00:00"
     },
     {
+      "id": "2612.44496",
+      "arxiv_id": "2612.44496",
+      "title": "Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy",
+      "authors": [
+        "Jamal Uddin Tanvin",
+        "Ahad Bin Islam Shoeb",
+        "Sayeed Shafayet Chowdhury",
+        "Imtiaz Ahmed",
+        "Liang Hong",
+        "Kamrul Hasan"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44496",
+      "pdf_url": "https://arxiv.org/pdf/2612.44496",
+      "code_url": "",
+      "categories": [
+        "cs.CR",
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 9,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Spiking neural networks are increasingly used for drone perception and control because neuromorphic hardware promises low power consumption and low latency.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "drone",
+        "evaluation",
+        "state estimation",
+        "uav"
+      ],
+      "added_at": "2026-12-29T12:02:24.731973+00:00"
+    },
+    {
+      "id": "2612.45237",
+      "arxiv_id": "2612.45237",
+      "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+      "authors": [
+        "Peijie Wang",
+        "Ming-Liang Zhang",
+        "Yinggao Wang",
+        "Jun Cao",
+        "Zhong-Zhi Li",
+        "Pi Bu",
+        "Hongda Sun",
+        "Houwen Peng",
+        "Fei Yin",
+        "Cheng-Lin Liu"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45237",
+      "pdf_url": "https://arxiv.org/pdf/2612.45237",
+      "code_url": "",
+      "categories": [
+        "cs.AI"
+      ],
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 9,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Solid geometry requires multimodal large language models (MLLMs) to jointly interpret 3D structures and perform mathematical and spatial reasoning, yet high-quality data with aligned diagrams and verifiable solutions rem",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "geometry",
+        "mllm",
+        "multimodal large language model",
+        "spatial intelligence",
+        "spatial reasoning"
+      ],
+      "added_at": "2026-12-29T12:02:27.905975+00:00"
+    },
+    {
+      "id": "2612.44292",
+      "arxiv_id": "2612.44292",
+      "title": "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search",
+      "authors": [
+        "Tianyi Gao",
+        "Danielle Beaulieu",
+        "Chih-Chuan Hsu",
+        "Brian Wei",
+        "Xiaohan Zhang",
+        "Srikumar Sastry",
+        "Nathan Jacobs"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44292",
+      "pdf_url": "https://arxiv.org/pdf/2612.44292",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "世界模型"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Efficient aerial search for human-specified goals requires anticipating what each move will reveal.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "vlm",
+        "world model"
+      ],
+      "added_at": "2026-12-29T12:02:34.193006+00:00"
+    },
+    {
+      "id": "2612.45206",
+      "arxiv_id": "2612.45206",
+      "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+      "authors": [
+        "Yanfeng Liu",
+        "Xingyu Chen",
+        "Pinhan Fu",
+        "Yanlun Peng",
+        "Xianda Guo"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45206",
+      "pdf_url": "https://arxiv.org/pdf/2612.45206",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测",
+        "空间智能"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Recently, the research community has introduced RGB-Thermal (RGB-T) visual grounding to extend language-based referring expression comprehension across visible and thermal imagery.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "localization",
+        "mllm",
+        "multimodal large language model",
+        "spatial reasoning"
+      ],
+      "added_at": "2026-12-29T12:02:37.324018+00:00"
+    },
+    {
+      "id": "2612.44997",
+      "arxiv_id": "2612.44997",
+      "title": "GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization",
+      "authors": [
+        "Mengfan He",
+        "Liangzheng Sun",
+        "Xingyu Shao",
+        "Chunyu Li",
+        "Chao Chen",
+        "Ziyang Meng"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44997",
+      "pdf_url": "https://arxiv.org/pdf/2612.44997",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：This paper investigates aerial visual place recognition (VPR) for robust localization in large-scale environments where Global Navigation Satellite System (GNSS) signals are unavailable.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "evaluation",
+        "localization"
+      ],
+      "added_at": "2026-12-29T12:02:40.426338+00:00"
+    },
+    {
+      "id": "2612.44702",
+      "arxiv_id": "2612.44702",
+      "title": "GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry",
+      "authors": [
+        "Xiaofeng Gao",
+        "Jibo Wang",
+        "Yuxuan Zhang",
+        "Yiliang Zhou",
+        "Zheng Fang"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44702",
+      "pdf_url": "https://arxiv.org/pdf/2612.44702",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "空间智能",
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Conventional LiDAR odometry can drift in geometrically degenerate environments and highly dynamic scenes.",
+      "why_it_matters": "与空间智能、状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "geometry",
+        "odometry"
+      ],
+      "added_at": "2026-12-29T12:02:53.128223+00:00"
+    },
+    {
+      "id": "2612.45392",
+      "arxiv_id": "2612.45392",
+      "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+      "authors": [
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen",
+        "Andrew Zisserman",
+        "Chuhan Zhang",
+        "Tengda Han"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45392",
+      "pdf_url": "https://arxiv.org/pdf/2612.45392",
+      "code_url": "",
+      "categories": [
+        "cs.CV"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Camera-controlled video generators simulate only what a camera sees.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene",
+        "agentic",
+        "benchmark"
+      ],
+      "added_at": "2026-12-29T12:02:56.361937+00:00"
+    },
+    {
+      "id": "2612.45209",
+      "arxiv_id": "2612.45209",
+      "title": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+      "authors": [
+        "Gopi Balasingam"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45209",
+      "pdf_url": "https://arxiv.org/pdf/2612.45209",
+      "code_url": "",
+      "categories": [
+        "cs.SE",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Agent frameworks let large language models (LLMs) write, select and execute code, so a probabilistic component performs work that regulated settings require to be reproducible and validated.",
+      "why_it_matters": "与多模态大模型与智能体、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "evaluation",
+        "instruction"
+      ],
+      "added_at": "2026-12-29T12:02:59.487399+00:00"
+    },
+    {
+      "id": "2612.44887",
+      "arxiv_id": "2612.44887",
+      "title": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+      "authors": [
+        "Dmitrii Korotaev",
+        "Ilya Rogatov",
+        "Mikhail Sadovskiy",
+        "Alina Tomkevich",
+        "Anna Antipova",
+        "Artem Tarasov",
+        "Anna Shabanova"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44887",
+      "pdf_url": "https://arxiv.org/pdf/2612.44887",
+      "code_url": "",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-language models (VLMs) increasingly serve as planners for embodied agents, translating natural language into physical actions, yet their safety is developed and evaluated almost exclusively in English.",
+      "why_it_matters": "与多模态大模型与智能体、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "vlm"
+      ],
+      "added_at": "2026-12-29T12:03:02.600218+00:00"
+    },
+    {
+      "id": "2612.45315",
+      "arxiv_id": "2612.45315",
+      "title": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+      "authors": [
+        "Francesco Cufino",
+        "Marina Y. Aoyama",
+        "João Moura",
+        "Sethu Vijayakumar"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45315",
+      "pdf_url": "https://arxiv.org/pdf/2612.45315",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "真机与 Sim2Real",
+        "主动感知与重建",
+        "状态估计与控制"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Whole-body contact-rich manipulation, in which a robot interacts with an object through multiple contacts along its links, involves intermittent contacts that are difficult to reason about explicitly, making reinforcemen",
+      "why_it_matters": "与真机与 Sim2Real、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration",
+        "motion planning",
+        "real robot"
+      ],
+      "added_at": "2026-12-29T12:03:12.024250+00:00"
+    },
+    {
+      "id": "2612.45225",
+      "arxiv_id": "2612.45225",
+      "title": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+      "authors": [
+        "Parikshit Singh Rathore",
+        "Simone Mora",
+        "Punit Rathore"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45225",
+      "pdf_url": "https://arxiv.org/pdf/2612.45225",
+      "code_url": "",
+      "categories": [
+        "cs.DC",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real",
+        "状态估计与控制"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The Normalized Difference Vegetation Index (NDVI) is widely used to assess vegetation density and health, often in combination with environmental parameters such as ambient temperature and air quality.",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "evaluation",
+        "localization"
+      ],
+      "added_at": "2026-12-29T12:03:15.212921+00:00"
+    },
+    {
+      "id": "2612.43639",
+      "arxiv_id": "2612.43639",
+      "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+      "authors": [
+        "Dongyoon Hwang",
+        "Dongjin Kim",
+        "Byungkun Lee",
+        "Kyungmin Lee",
+        "Dohyun Lee",
+        "Hojoon Lee",
+        "Minho Park",
+        "Jaegul Choo"
+      ],
+      "published": "2026-12-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43639",
+      "pdf_url": "https://arxiv.org/pdf/2612.43639",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体",
+        "状态估计与控制"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment.",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "geometry",
+        "localization",
+        "spatial understanding",
+        "vlm"
+      ],
+      "added_at": "2026-12-29T12:03:05.709410+00:00"
+    },
+    {
+      "id": "2612.44021",
+      "arxiv_id": "2612.44021",
+      "title": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
+      "authors": [
+        "Amirreza Payandeh",
+        "Alexandyr T Card",
+        "Anuj Pokhrel",
+        "Mohammad Safwan Mondal",
+        "Soren Pirk",
+        "Xuesu Xiao"
+      ],
+      "published": "2026-12-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.44021",
+      "pdf_url": "https://arxiv.org/pdf/2612.44021",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "空域 VLN",
+        "地面 VLN"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Instruction following in embodied navigation requires connecting linguistic intent with visual observations and executable actions through spatial grounding and temporal context.",
+      "why_it_matters": "与空域 VLN、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction",
+        "instruction following"
+      ],
+      "added_at": "2026-12-29T12:03:18.317141+00:00"
+    },
+    {
+      "id": "2612.42894",
+      "arxiv_id": "2612.42894",
+      "title": "AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search",
+      "authors": [
+        "Tongtong Feng",
+        "Binwei Zhang",
+        "Jingyan Shi",
+        "Xin Wang",
+        "Wenwu Zhu"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42894",
+      "pdf_url": "https://arxiv.org/pdf/2612.42894",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.ET",
+        "cs.LG",
+        "cs.MM",
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 8,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Open-world semantic-level object-goal search is an important yet challenging task for aerial agents.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "exploration",
+        "uav"
+      ],
+      "added_at": "2026-12-29T12:02:43.649545+00:00"
+    },
+    {
+      "id": "2612.43051",
+      "arxiv_id": "2612.43051",
+      "title": "A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner",
+      "authors": [
+        "Abhishek Phadke"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43051",
+      "pdf_url": "https://arxiv.org/pdf/2612.43051",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "地面 VLN"
+      ],
+      "relevance_score": 6,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Small programmable quadcopters are widely used in engineering education, yet both classroom mini-drone families officially supported by MathWorks The Parrot minidrones and the Ryze Tello series---have been discontinued.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "drone",
+        "evaluation",
+        "waypoint"
+      ],
+      "added_at": "2026-12-29T12:02:46.838562+00:00"
+    },
+    {
+      "id": "2612.42826",
+      "arxiv_id": "2612.42826",
+      "title": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+      "authors": [
+        "Rui Jin",
+        "Haoran Zhao",
+        "Zekun Yang",
+        "Zetong Huang",
+        "Lihua Xie"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42826",
+      "pdf_url": "https://arxiv.org/pdf/2612.42826",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：General-purpose computer-use agents can operate robot arms without robot-specific training by iterating over deciding, acting, and correcting.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark"
+      ],
+      "added_at": "2026-12-29T12:02:50.022845+00:00"
+    },
+    {
       "id": "2612.41688",
       "arxiv_id": "2612.41688",
       "title": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
@@ -4850,6 +5485,81 @@
         "vlm"
       ],
       "added_at": "2026-12-29T02:41:03.880527+00:00"
+    },
+    {
+      "id": "2612.42018",
+      "arxiv_id": "2612.42018",
+      "title": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting",
+      "authors": [
+        "Joan Bernaus Casadesús",
+        "Daniel Johannes Bugelnig",
+        "Xavier Costa-Pérez",
+        "Bernhard Rinner",
+        "Filip Lemic"
+      ],
+      "published": "2026-12-25",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42018",
+      "pdf_url": "https://arxiv.org/pdf/2612.42018",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 9,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Active 3D reconstruction of physical objects using small uncrewed aerial vehicles (UAVs) should operate under their strict limits on battery life, flight time, and onboard computation.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "localization",
+        "uav",
+        "waypoint"
+      ],
+      "added_at": "2026-12-29T12:02:31.090722+00:00"
+    },
+    {
+      "id": "2612.41999",
+      "arxiv_id": "2612.41999",
+      "title": "Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles",
+      "authors": [
+        "Shiyu Song",
+        "Qixiao Zhou",
+        "Dongrui Ruan",
+        "Chen Qian",
+        "Tiefeng Li"
+      ],
+      "published": "2026-12-25",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.41999",
+      "pdf_url": "https://arxiv.org/pdf/2612.41999",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 4,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Airflow sensing provides information for flight control, but conventional air-data systems add mass and require multiple sensing elements to measure airflow speed and direction.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial"
+      ],
+      "added_at": "2026-12-29T12:03:08.839541+00:00"
     },
     {
       "id": "2612.41456",
@@ -59191,143 +59901,151 @@
   ],
   "briefing": {
     "text": "",
-    "added": 17,
-    "at": "2026-12-29T02:41:09.984841+00:00",
+    "added": 18,
+    "at": "2026-12-29T12:03:21.318443+00:00",
     "new": [
       {
-        "t": "ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning",
-        "u": "https://arxiv.org/abs/2612.41688",
+        "t": "Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy",
+        "u": "https://arxiv.org/abs/2612.44496",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation",
-        "u": "https://arxiv.org/abs/2612.41923",
+        "t": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
+        "u": "https://arxiv.org/abs/2612.45237",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A$^3$-Nav: Hierarchical Active Perception for Training-Free Aerial Object-Goal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction",
-        "u": "https://arxiv.org/abs/2612.41679",
+        "t": "Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting",
+        "u": "https://arxiv.org/abs/2612.42018",
         "r": null,
         "g": null,
-        "s": "该工作聚焦主动感知与重建、UAV 目标搜索，主要研究问题可概括为：PACE: Proxy-Assisted Continuous Exploration for UAV Active Scene Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Impact of Viewpoint Optimality and Localization Accuracy on UAV-based 3D Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Numerical Marginal Decoding for Video Temporal Grounding",
-        "u": "https://arxiv.org/abs/2612.41914",
+        "t": "AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search",
+        "u": "https://arxiv.org/abs/2612.44292",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Numerical Marginal Decoding for Video Temporal Grounding。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AeroEVA: Unified World Modeling and VLM Policy Learning for Embodied Aerial Search。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-        "u": "https://arxiv.org/abs/2612.41890",
+        "t": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
+        "u": "https://arxiv.org/abs/2612.45206",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
-        "u": "https://arxiv.org/abs/2612.41474",
+        "t": "GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization",
+        "u": "https://arxiv.org/abs/2612.44997",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Back to State: Explicit Physical State World Models for Continuous Control",
-        "u": "https://arxiv.org/abs/2612.41525",
+        "t": "AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search",
+        "u": "https://arxiv.org/abs/2612.42894",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Back to State: Explicit Physical State World Models for Continuous Control。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AerialWAM: Reconstructive Aerial World Action Model for Open-world Semantic-level Object-goal Search。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
-        "u": "https://arxiv.org/abs/2612.41737",
+        "t": "A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner",
+        "u": "https://arxiv.org/abs/2612.43051",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A Native MATLAB Toolkit for the Robolink CoDrone EDU: Serial Protocol Driver, Flight Interface, and Mission Planner。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "HippoMapping: A Hippocampal-Inspired Cognitive Mapping",
-        "u": "https://arxiv.org/abs/2612.41645",
+        "t": "Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation",
+        "u": "https://arxiv.org/abs/2612.42826",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：HippoMapping: A Hippocampal-Inspired Cognitive Mapping。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dive2Sky: Onboard Closure for Agent-Operated Aerial Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection",
-        "u": "https://arxiv.org/abs/2612.41858",
+        "t": "GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry",
+        "u": "https://arxiv.org/abs/2612.44702",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：CADre: Agentic CAD Reverse Engineering via Programmatic Geometry Inspection。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
-        "u": "https://arxiv.org/abs/2612.41867",
+        "t": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+        "u": "https://arxiv.org/abs/2612.45392",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models",
-        "u": "https://arxiv.org/abs/2612.41550",
+        "t": "Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments",
+        "u": "https://arxiv.org/abs/2612.45209",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、多模态大模型与智能体，主要研究问题可概括为：Compact Ordinal Interfaces for Monotone-Invariant Cross-Domain Transfer in Chest X-Ray Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation",
-        "u": "https://arxiv.org/abs/2612.41902",
+        "t": "Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots",
+        "u": "https://arxiv.org/abs/2612.44887",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：When Do Gradient Subspaces Help? Step Scale, Geometry, and Transfer in Visual Adaptation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Safety Doesn't Translate: Cross-Lingual Safety Degradation in VLM-Controlled Robots。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms",
-        "u": "https://arxiv.org/abs/2612.41901",
+        "t": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+        "u": "https://arxiv.org/abs/2612.43639",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：Personalizing Multimodal Large Language Models: Targets, Capabilities, and Mechanisms。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Scaling Physical Intelligence through Verifiable Experience",
-        "u": "https://arxiv.org/abs/2612.41881",
+        "t": "Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles",
+        "u": "https://arxiv.org/abs/2612.41999",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：Scaling Physical Intelligence through Verifiable Experience。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Feather-Inspired Capacitive Sensing of Airflow and Wing Kinematics for Flapping-Wing Aerial Vehicles。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-        "u": "https://arxiv.org/abs/2612.41831",
+        "t": "Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation",
+        "u": "https://arxiv.org/abs/2612.45315",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：Hybrid Reinforcement Learning and Planning for Whole-Body Contact-Rich Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "MemLoop: Agentic Long-Video Understanding with Active Multimodal Memory",
-        "u": "https://arxiv.org/abs/2612.41569",
+        "t": "GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing",
+        "u": "https://arxiv.org/abs/2612.45225",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MemLoop: Agentic Long-Video Understanding with Active Multimodal Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：GreenEdge: A Modular Platform for Environmental Data Collection and NDVI Edge Inferencing。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory",
+        "u": "https://arxiv.org/abs/2612.44021",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：IntentRecall: Grounding Instructions in Pixels and Paths through Revisable Memory。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
