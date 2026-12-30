@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:35:57.012110+00:00",
+  "updated_at": "2026-12-30T17:28:34.884895+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -4908,6 +4908,83 @@
       "added_at": "2026-12-30T16:35:54.011143+00:00"
     },
     {
+      "id": "2612.45408",
+      "arxiv_id": "2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "authors": [
+        "Dianyi Wang",
+        "Leheyi De",
+        "Shu Yao",
+        "Wenhan Wang",
+        "Wenhao Fan",
+        "Xiangzhao Hao",
+        "Xiaotian Yang",
+        "Zhiyue Zhao",
+        "Zhongyao Wang",
+        "Zongbao Zhang",
+        "Bo Peng",
+        "Chaofan Ma"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45408",
+      "pdf_url": "https://arxiv.org/pdf/2612.45408",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "world model"
+      ],
+      "added_at": "2026-12-30T17:28:10.492029+00:00"
+    },
+    {
+      "id": "2612.45585",
+      "arxiv_id": "2612.45585",
+      "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+      "authors": [
+        "Letian Ai",
+        "Aravindan Kolandaivelu",
+        "Junichi Tokuda",
+        "Yue Chen"
+      ],
+      "published": "2026-12-28",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.45585",
+      "pdf_url": "https://arxiv.org/pdf/2612.45585",
+      "code_url": "https://github.com/BM2Lab/SlicerAgentKit",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "evaluation",
+        "llm agent"
+      ],
+      "added_at": "2026-12-30T17:28:13.559177+00:00"
+    },
+    {
       "id": "2612.43639",
       "arxiv_id": "2612.43639",
       "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
@@ -4988,6 +5065,77 @@
         "instruction following"
       ],
       "added_at": "2026-12-29T12:03:18.317141+00:00"
+    },
+    {
+      "id": "2612.43588",
+      "arxiv_id": "2612.43588",
+      "title": "PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams",
+      "authors": [
+        "Boyang Lan",
+        "Wenhao Zhang",
+        "Lai Wei Jiang",
+        "Yichen Guo",
+        "Fei Li",
+        "Sixuan Dong",
+        "Yufeng Wang",
+        "Mai Xu"
+      ],
+      "published": "2026-12-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43588",
+      "pdf_url": "https://arxiv.org/pdf/2612.43588",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "状态估计与控制",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Panoramic 3D Gaussian Splatting (3DGS) SLAM combines $360^\\circ$ environmental perception with high-quality Gaussian map reconstruction, supporting robotics and autonomous navigation.",
+      "why_it_matters": "与状态估计与控制、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "slam"
+      ],
+      "added_at": "2026-12-30T17:28:16.607967+00:00"
+    },
+    {
+      "id": "2612.43132",
+      "arxiv_id": "2612.43132",
+      "title": "VGN: Value-Guided Navigation from RGB for Robot Motion Planning",
+      "authors": [
+        "Md. Al-Masrur Khan",
+        "Mahmoud Ali",
+        "Lantao Liu"
+      ],
+      "published": "2026-12-27",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43132",
+      "pdf_url": "https://arxiv.org/pdf/2612.43132",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "状态估计与控制",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：VGN: Value-Guided Navigation from RGB for Robot Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Visual navigation from monocular RGB observations remains challenging due to the need for reliable scene understanding and safe decision-making in diverse real-world environments.",
+      "why_it_matters": "与状态估计与控制、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "motion planning"
+      ],
+      "added_at": "2026-12-30T17:28:22.703532+00:00"
     },
     {
       "id": "2612.42894",
@@ -5102,6 +5250,155 @@
         "benchmark"
       ],
       "added_at": "2026-12-29T12:02:50.022845+00:00"
+    },
+    {
+      "id": "2612.42510",
+      "arxiv_id": "2612.42510",
+      "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+      "authors": [
+        "Xiao Liu",
+        "Yifan Du",
+        "Minghui Jia",
+        "Jianghao Leng",
+        "Xiongji Yang",
+        "Jinming Li",
+        "Qiwei Xu",
+        "Senhong Huang",
+        "Guangxu Zhu"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42510",
+      "pdf_url": "https://arxiv.org/pdf/2612.42510",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "多模态大模型与智能体",
+        "地面 VLN",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：Narua-0: An Agentic-Native Model for Embodied Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Agentic navigation offers a clear path toward general embodied navigation.",
+      "why_it_matters": "与多模态大模型与智能体、地面 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "deployment",
+        "r2r",
+        "vlm"
+      ],
+      "added_at": "2026-12-30T17:28:07.441745+00:00"
+    },
+    {
+      "id": "2612.42557",
+      "arxiv_id": "2612.42557",
+      "title": "Tunnel Room: Probing What JEPA World Models Preserve",
+      "authors": [
+        "Yash Dagade",
+        "Taj Gillin"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42557",
+      "pdf_url": "https://arxiv.org/pdf/2612.42557",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Tunnel Room: Probing What JEPA World Models Preserve。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Joint-Embedding Predictive Architectures (JEPAs) learn representations that abstract away visual details unnecessary for prediction, but which information is preserved or discarded remains poorly understood.",
+      "why_it_matters": "与世界模型、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "world model"
+      ],
+      "added_at": "2026-12-30T17:28:19.656354+00:00"
+    },
+    {
+      "id": "2612.42483",
+      "arxiv_id": "2612.42483",
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "authors": [
+        "Jianxing Liu",
+        "Wan Huang",
+        "Siqi Meng",
+        "Yilin Xiao",
+        "Yu Liu",
+        "Lihong Wang",
+        "Xixi Rao",
+        "Xiangkun Wang",
+        "Chaofan Pan",
+        "Xuemei Cao",
+        "Chuang Zhou",
+        "Junnan Dong"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.42483",
+      "pdf_url": "https://arxiv.org/pdf/2612.42483",
+      "code_url": "https://github.com/hw082/awesome-team-agents",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "规划智能体"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、规划智能体，主要研究问题可概括为：Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority.",
+      "why_it_matters": "与具身基准与评测、规划智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "task planning"
+      ],
+      "added_at": "2026-12-30T17:28:25.766367+00:00"
+    },
+    {
+      "id": "2612.43081",
+      "arxiv_id": "2612.43081",
+      "title": "HideOut: Hiding Workflow Outlines via Overhead-Constrained Padding",
+      "authors": [
+        "Weili Wang",
+        "Matthew Lentz",
+        "Michael K. Reiter"
+      ],
+      "published": "2026-12-26",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43081",
+      "pdf_url": "https://arxiv.org/pdf/2612.43081",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：HideOut: Hiding Workflow Outlines via Overhead-Constrained Padding。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Modern applications frequently embody the microservice architecture, decomposing a single, monolithic application into many smaller, individual services with application functionality expressed as workflows over these se",
+      "why_it_matters": "与具身基准与评测、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "evaluation"
+      ],
+      "added_at": "2026-12-30T17:28:28.818427+00:00"
     },
     {
       "id": "2612.41688",
@@ -6381,6 +6678,81 @@
         "benchmark"
       ],
       "added_at": "2026-12-29T02:41:06.983703+00:00"
+    },
+    {
+      "id": "2612.43759",
+      "arxiv_id": "2612.43759",
+      "title": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+      "authors": [
+        "Kaize Wu",
+        "Binxu Li",
+        "Fu Kelsey",
+        "Runchuan \"Ricky\" Feng",
+        "Di Yin",
+        "Junze Zhang",
+        "Brian Chang",
+        "Peiqi Liu",
+        "Yu Long",
+        "Ming Yin",
+        "Shilong Liu",
+        "Xu Kuang"
+      ],
+      "published": "2026-12-24",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43759",
+      "pdf_url": "https://arxiv.org/pdf/2612.43759",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：The Laboratory as a World Model: An Agentic Physical AI Platform for Science。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Laboratory protocols specify what should happen, but the evidence of what happened is often split across video recordings, instrument logs and experimental readouts.",
+      "why_it_matters": "与世界模型、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "benchmark",
+        "real robot",
+        "world model"
+      ],
+      "added_at": "2026-12-30T17:28:04.381657+00:00"
+    },
+    {
+      "id": "2612.43893",
+      "arxiv_id": "2612.43893",
+      "title": "HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "authors": [
+        "NAVER Cloud HyperCLOVA X Team"
+      ],
+      "published": "2026-12-24",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.43893",
+      "pdf_url": "https://arxiv.org/pdf/2612.43893",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present HyperCLOVA X Omni, a multimodal model built to work as an agent on real services.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "drone"
+      ],
+      "added_at": "2026-12-30T17:28:31.883938+00:00"
     },
     {
       "id": "2612.38689",
@@ -60033,167 +60405,87 @@
   ],
   "briefing": {
     "text": "",
-    "added": 20,
-    "at": "2026-12-30T16:35:57.012139+00:00",
+    "added": 10,
+    "at": "2026-12-30T17:28:34.884925+00:00",
     "new": [
       {
-        "t": "Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels",
-        "u": "https://arxiv.org/abs/2612.47123",
+        "t": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+        "u": "https://arxiv.org/abs/2612.43759",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Generalisation of monocular altitude estimation from nadir UAV images across flight sessions: an evaluation with laser rangefinder labels。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、多模态大模型与智能体，主要研究问题可概括为：The Laboratory as a World Model: An Agentic Physical AI Platform for Science。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.46016",
+        "t": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+        "u": "https://arxiv.org/abs/2612.42510",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、地面 VLN，主要研究问题可概括为：Narua-0: An Agentic-Native Model for Embodied Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery",
-        "u": "https://arxiv.org/abs/2612.45884",
+        "t": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+        "u": "https://arxiv.org/abs/2612.45408",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：3D Indoor Space Sizing for Drone Flight Planning Using Stereoscopic Imagery。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Fast Active Reconstruction by Omnidirectional View",
-        "u": "https://arxiv.org/abs/2612.45434",
+        "t": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+        "u": "https://arxiv.org/abs/2612.45585",
         "r": null,
         "g": null,
-        "s": "该工作聚焦主动感知与重建、具身基准与评测，主要研究问题可概括为：Fast Active Reconstruction by Omnidirectional View。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/Insta360-Research-Team/FAR"
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/BM2Lab/SlicerAgentKit"
       },
       {
-        "t": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-        "u": "https://arxiv.org/abs/2612.46224",
+        "t": "PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams",
+        "u": "https://arxiv.org/abs/2612.43588",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing",
-        "u": "https://arxiv.org/abs/2612.45777",
+        "t": "Tunnel Room: Probing What JEPA World Models Preserve",
+        "u": "https://arxiv.org/abs/2612.42557",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、多模态大模型与智能体，主要研究问题可概括为：SurfInst-GS: Surface-Aligned Contrastive Instance Gaussian Splatting SLAM with Lightweight Semantic Purification and Multi-Plane Editing。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/zhenzhongcao/SurfInst-GS"
-      },
-      {
-        "t": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
-        "u": "https://arxiv.org/abs/2612.47093",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、真机与 Sim2Real，主要研究问题可概括为：MixWorld: Sim-and-Real Co-Training for Robotic World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：Tunnel Room: Probing What JEPA World Models Preserve。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
-        "u": "https://arxiv.org/abs/2612.46643",
+        "t": "VGN: Value-Guided Navigation from RGB for Robot Motion Planning",
+        "u": "https://arxiv.org/abs/2612.43132",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：VGN: Value-Guided Navigation from RGB for Robot Motion Planning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
-        "u": "https://arxiv.org/abs/2612.47118",
+        "t": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+        "u": "https://arxiv.org/abs/2612.42483",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、规划智能体，主要研究问题可概括为：Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/hw082/awesome-team-agents"
+      },
+      {
+        "t": "HideOut: Hiding Workflow Outlines via Overhead-Constrained Padding",
+        "u": "https://arxiv.org/abs/2612.43081",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、真机与 Sim2Real，主要研究问题可概括为：HideOut: Hiding Workflow Outlines via Overhead-Constrained Padding。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
-        "u": "https://arxiv.org/abs/2612.46920",
+        "t": "HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services",
+        "u": "https://arxiv.org/abs/2612.43893",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
-        "u": "https://arxiv.org/abs/2612.47046",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes",
-        "u": "https://arxiv.org/abs/2612.46049",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、空间智能，主要研究问题可概括为：HomeHazard3D: Benchmarking Robot Safety and Reliabilityin Reconstructed 3D Household Scenes。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors",
-        "u": "https://arxiv.org/abs/2612.46448",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：RadarLRP - Part I: Indoor Positioning with Active Radar Sensing and Passive Reflectors。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "On Relational Contact Grounding for Visual Robotic Manipulation from Play",
-        "u": "https://arxiv.org/abs/2612.46151",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、空间智能，主要研究问题可概括为：On Relational Contact Grounding for Visual Robotic Manipulation from Play。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CompWorld: Compositional Action Control for Video World Models",
-        "u": "https://arxiv.org/abs/2612.46951",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：CompWorld: Compositional Action Control for Video World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
-        "u": "https://arxiv.org/abs/2612.46826",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
-        "u": "https://arxiv.org/abs/2612.46525",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、空间智能，主要研究问题可概括为：OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
-        "u": "https://arxiv.org/abs/2612.46121",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦地面 VLN、世界模型，主要研究问题可概括为：SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
-        "u": "https://arxiv.org/abs/2612.46789",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
-        "u": "https://arxiv.org/abs/2612.45578",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
