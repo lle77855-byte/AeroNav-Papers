@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:59:17.886245+00:00",
+  "updated_at": "2026-12-31T17:42:36.257573+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -3979,6 +3979,39 @@
         "world model"
       ],
       "added_at": "2026-12-31T11:59:14.885181+00:00"
+    },
+    {
+      "id": "2612.47561",
+      "arxiv_id": "2612.47561",
+      "title": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+      "authors": [
+        "Guojie Wang",
+        "Haitao Wang",
+        "Guowei Zou",
+        "Hejun Wu"
+      ],
+      "published": "2026-12-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.47561",
+      "pdf_url": "https://arxiv.org/pdf/2612.47561",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In long-horizon tasks, an overarching goal can remain stable while the path toward it is revised during execution.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2026-12-31T17:42:33.256678+00:00"
     },
     {
       "id": "2612.47123",
@@ -60768,207 +60801,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 25,
-    "at": "2026-12-31T11:59:17.886264+00:00",
+    "added": 1,
+    "at": "2026-12-31T17:42:36.257603+00:00",
     "new": [
       {
-        "t": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
-        "u": "https://arxiv.org/abs/2612.48680",
+        "t": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
+        "u": "https://arxiv.org/abs/2612.47561",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference",
-        "u": "https://arxiv.org/abs/2612.48060",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game",
-        "u": "https://arxiv.org/abs/2612.47971",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Game as Environment: Advancing Spatial Reasoning in VLMs with a 3D Open-World Game。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue",
-        "u": "https://arxiv.org/abs/2612.49120",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Dispatch Early, Keep Reviewing: Persistent False Alarms in Drone Search and Rescue。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.47997",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2612.49133",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：Do We Need Agents at Test Time? Rethinking Agentic Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ESDF-Conditioned Local Control Flows for 3D UAV Path Planning",
-        "u": "https://arxiv.org/abs/2612.48130",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：ESDF-Conditioned Local Control Flows for 3D UAV Path Planning。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks",
-        "u": "https://arxiv.org/abs/2612.47917",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RoGeTA: A Hierarchical Real-to-Sim-to-Real Agentic AI Framework for General-Purpose Robotic Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View",
-        "u": "https://arxiv.org/abs/2612.48975",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、状态估计与控制，主要研究问题可概括为：Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry",
-        "u": "https://arxiv.org/abs/2612.47924",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、UAV 目标搜索，主要研究问题可概括为：Beyond Redundancy: A Learned Rigid-Body Motion Prior as a Safety Net for Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-        "u": "https://arxiv.org/abs/2612.49157",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、状态估计与控制，主要研究问题可概括为：AnthroVLA: Towards Human-Like Whole-Body Intelligence。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "StreamSearch:What to Search and When to Answer in Streaming Video",
-        "u": "https://arxiv.org/abs/2612.49018",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空域 VLN，主要研究问题可概括为：StreamSearch:What to Search and When to Answer in Streaming Video。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-        "u": "https://arxiv.org/abs/2612.48731",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
-        "u": "https://arxiv.org/abs/2612.48312",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
-        "u": "https://arxiv.org/abs/2612.48132",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、世界模型，主要研究问题可概括为：ESD: Beyond Data and Model Scaling for Embodied Self-Driving。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-        "u": "https://arxiv.org/abs/2612.49141",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction",
-        "u": "https://arxiv.org/abs/2612.48894",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：PaperGlass: Separating Adjudication from Serialization in Agentic Scientific Document Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/xiaoran007/PaperGlass"
-      },
-      {
-        "t": "FidOpt: A frictionless research exchange for biomedical imaging",
-        "u": "https://arxiv.org/abs/2612.48856",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：FidOpt: A frictionless research exchange for biomedical imaging。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
-        "u": "https://arxiv.org/abs/2612.48844",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、具身基准与评测，主要研究问题可概括为：CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-        "u": "https://arxiv.org/abs/2612.49083",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、具身基准与评测，主要研究问题可概括为：Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models",
-        "u": "https://arxiv.org/abs/2612.48468",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-        "u": "https://arxiv.org/abs/2612.48363",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "EgoHID: Video-based Human Identification from an Egocentric Perspective",
-        "u": "https://arxiv.org/abs/2612.47925",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：EgoHID: Video-based Human Identification from an Egocentric Perspective。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
-        "u": "https://arxiv.org/abs/2612.48915",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、规划智能体，主要研究问题可概括为：EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling",
-        "u": "https://arxiv.org/abs/2612.48626",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型，主要研究问题可概括为：Toward Faithful Surgical World Models: Co-Evolving State and Video via Bidirectional Coupling。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
