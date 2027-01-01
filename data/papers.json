@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:28:43.360093+00:00",
+  "updated_at": "2027-01-01T17:57:21.966105+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -3315,6 +3315,42 @@
       "added_at": "2027-01-01T16:28:40.359154+00:00"
     },
     {
+      "id": "2612.49995",
+      "arxiv_id": "2612.49995",
+      "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+      "authors": [
+        "Hsuan-I Ho",
+        "Can Zhang",
+        "Yu-Chiang Frank Wang",
+        "GimHee Lee"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.49995",
+      "pdf_url": "https://arxiv.org/pdf/2612.49995",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "空间智能",
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Most vision-language-action (VLA) policies rely on external cameras for broad scene coverage, which assumes a fixed setup and limits deployment in unfamiliar and unstructured environments.",
+      "why_it_matters": "与空间智能、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "llm agent",
+        "spatial memory"
+      ],
+      "added_at": "2027-01-01T17:57:15.870824+00:00"
+    },
+    {
       "id": "2612.48680",
       "arxiv_id": "2612.48680",
       "title": "Bridging Wings, Legs, and Fins: A Transformation-Free Drone for Spatial Intelligence",
@@ -4385,6 +4421,83 @@
         "waypoint"
       ],
       "added_at": "2027-01-01T16:28:15.884372+00:00"
+    },
+    {
+      "id": "2606.31467",
+      "arxiv_id": "2606.31467",
+      "title": "AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience",
+      "authors": [
+        "Wenyi Zhang",
+        "Fanglong Yao",
+        "Youzhi Liu",
+        "Peng Hu",
+        "Z G Zhu",
+        "Chen Gao",
+        "Xian Sun",
+        "Kun Fu"
+      ],
+      "published": "2026-12-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2606.31467",
+      "pdf_url": "https://arxiv.org/pdf/2606.31467",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "空间智能"
+      ],
+      "relevance_score": 11,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：With the rapid advancement of aerospace embodied intelligence, enabling unmanned aerial vehicles (UAVs) to autonomously understand and reason about complex environments has become increasingly important.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "benchmark",
+        "geometry",
+        "spatial reasoning",
+        "uav",
+        "vlm"
+      ],
+      "added_at": "2027-01-01T17:57:12.792196+00:00"
+    },
+    {
+      "id": "2612.48464",
+      "arxiv_id": "2612.48464",
+      "title": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+      "authors": [
+        "Zeqiang Zhang",
+        "Zhao Yang",
+        "Fabian Wurzberger",
+        "Vincent François-Lavet",
+        "Arne Peter Raulf",
+        "Daniel Alexander Braun"
+      ],
+      "published": "2026-12-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.48464",
+      "pdf_url": "https://arxiv.org/pdf/2612.48464",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Successor Targets for Representation Alignment in Decoder-Free World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：A representation-learning target commits a world model to a temporal horizon, yet current objectives rarely require latent states to capture structure that stays stable over long timescales: reconstruction and embedding-",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "world model"
+      ],
+      "added_at": "2027-01-01T17:57:18.965012+00:00"
     },
     {
       "id": "2612.47123",
@@ -61174,143 +61287,31 @@
   ],
   "briefing": {
     "text": "",
-    "added": 17,
-    "at": "2027-01-01T16:28:43.360124+00:00",
+    "added": 3,
+    "at": "2027-01-01T17:57:21.966126+00:00",
     "new": [
       {
-        "t": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
-        "u": "https://arxiv.org/abs/2612.50345",
+        "t": "AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience",
+        "u": "https://arxiv.org/abs/2606.31467",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization",
-        "u": "https://arxiv.org/abs/2612.50360",
+        "t": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+        "u": "https://arxiv.org/abs/2612.49995",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       },
       {
-        "t": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
-        "u": "https://arxiv.org/abs/2612.50084",
+        "t": "Successor Targets for Representation Alignment in Decoder-Free World Models",
+        "u": "https://arxiv.org/abs/2612.48464",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Heterogeneous Multi-Robot Air-Ground Collaborative SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
-        "u": "https://arxiv.org/abs/2612.50262",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：ZYT-MoBoT-0.5: A Generalist Robot Mobility System。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
-        "u": "https://arxiv.org/abs/2612.49893",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models",
-        "u": "https://arxiv.org/abs/2612.49811",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
-        "u": "https://arxiv.org/abs/2612.51004",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、规划智能体，主要研究问题可概括为：When Does Prediction Help Planning? A Survey of World Models for Language Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
-        "u": "https://arxiv.org/abs/2612.51123",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：I-Init: IMU-Only Initialization for Learning Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
-        "u": "https://arxiv.org/abs/2612.49425",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
-        "u": "https://arxiv.org/abs/2612.51054",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
-        "u": "https://arxiv.org/abs/2612.50913",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/RichardHGL/Forescape_CHI2027"
-      },
-      {
-        "t": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
-        "u": "https://arxiv.org/abs/2612.50583",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：SnakeVLA: A Vision-Language-Action Model for Snake Robots。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
-        "u": "https://arxiv.org/abs/2612.51075",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
-        "u": "https://arxiv.org/abs/2612.51005",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
-        "u": "https://arxiv.org/abs/2612.50194",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "When Perspective Becomes Control: Verifying Role-Conditioned Image Generation",
-        "u": "https://arxiv.org/abs/2612.50114",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：When Perspective Becomes Control: Verifying Role-Conditioned Image Generation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
-        "u": "https://arxiv.org/abs/2612.50699",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空域 VLN、多模态大模型与智能体，主要研究问题可概括为：COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Successor Targets for Representation Alignment in Decoder-Free World Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
