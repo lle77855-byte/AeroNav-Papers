@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:42:36.257573+00:00",
+  "updated_at": "2027-01-01T16:28:43.360093+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -298,56 +298,6 @@
       "added_at": "2026-10-09T21:29:40.900266+00:00"
     },
     {
-      "id": "2610.02697",
-      "arxiv_id": "2610.02697",
-      "title": "GeoScaffold: Learning Compact Geometric Latents via Reconstruction for Efficient Vision-Language Navigation",
-      "authors": [
-        "Yixuan Jiang",
-        "Wentong Li",
-        "An Liu",
-        "Zihao Xin",
-        "Fulin Tang",
-        "Cong Leng",
-        "Yang Gao",
-        "Jian Cheng"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.02697",
-      "pdf_url": "https://arxiv.org/pdf/2610.02697",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "topics": [
-        "地面 VLN"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "GeoScaffold训练时用几何查询token重建深度、连通性与可通行性，把3D几何内化进Video-LLM导航主干，推理零额外开销，在连续VLN基准上超越纯视觉方法。",
-      "change_zh": "常见路线靠深度传感器、3D编码器或逐步调用感知工具来补几何，推理时持续付费；本文改为只在训练期通过重建监督把几何内化进策略权重，训练后丢弃脚手架，主干与动作接口不变，推理零开销，利于边缘部署。",
-      "why_it_matters": "对地面VLN直接提升几何推理与部署效率；其训练期一次性内化几何、推理零开销的范式可迁移至UAV主动目标搜索与ObjectNav，两者同样受限于机载/边缘算力且依赖可通行性等几何线索，具参考价值。",
-      "relevance_rating": 10,
-      "rigor_rating": 7,
-      "keywords_zh": "视觉语言导航,几何潜在表示,深度重建,Video-LLM,几何先验,具身导航",
-      "question_zh": "如何在不增加推理时几何感知开销的前提下，将3D几何先验内化到基于RGB的Video-LLM导航策略中？",
-      "innovation_zh": "区别于推理时依赖深度传感器或3D编码器的已有方法，本方法仅在训练时用冻结深度tokenizer和可学习几何查询token，以重建深度、连通性、可通行性为监督，将几何内化为紧凑潜在表示并融入骨干；训练后丢弃全部脚手架，推理零额外开销。",
-      "dataset_zh": "未提及具体数据集或仿真平台名称；摘要仅说明在连续VLN基准上评测，深度tokenizer的训练数据来自训练轨迹的深度图",
-      "results_zh": "摘要未给出具体数字；实验显示GeoScaffold在连续VLN基准上一致优于领先的纯视觉导航方法，且训练后骨干与动作接口保持不变，为空间感知具身导航模型的轻量级边缘部署提供了实用范式。",
-      "venue_verified": false,
-      "score": 27,
-      "keywords": [
-        "benchmark",
-        "deployment",
-        "geometry",
-        "instruction"
-      ],
-      "added_at": "2026-10-05T11:12:32.064740+00:00"
-    },
-    {
       "id": "2610.12368",
       "arxiv_id": "2610.12368",
       "title": "LiteNWM: Efficient Latent World Models for Onboard Visual Navigation in the Wild",
@@ -525,49 +475,6 @@
         "world model"
       ],
       "added_at": "2026-10-07T17:19:04.416167+00:00"
-    },
-    {
-      "id": "2610.03137",
-      "arxiv_id": "2610.03137",
-      "title": "Keeping JEPA World Models Plannable When Little of the Frame Moves",
-      "authors": [
-        "Florian Strohm",
-        "Patrick Wagner",
-        "Jannik Schwab",
-        "Marco Huber"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.03137",
-      "pdf_url": "https://arxiv.org/pdf/2610.03137",
-      "code_url": "",
-      "categories": [
-        "cs.AI"
-      ],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 3,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "本文构建SLIM推动基准，诊断出JEPA式世界模型的编码器潜变量对动作几乎不敏感导致无法规划，用逆动力学辅助损失修复编码器使成功率从0.003升至0.35，并让小型语言目标头免重训世界模型即可从句子规划导航与多阶段推动。",
-      "change_zh": "不同于直接换架构或加大模型容量的常见路线，本文把世界模型失灵定位到编码器信息瓶颈——潜变量动作不敏感、位置不可解码，仅用一条测试时丢弃的逆动力学辅助损失即修复编码器本身；并提出无需环境访问的廉价动作敏感度探针，作为潜变量世界模型可规划的实证必要条件。",
-      "why_it_matters": "世界模型是UAV主动目标搜索与ObjectNav策略学习的基础组件，本文给出可规划性的诊断探针与最小修复手段，可作为训练世界模型时的通用质检与纠错流程；语言目标头免重训接入并支持分阶段句子规划，直接对应目标条件导航中以自然语言指定目标并长程规划的接口需求。",
-      "relevance_rating": 9,
-      "rigor_rating": 8,
-      "keywords_zh": "JEPA世界模型, 逆动力学辅助损失, 语言目标规划, 动作敏感性探针, 推送基准SLIM, 可规划性",
-      "question_zh": "当画面中仅少量物体移动时JEPA世界模型潜变量失去动作敏感性而难以规划，如何修复并支持语言目标接口？",
-      "innovation_zh": "提出作用于编码器潜变量与预测潜变量的逆动力学辅助损失（共享头测试时丢弃），恢复JEPA潜变量的动作敏感性使规划可行；并提出无需环境访问的动作敏感性探针，作为模型能否规划的经验必要条件。",
-      "dataset_zh": "自建SLIM推送基准（含多个小物体、同场景配对视觉与语言目标）及PushT任务；具体仿真器或真机平台未提及",
-      "results_zh": "原LeWM模型在SLIM成功率仅0.003；加逆动力学辅助损失后升至0.35（难级0.16，目标无关策略为0），PushT在两倍训练时域亦改善。语言目标头导航达0.84（视觉目标oracle为1.00）；阶段化句子使中难级推送从0.04升至0.25，与目标帧oracle持平。",
-      "venue_verified": false,
-      "score": 26,
-      "keywords": [
-        "benchmark",
-        "world model"
-      ],
-      "added_at": "2026-10-05T11:16:27.848115+00:00"
     },
     {
       "id": "2610.12126",
@@ -899,51 +806,6 @@
         "vlm"
       ],
       "added_at": "2026-10-07T17:15:08.999035+00:00"
-    },
-    {
-      "id": "2610.04013",
-      "arxiv_id": "2610.04013",
-      "title": "Return-to-Home Feasible Micro-Aerial Vehicle Exploration for 3D Gaussian Splatting Reconstruction",
-      "authors": [
-        "Prajit Krisshnakumar",
-        "Fan Yang",
-        "Koichiro Niinuma"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.04013",
-      "pdf_url": "https://arxiv.org/pdf/2610.04013",
-      "code_url": "",
-      "categories": [
-        "cs.RO"
-      ],
-      "topics": [
-        "主动感知与重建"
-      ],
-      "relevance_score": 9,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "该文提出拓扑优先的MAV室内主动重建框架：以3DGS为重建目标、TSDF为碰撞检查与规划支架，在线构建并校验Voronoi骨架路标，在飞行时间预算与返航安全约束下选择视点完成探索式重建。",
-      "change_zh": "相比在单一表征上直接做NBV的常见做法，该文把3DGS高保真渲染与导航规划解耦，用轻量TSDF支架与经自由空间一致性、可见性校验的Voronoi骨架路标稳定规划，并将返航可行性和飞行时间预算显式纳入视点选择目标。",
-      "why_it_matters": "对UAV主动搜索与探索任务有直接价值：返航可行性与飞行时间预算的显式建模、轻量拓扑路标加保守碰撞检查可直接迁移到搜救侦察等时间受限任务；重建与导航解耦的双表征设计也为机载自主和主动感知社区提供可复用范式。",
-      "relevance_rating": 9,
-      "rigor_rating": 7,
-      "keywords_zh": "微型飞行器, 3D高斯泼溅, 返航可行性, 主动重建, Voronoi骨架路图, 视点规划",
-      "question_zh": "如何在严格飞行时间预算与安全约束下，让微型飞行器实现满足返航可行性的室内3D高斯泼溅主动重建探索？",
-      "innovation_zh": "提出拓扑优先的主动重建框架，将高保真3DGS渲染与导航解耦，用轻量TSDF/占据栅格在线构建稀疏Voronoi骨架路图，并以自由空间一致性与密集可见性校验抑制穿墙幻影结构；结合飞行时间预算感知视点选择与滚动时域前瞻实现非短视探索并保证返航可行性。",
-      "dataset_zh": "光真实性室内仿真基准：ReplicaCAD、Gibson和HM3D；摘要未提及真机实验",
-      "results_zh": "在相同飞行时间预算下，该方法在ReplicaCAD、Gibson和HM3D上的重建覆盖率/误差、返航成功率及计算成本指标相对近期基于GS的基线方法取得改进或具竞争力的表现；摘要未给出具体数值。",
-      "venue_verified": false,
-      "score": 25,
-      "keywords": [
-        "active reconstruction",
-        "aerial",
-        "benchmark",
-        "exploration",
-        "geometry"
-      ],
-      "added_at": "2026-10-06T11:03:17.648859+00:00"
     },
     {
       "id": "2610.12411",
@@ -1975,55 +1837,6 @@
       "added_at": "2026-10-07T17:17:03.979719+00:00"
     },
     {
-      "id": "2610.03123",
-      "arxiv_id": "2610.03123",
-      "title": "Foresight: planning future perception in streaming VLMs without retraining",
-      "authors": [
-        "Ashok Prasad Neupane",
-        "Dipan Bartaula",
-        "Ankit Belbase",
-        "Saugat Adhikari",
-        "Samip Ghimire",
-        "Saroj Poudel",
-        "Binod Bhattarai",
-        "Danda Pani Paudel"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.03123",
-      "pdf_url": "https://arxiv.org/pdf/2610.03123",
-      "code_url": "",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "topics": [
-        "多模态大模型与智能体"
-      ],
-      "relevance_score": 4,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "提出免训练双孪生流式VLM架构FORESIGHT：一个LLM持续处理视频流，另一个共享权重与KV缓存的LLM提前预演未来并在线规划感知计算，经轻量重配置低开销执行，在OmniPro Online、StreamingBench、OVO-Bench上显著超越已训练基线。",
-      "change_zh": "常见自适应计算需重训练或中断在线推理；本文证明流式VLM自身可预判近期未来，用共享KV缓存的孪生LLM在推理同时预演并规划未来计算，把瞬时证据与持久控制分离，免训练地按未来事件动态配置算力。",
-      "why_it_matters": "对机载实时感知的UAV目标搜索与ObjectNav智能体有参考价值：其「预演未来并规划下一步感知」与主动感知决策同构，免训练低开销，可迁移至冻结开源VLM的导航感知后端，提升证据延迟到达时的鲁棒性。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "keywords_zh": "流式视觉语言模型, 免训练, 未来感知规划, 双流架构, 孪生LLM, 动态计算配置",
-      "question_zh": "如何在不重新训练的前提下，让流式视觉语言模型根据演变的场景动态规划未来感知与计算？",
-      "innovation_zh": "提出FORESIGHT双流架构：由共享权重、编码器与KV缓存的孪生LLM组成，一个持续处理输入流，另一个超前预测未来并生成计算计划（何时推理、检查什么、采样密度），经模式引导解码与轻量差分更新在线低开销执行，免训练实现计算自适应。",
-      "dataset_zh": "评测基准：OmniPro Online、StreamingBench、OVO-Bench；基座模型：冻结的Qwen3-VL-8B",
-      "results_zh": "在冻结Qwen3-VL-8B上，OmniPro Online平均联合F1达23.0，超最强有训练基线9.5%；StreamingBench与OVO-Bench分别较骨干提升6.7和15.4分，当证据在视频流中较晚出现时最大增益达18.7。",
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "evaluation",
-        "scene dynamics",
-        "vlm"
-      ],
-      "added_at": "2026-10-05T11:13:22.880844+00:00"
-    },
-    {
       "id": "2610.10388",
       "arxiv_id": "2610.10388",
       "title": "RoboQuest: Generalist Physical Agents that Search, Inspect and Test",
@@ -2438,51 +2251,6 @@
       "added_at": "2026-10-06T11:06:41.165232+00:00"
     },
     {
-      "id": "2610.03717",
-      "arxiv_id": "2610.03717",
-      "title": "Less Decoder is More Encoder: Geometric Representation Learning from Novel View Synthesis",
-      "authors": [
-        "Keerthi Kaashyap",
-        "Dennis Anthony",
-        "Akshay Krishnan",
-        "Nhi Ngoc Nguyen",
-        "Jeremy Collins",
-        "James Hays",
-        "Shreyas Kousik",
-        "Animesh Garg"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.03717",
-      "pdf_url": "https://arxiv.org/pdf/2610.03717",
-      "code_url": "",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.RO"
-      ],
-      "topics": [
-        "空间智能"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "提出SNAP：以位姿条件局部解码器与潜空间重建目标做自监督新视角合成，学习可迁移几何表征，在定位、位姿估计、深度估计等任务上媲美几何监督方法。",
-      "change_zh": "与依赖深度、位姿等几何监督的常见预训练不同，本文发现NVS表征不佳的根因在于解码器空间表达力过强与像素级目标，遂用位姿条件局部解码器加潜空间重建，自监督即得视角不变几何表征。",
-      "why_it_matters": "视角鲁棒且任务无关的几何骨干可直接服务无人机目标搜索与ObjectNav感知前端：相机位姿剧变下特征退化更平缓，利于重定位与深度感知；无需几何标注的自监督预训练也为导航系统提供通用3D表征基础。",
-      "relevance_rating": 7,
-      "rigor_rating": 7,
-      "venue_verified": false,
-      "score": 21,
-      "keywords": [
-        "3d scene",
-        "geometry",
-        "localization"
-      ],
-      "added_at": "2026-10-05T11:14:20.788793+00:00"
-    },
-    {
       "id": "2610.11308",
       "arxiv_id": "2610.11308",
       "title": "Distributed Relative Localization for Homogeneous Multi-Robot Systems through UWB Ranging and Limited Communications",
@@ -2608,44 +2376,6 @@
         "multimodal large language model"
       ],
       "added_at": "2026-10-07T17:16:10.667119+00:00"
-    },
-    {
-      "id": "2610.03283",
-      "arxiv_id": "2610.03283",
-      "title": "HexVIO: Towards All-Day Stereo-Inertial Tracking Through Commodity DSPs",
-      "authors": [
-        "Patrick Wolf",
-        "Mateo de Mayo",
-        "Daniel Cremers"
-      ],
-      "published": "2026-10-02",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.03283",
-      "pdf_url": "https://arxiv.org/pdf/2610.03283",
-      "code_url": "",
-      "categories": [
-        "cs.RO",
-        "cs.CV"
-      ],
-      "topics": [
-        "状态估计与控制"
-      ],
-      "relevance_score": 3,
-      "evidence": "初步",
-      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
-      "summary_zh": "HexVIO将双目视觉惯性里程计的视觉前端卸载至智能手机与XR设备常见的Hexagon DSP上，后端保留在CPU，并针对DSP架构优化实现；在商用手机上功耗降低67%或吞吐提升86%，以0.83瓦维持30fps实时跟踪约18小时。",
-      "change_zh": "相比依赖CPU/GPU运行VIO或定制专用加速硬件的常见路线，该工作把视觉前端整体卸载到商用设备中普遍存在但常被闲置的Hexagon DSP并做架构级优化，后端留在CPU，用现成芯片实现全天候低功耗跟踪；摘要未说明定位精度是否受损。",
-      "why_it_matters": "低功耗VIO是小型无人机与移动机器人自主的核心瓶颈：机载电池与算力有限，能否长时间稳定定位直接决定UAV搜救侦察等长时间任务及目标搜索导航在嵌入式平台的可行性。HexVIO以0.83瓦实现30fps跟踪，为轻量无人机与穿戴设备提供不牺牲续航的定位方案，落地价值明确。",
-      "relevance_rating": 7,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 20,
-      "keywords": [
-        "drone",
-        "odometry"
-      ],
-      "added_at": "2026-10-05T11:17:02.903333+00:00"
     },
     {
       "id": "2610.12458",
@@ -2937,46 +2667,652 @@
       "added_at": "2026-10-06T11:28:27.800642+00:00"
     },
     {
-      "id": "2610.03400",
-      "arxiv_id": "2610.03400",
-      "title": "Beyond Entropy: Self-Diagnostic Multi-Role Token Optimization for Video Reasoning",
+      "id": "2612.50345",
+      "arxiv_id": "2612.50345",
+      "title": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
       "authors": [
-        "Yudong Han",
-        "Yong Wang",
-        "Zaiquan Yang",
-        "Liang Lin",
-        "Chongyang Tao",
-        "Xiangxiang Chu",
-        "Liyuan Pan"
+        "Jonah McFadden",
+        "Lianqi Yuan",
+        "Stanislav Ponomarev",
+        "Bishal Thapa",
+        "Christopher Brinton"
       ],
-      "published": "2026-10-02",
+      "published": "2026-12-31",
       "source": "arXiv",
       "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.03400",
-      "pdf_url": "https://arxiv.org/pdf/2610.03400",
+      "url": "https://arxiv.org/abs/2612.50345",
+      "pdf_url": "https://arxiv.org/pdf/2612.50345",
+      "code_url": "",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "规划智能体"
+      ],
+      "relevance_score": 9,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Teams of unmanned aerial vehicles (UAVs) often operate in conditions with unreliable communication and semantic information that is difficult to automatically incorporate into a conventional task planner.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "llm agent",
+        "task planning",
+        "uav"
+      ],
+      "added_at": "2027-01-01T16:27:51.402144+00:00"
+    },
+    {
+      "id": "2612.50360",
+      "arxiv_id": "2612.50360",
+      "title": "Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization",
+      "authors": [
+        "Xingyu Shao",
+        "Chao Chen",
+        "Liangzheng Sun",
+        "Mengfan He",
+        "Minglei Li",
+        "Chunyu Li",
+        "Ziyang Meng"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50360",
+      "pdf_url": "https://arxiv.org/pdf/2612.50360",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 8,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Visual place recognition supports aerial robot localization in GNSS-denied environments by associating current observations with a georeferenced map.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "localization",
+        "uav"
+      ],
+      "added_at": "2027-01-01T16:27:54.457527+00:00"
+    },
+    {
+      "id": "2612.50084",
+      "arxiv_id": "2612.50084",
+      "title": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
+      "authors": [
+        "Haichuan Li"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50084",
+      "pdf_url": "https://arxiv.org/pdf/2612.50084",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "状态估计与控制"
+      ],
+      "relevance_score": 6,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Heterogeneous Multi-Robot Air-Ground Collaborative SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Aerial and ground robots explore scenes from complementary sides: UAVs cover large areas quickly and look over buildings and canopy, while UGVs move under the trees and along the facades.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "slam",
+        "uav"
+      ],
+      "added_at": "2027-01-01T16:27:57.521758+00:00"
+    },
+    {
+      "id": "2612.50262",
+      "arxiv_id": "2612.50262",
+      "title": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+      "authors": [
+        "ZYT AI Team",
+        "Chuangxin Yuan",
+        "Fan Zhou",
+        "Guiyong Zheng",
+        "Guli Zhang",
+        "Hanpeng Zhao",
+        "Hao Jiang",
+        "Jiajun Fan",
+        "Jianyao Xu",
+        "Jinyi Shao",
+        "Kai Liang",
+        "Kunpeng Qiu",
+        "Lintao Liu",
+        "Sunzhu Li",
+        "Yang Zhou",
+        "Yifei Liao",
+        "Yingye Xin",
+        "Yujie Wu",
+        "Zekang Chen",
+        "Chengkun Yang",
+        "Di Xiu",
+        "Dunbo Ning",
+        "Fei Xu",
+        "Hongfei Li",
+        "Jiajing Su",
+        "Jianming Li",
+        "Jinan Kang",
+        "Jinxiang Qian",
+        "Jinyao Zhu",
+        "Ke Zhuang",
+        "Li Tang",
+        "Quan Chen",
+        "Tianlin Hui",
+        "Wansheng Yang",
+        "Wenping Chen",
+        "Yaonan Fei",
+        "Yongqiang He",
+        "Zhaoyuan Zou",
+        "Zheng Wang",
+        "Zhengyang Cai",
+        "Zhikai Zhuang",
+        "Zhimin Yang",
+        "Zixuan Huang",
+        "ChihChung Chou",
+        "Zichao Guo",
+        "Kaixuan Wang",
+        "Xiaozhi Chen"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50262",
+      "pdf_url": "https://arxiv.org/pdf/2612.50262",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "空间智能",
+        "空域 VLN",
+        "地面 VLN"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：ZYT-MoBoT-0.5: A Generalist Robot Mobility System。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Recent advances in vision-language models have driven substantial progress in embodied navigation, particularly in instruction following and object search.",
+      "why_it_matters": "与空间智能、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "instruction",
+        "instruction following",
+        "spatial reasoning",
+        "spatial understanding"
+      ],
+      "added_at": "2027-01-01T16:28:00.586012+00:00"
+    },
+    {
+      "id": "2612.49893",
+      "arxiv_id": "2612.49893",
+      "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+      "authors": [
+        "Shubh Garg",
+        "Divyansh Pandey",
+        "Kapil Wanaskar",
+        "Aman Chadha",
+        "Vinija Jain",
+        "Gaytri Jena",
+        "Amit Sheth"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.49893",
+      "pdf_url": "https://arxiv.org/pdf/2612.49893",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "topics": [
+        "具身基准与评测",
+        "世界模型"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models.",
+      "why_it_matters": "与具身基准与评测、世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "world model"
+      ],
+      "added_at": "2027-01-01T16:28:03.646555+00:00"
+    },
+    {
+      "id": "2612.49811",
+      "arxiv_id": "2612.49811",
+      "title": "SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models",
+      "authors": [
+        "Wei Li",
+        "Zhaoyang Zhang",
+        "Jiarong Lian",
+        "Yishan Gao",
+        "Ruizhi Chen"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.49811",
+      "pdf_url": "https://arxiv.org/pdf/2612.49811",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "ObjectNav 目标搜索",
+        "多模态大模型与智能体",
+        "主动感知与重建"
+      ],
+      "relevance_score": 5,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Object goal navigation in unseen environments requires an agent to turn semantic priors into actionable search decisions from incomplete visual observations.",
+      "why_it_matters": "与ObjectNav 目标搜索、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration",
+        "object goal navigation",
+        "objectnav",
+        "vlm"
+      ],
+      "added_at": "2027-01-01T16:28:06.702195+00:00"
+    },
+    {
+      "id": "2612.51004",
+      "arxiv_id": "2612.51004",
+      "title": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+      "authors": [
+        "Tusher Bhomik",
+        "Soumik Bhattacharjee"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.51004",
+      "pdf_url": "https://arxiv.org/pdf/2612.51004",
+      "code_url": "",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "topics": [
+        "世界模型",
+        "规划智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 5,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦世界模型、规划智能体，主要研究问题可概括为：When Does Prediction Help Planning? A Survey of World Models for Language Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Language agents use world models to anticipate the consequences of actions, plan, and learn policies.",
+      "why_it_matters": "与世界模型、规划智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "language agent",
+        "world model"
+      ],
+      "added_at": "2027-01-01T16:28:09.764136+00:00"
+    },
+    {
+      "id": "2612.51123",
+      "arxiv_id": "2612.51123",
+      "title": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+      "authors": [
+        "Weison Huang",
+        "Xiang Fei",
+        "Junyi Geng",
+        "Wenshan Wang",
+        "Sebastian Scherer",
+        "Yuheng Qiu"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.51123",
+      "pdf_url": "https://arxiv.org/pdf/2612.51123",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "空间智能"
+      ],
+      "relevance_score": 5,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：I-Init: IMU-Only Initialization for Learning Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：State initialization in simultaneous localization and mapping (SLAM) typically relies on exteroceptive sensors or ground-truth states.",
+      "why_it_matters": "与状态估计与控制、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "geometry",
+        "localization",
+        "odometry",
+        "slam"
+      ],
+      "added_at": "2027-01-01T16:28:12.822601+00:00"
+    },
+    {
+      "id": "2612.51054",
+      "arxiv_id": "2612.51054",
+      "title": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.51054",
+      "pdf_url": "https://arxiv.org/pdf/2612.51054",
+      "code_url": "",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "drone"
+      ],
+      "added_at": "2027-01-01T16:28:18.937815+00:00"
+    },
+    {
+      "id": "2612.50913",
+      "arxiv_id": "2612.50913",
+      "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "authors": [
+        "Gaole He",
+        "Yifan Zhang",
+        "Tianle Ren",
+        "Ying Huang",
+        "Brian Y. Lim"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50913",
+      "pdf_url": "https://arxiv.org/pdf/2612.50913",
+      "code_url": "https://github.com/RichardHGL/Forescape_CHI2027",
+      "categories": [
+        "cs.HC",
+        "cs.AI"
+      ],
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "agentic",
+        "evaluation",
+        "llm agent"
+      ],
+      "added_at": "2027-01-01T16:28:21.987986+00:00"
+    },
+    {
+      "id": "2612.50583",
+      "arxiv_id": "2612.50583",
+      "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+      "authors": [
+        "Yongdong Wang",
+        "Yuya Shimizu",
+        "Yusheng Wang",
+        "Jiaxu Wu",
+        "Tetsushi Kamegawa",
+        "Yuichiro Toda",
+        "Wei Wu",
+        "Shengbo Eben Li",
+        "Hajime Asama",
+        "Atsushi Yamashita",
+        "Takayuki Matsuno"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50583",
+      "pdf_url": "https://arxiv.org/pdf/2612.50583",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "topics": [
+        "空域 VLN",
+        "UAV 目标搜索"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：SnakeVLA: A Vision-Language-Action Model for Snake Robots。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-Language-Action (VLA) models for wheeled, legged and aerial robots generally assume a base that carries the camera and follows a velocity command.",
+      "why_it_matters": "与空域 VLN、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "instruction"
+      ],
+      "added_at": "2027-01-01T16:28:25.042972+00:00"
+    },
+    {
+      "id": "2612.51075",
+      "arxiv_id": "2612.51075",
+      "title": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.51075",
+      "pdf_url": "https://arxiv.org/pdf/2612.51075",
+      "code_url": "",
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "topics": [
+        "UAV 目标搜索",
+        "空域 VLN",
+        "空间智能"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras.",
+      "why_it_matters": "与UAV 目标搜索、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "drone",
+        "geometry"
+      ],
+      "added_at": "2027-01-01T16:28:28.109494+00:00"
+    },
+    {
+      "id": "2612.51005",
+      "arxiv_id": "2612.51005",
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "authors": [
+        "Xin Xing",
+        "William Gasper",
+        "Zhikai Chi",
+        "Megan B. Wachsmann",
+        "Matteo Ligorio",
+        "Dario Ghersi"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.51005",
+      "pdf_url": "https://arxiv.org/pdf/2612.51005",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "topics": [
+        "具身基准与评测"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs).",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "added_at": "2027-01-01T16:28:31.168025+00:00"
+    },
+    {
+      "id": "2612.50194",
+      "arxiv_id": "2612.50194",
+      "title": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+      "authors": [
+        "Siyuan Fan",
+        "Weijie Dong",
+        "Lijuan Ma",
+        "Xuefeng Lu",
+        "Fei Shi",
+        "Ling Liu",
+        "He Wang"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50194",
+      "pdf_url": "https://arxiv.org/pdf/2612.50194",
+      "code_url": "",
+      "categories": [
+        "cs.RO"
+      ],
+      "topics": [
+        "状态估计与控制",
+        "真机与 Sim2Real"
+      ],
+      "relevance_score": 3,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Pairing a kinematic motion planner trained on human motion data with a pre-trained whole-body tracking controller, or tracker, gives humanoids natural gaits, but the tracker does not execute the plan exactly.",
+      "why_it_matters": "与状态估计与控制、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "localization",
+        "odometry"
+      ],
+      "added_at": "2027-01-01T16:28:34.235373+00:00"
+    },
+    {
+      "id": "2612.50114",
+      "arxiv_id": "2612.50114",
+      "title": "When Perspective Becomes Control: Verifying Role-Conditioned Image Generation",
+      "authors": [
+        "Hyunsuk Chung",
+        "Soyeon Caren Han",
+        "Kyungreem Han",
+        "Sang-Wook Yi"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50114",
+      "pdf_url": "https://arxiv.org/pdf/2612.50114",
       "code_url": "",
       "categories": [
         "cs.CV"
       ],
       "topics": [
+        "空域 VLN",
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "relevance_score": 3,
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：When Perspective Becomes Control: Verifying Role-Conditioned Image Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Role prompts are increasingly used in image generation as a soft form of control, allowing users to render scenes from perspectives such as a newcomer, visitor, local resident, or urban planner.",
+      "why_it_matters": "与空域 VLN、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "exploration",
+        "instruction"
+      ],
+      "added_at": "2027-01-01T16:28:37.289771+00:00"
+    },
+    {
+      "id": "2612.50699",
+      "arxiv_id": "2612.50699",
+      "title": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
+      "authors": [
+        "Zixin Tong",
+        "Zhiqiang Gao",
+        "Yang Li"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50699",
+      "pdf_url": "https://arxiv.org/pdf/2612.50699",
+      "code_url": "",
+      "categories": [
+        "cs.CV",
+        "cs.LG",
+        "eess.IV"
+      ],
+      "topics": [
+        "空域 VLN",
         "多模态大模型与智能体"
       ],
       "relevance_score": 3,
       "evidence": "中",
       "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "DyCPO针对视频推理RL中token信用分配模糊的问题，提出共进化框架：用多角色依赖度量平衡视觉探索与答案线索挖掘，并从模型自身成败rollout动态导出反事实信号，实现自诊断式的token优化。",
-      "change_zh": "相比高熵token启发式（视频下易诱发冗长推理）与静态反事实token定位（受虚假视觉干扰且不随策略更新），DyCPO改用多角色依赖度量平衡探索与答案相关性，反事实信号由自身成败rollout动态导出，与策略共进化。",
-      "why_it_matters": "对UAV主动搜索与ObjectNav无直接实验关联，价值偏间接：其token级信用分配与反事实干预方法可为RLVR训练的视频VLM导航/搜索策略提供借鉴，抑制视频流中虚假视觉token干扰，提升多模态具身策略训练效率。",
-      "relevance_rating": 6,
-      "rigor_rating": 6,
-      "venue_verified": false,
-      "score": 18,
+      "summary_zh": "该工作聚焦空域 VLN、多模态大模型与智能体，主要研究问题可概括为：COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Continual Visual Instruction Tuning (CVIT) aims to enable multimodal large language models to continuously acquire new vision-language knowledge while retaining previously learned knowledge.",
+      "why_it_matters": "与空域 VLN、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
       "keywords": [
-        "benchmark",
-        "exploration",
-        "localization"
+        "instruction",
+        "multimodal large language model"
       ],
-      "added_at": "2026-10-05T11:18:16.818273+00:00"
+      "added_at": "2027-01-01T16:28:40.359154+00:00"
     },
     {
       "id": "2612.48680",
@@ -4012,6 +4348,43 @@
         "world model"
       ],
       "added_at": "2026-12-31T17:42:33.256678+00:00"
+    },
+    {
+      "id": "2612.49425",
+      "arxiv_id": "2612.49425",
+      "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+      "authors": [
+        "Zakaria Lemhaouri"
+      ],
+      "published": "2026-12-30",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.49425",
+      "pdf_url": "https://arxiv.org/pdf/2612.49425",
+      "code_url": "",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "topics": [
+        "空域 VLN",
+        "UAV 目标搜索",
+        "地面 VLN"
+      ],
+      "relevance_score": 5,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-language-action (VLA) models are gaining increasing attention in aerial robotics.",
+      "why_it_matters": "与空域 VLN、UAV 目标搜索直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "aerial",
+        "instruction",
+        "model predictive control",
+        "waypoint"
+      ],
+      "added_at": "2027-01-01T16:28:15.884372+00:00"
     },
     {
       "id": "2612.47123",
@@ -60801,15 +61174,143 @@
   ],
   "briefing": {
     "text": "",
-    "added": 1,
-    "at": "2026-12-31T17:42:36.257603+00:00",
+    "added": 17,
+    "at": "2027-01-01T16:28:43.360124+00:00",
     "new": [
       {
-        "t": "SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models",
-        "u": "https://arxiv.org/abs/2612.47561",
+        "t": "LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication",
+        "u": "https://arxiv.org/abs/2612.50345",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：SHSE: Short-Horizon Planning with Long-Horizon Guidance in Hierarchical World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：LLM Reasoning within Hierarchical Task Planning for UAV Teams under Unreliable Communication。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization",
+        "u": "https://arxiv.org/abs/2612.50360",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Classification-Guided Hierarchical Visual Place Recognition for Large-Scale Aerial Localization。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Heterogeneous Multi-Robot Air-Ground Collaborative SLAM",
+        "u": "https://arxiv.org/abs/2612.50084",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Heterogeneous Multi-Robot Air-Ground Collaborative SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "ZYT-MoBoT-0.5: A Generalist Robot Mobility System",
+        "u": "https://arxiv.org/abs/2612.50262",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能、空域 VLN，主要研究问题可概括为：ZYT-MoBoT-0.5: A Generalist Robot Mobility System。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+        "u": "https://arxiv.org/abs/2612.49893",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、世界模型，主要研究问题可概括为：One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models",
+        "u": "https://arxiv.org/abs/2612.49811",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦ObjectNav 目标搜索、多模态大模型与智能体，主要研究问题可概括为：SCGNav: Spatial Cognition-Guided Object Goal Navigation with Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "When Does Prediction Help Planning? A Survey of World Models for Language Agents",
+        "u": "https://arxiv.org/abs/2612.51004",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型、规划智能体，主要研究问题可概括为：When Does Prediction Help Planning? A Survey of World Models for Language Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "I-Init: IMU-Only Initialization for Learning Inertial Odometry",
+        "u": "https://arxiv.org/abs/2612.51123",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：I-Init: IMU-Only Initialization for Learning Inertial Odometry。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+        "u": "https://arxiv.org/abs/2612.49425",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+        "u": "https://arxiv.org/abs/2612.51054",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+        "u": "https://arxiv.org/abs/2612.50913",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/RichardHGL/Forescape_CHI2027"
+      },
+      {
+        "t": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+        "u": "https://arxiv.org/abs/2612.50583",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、UAV 目标搜索，主要研究问题可概括为：SnakeVLA: A Vision-Language-Action Model for Snake Robots。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+        "u": "https://arxiv.org/abs/2612.51075",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+        "u": "https://arxiv.org/abs/2612.51005",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers",
+        "u": "https://arxiv.org/abs/2612.50194",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制、真机与 Sim2Real，主要研究问题可概括为：EchoLoco: Adapting Kinematic Motion Planners to Pre-Trained Humanoid Whole-Body Controllers。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "When Perspective Becomes Control: Verifying Role-Conditioned Image Generation",
+        "u": "https://arxiv.org/abs/2612.50114",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：When Perspective Becomes Control: Verifying Role-Conditioned Image Generation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": ""
+      },
+      {
+        "t": "COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning",
+        "u": "https://arxiv.org/abs/2612.50699",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN、多模态大模型与智能体，主要研究问题可概括为：COVE: Concept Vocabulary Evolution for Streaming Continual Visual Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
