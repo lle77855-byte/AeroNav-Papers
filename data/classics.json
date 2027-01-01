@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:54:34.039216+00:00",
+  "updated_at": "2027-01-01T17:57:54.164233+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -175,6 +175,37 @@
       ],
       "is_classic": true,
       "added_at": "2026-09-02T02:58:22Z"
+    },
+    {
+      "id": "https://openalex.org/W7133193597",
+      "arxiv_id": "",
+      "title": "Visual Instruction Tuning",
+      "authors": [
+        "Haotian Liu",
+        "Chunyuan Li",
+        "Qingyang Wu",
+        "Yong Jae Lee"
+      ],
+      "published": "2023",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 14685,
+      "url": "https://doi.org/10.52202/075280-1516",
+      "pdf_url": "",
+      "code_url": "",
+      "topics": [
+        "空域 VLN"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空域 VLN，主要研究问题可概括为：Visual Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Instruction tuning large language models (LLMs) using machine-generated instruction-following data has improved zero-shot capabilities on new tasks, but the idea is less explored in the multimodal field.",
+      "why_it_matters": "与空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2412.15115",
@@ -409,6 +440,48 @@
       ],
       "is_classic": true,
       "added_at": "2026-09-02T02:58:22Z"
+    },
+    {
+      "id": "https://openalex.org/W4225323055",
+      "arxiv_id": "",
+      "title": "Flamingo: A Visual Language Model for Few-Shot Learning",
+      "authors": [
+        "Jean-Baptiste Alayrac",
+        "Jeff Donahue",
+        "Pauline Luc",
+        "Antoine Miech",
+        "Iain Barr",
+        "Yana Hasson",
+        "Karel Lenc",
+        "Arthur Mensch",
+        "Katie Millican",
+        "Malcolm Reynolds",
+        "Roman Ring",
+        "Eliza Rutherford"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 9810,
+      "url": "https://doi.org/10.52202/068431-1723",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/960a172bc7fbf0177ccccbb411a7d800-Paper-Conference.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Flamingo: A Visual Language Model for Few-Shot Learning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Building models that can be rapidly adapted to novel tasks using only a handful of annotated examples is an open challenge for multimodal machine learning research.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "vlm"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "https://openalex.org/W4362515116",
@@ -2086,6 +2159,42 @@
       "added_at": "2026-09-08T10:03:38.564482+00:00"
     },
     {
+      "id": "https://openalex.org/W7133220561",
+      "arxiv_id": "",
+      "title": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning",
+      "authors": [
+        "Wenliang Dai",
+        "Junnan Li",
+        "Dongxu Li",
+        "Anthony Meng Huat Tiong",
+        "Junqi Zhao",
+        "Weisheng Wang",
+        "Boyang Li",
+        "Pascale Fung",
+        "Steven C. H. Hoi"
+      ],
+      "published": "2023",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 2510,
+      "url": "https://doi.org/10.52202/075280-2142",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/9a6a435e75419a836fe47ab6793623e6-Paper-Conference.pdf",
+      "code_url": "",
+      "topics": [
+        "空域 VLN"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空域 VLN，主要研究问题可概括为：InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large-scale pre-training and instruction tuning have been successful at creating general-purpose language models with broad competence.",
+      "why_it_matters": "与空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2205.01917",
       "arxiv_id": "2205.01917",
       "title": "CoCa: Contrastive Captioners are Image-Text Foundation Models",
@@ -2897,6 +3006,49 @@
       "added_at": "2026-09-06T18:49:29.317136+00:00"
     },
     {
+      "id": "https://openalex.org/W4411892026",
+      "arxiv_id": "",
+      "title": "Efficient GPT-4V level multimodal large language model for deployment on edge devices",
+      "authors": [
+        "Yuan Yao",
+        "Tianyu Yu",
+        "Ao Zhang",
+        "Chongyi Wang",
+        "Junbo Cui",
+        "Hongji Zhu",
+        "Tianchi Cai",
+        "Chi Chen",
+        "Haoyu Li",
+        "Weilin Zhao",
+        "Zhihui He",
+        "Qianyu Chen"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "Nature Communications",
+      "citation_count": 1856,
+      "url": "https://doi.org/10.1038/s41467-025-61040-5",
+      "pdf_url": "https://www.nature.com/articles/s41467-025-61040-5.pdf",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "真机与 Sim2Real",
+        "具身基准与评测"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Efficient GPT-4V level multimodal large language model for deployment on edge devices。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Multimodal large language models have revolutionized AI research and industry, paving the way toward the next milestone.",
+      "why_it_matters": "与多模态大模型与智能体、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "deployment",
+        "multimodal large language model"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W4402671952",
       "arxiv_id": "",
       "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems",
@@ -3113,6 +3265,39 @@
       ],
       "is_classic": true,
       "added_at": "2026-09-02T06:28:08Z"
+    },
+    {
+      "id": "2110.02642",
+      "arxiv_id": "2110.02642",
+      "title": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+      "authors": [
+        "Jiehui Xu",
+        "Haixu Wu",
+        "Jianmin Wang",
+        "Mingsheng Long"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 1749,
+      "url": "https://arxiv.org/abs/2110.02642",
+      "pdf_url": "https://arxiv.org/pdf/2110.02642",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Unsupervised detection of anomaly points in time series is a challenging problem, which requires the model to derive a distinguishable criterion.",
+      "why_it_matters": "与具身基准与评测、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "https://openalex.org/W7236514781",
@@ -3847,6 +4032,46 @@
       "added_at": "2026-09-06T09:25:45.515854+00:00"
     },
     {
+      "id": "https://openalex.org/W4413144646",
+      "arxiv_id": "",
+      "title": "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces",
+      "authors": [
+        "Jihan Yang",
+        "Shusheng Yang",
+        "Anjali W. Gupta",
+        "Rilyn Han",
+        "Li Fei-Fei",
+        "Saining Xie"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 1240,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.00994",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Thinking_in_Space_How_Multimodal_Large_Language_Models_See_Remember_CVPR_2025_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "空间智能",
+        "世界模型"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Humans possess the visual-spatial intelligence to remember spaces from sequential visual observations.",
+      "why_it_matters": "与多模态大模型与智能体、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "mllm",
+        "multimodal large language model",
+        "spatial intelligence",
+        "spatial reasoning",
+        "world model"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2205.06175",
       "arxiv_id": "2205.06175",
       "title": "A Generalist Agent",
@@ -4069,6 +4294,48 @@
       "added_at": "2026-11-07T16:07:09.015160+00:00"
     },
     {
+      "id": "https://openalex.org/W4402670859",
+      "arxiv_id": "",
+      "title": "Aligning Large Multimodal Models with Factually Augmented RLHF",
+      "authors": [
+        "Zhiqing Sun",
+        "Sheng Shen",
+        "Shengcao Cao",
+        "Haotian Liu",
+        "Chunyuan Li",
+        "Yikang Shen",
+        "Chuang Gan",
+        "Liang-Yan Gui",
+        "Yu-Xiong Wang",
+        "Yiming Yang",
+        "Kurt Keutzer",
+        "Trevor Darrell"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+      "citation_count": 1105,
+      "url": "https://doi.org/10.18653/v1/2024.findings-acl.775",
+      "pdf_url": "https://aclanthology.org/2024.findings-acl.775.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "空域 VLN"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Aligning Large Multimodal Models with Factually Augmented RLHF。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large Multimodal Models (LMM) are built across modalities and the misalignment between two modalities can result in “hallucination”, generating textual outputs that are not grounded by the multimodal information in conte",
+      "why_it_matters": "与具身基准与评测、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "instruction"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W4389520756",
       "arxiv_id": "2305.03495",
       "title": "Automatic Prompt Optimization with “Gradient Descent” and Beam Search",
@@ -4231,6 +4498,41 @@
       "added_at": "2026-09-05T06:35:42Z"
     },
     {
+      "id": "2108.10904",
+      "arxiv_id": "2108.10904",
+      "title": "SimVLM: Simple Visual Language Model Pretraining with Weak Supervision",
+      "authors": [
+        "Zirui Wang",
+        "Jiahui Yu",
+        "Adams Wei Yu",
+        "Dai, Zihang",
+        "Yulia Tsvetkov",
+        "Yuan Jie Cao"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 1039,
+      "url": "https://arxiv.org/abs/2108.10904",
+      "pdf_url": "https://arxiv.org/pdf/2108.10904",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：SimVLM: Simple Visual Language Model Pretraining with Weak Supervision。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：With recent progress in joint modeling of visual and textual representations, Vision-Language Pretraining (VLP) has achieved impressive performance on many multimodal downstream tasks.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2308.07201",
       "arxiv_id": "2308.07201",
       "title": "ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate",
@@ -4326,6 +4628,44 @@
       "keywords": [],
       "is_classic": true,
       "added_at": "2026-11-23T22:02:16.897993+00:00"
+    },
+    {
+      "id": "2307.07697",
+      "arxiv_id": "2307.07697",
+      "title": "Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph",
+      "authors": [
+        "Sun, Jiashuo",
+        "Chengjin Xu",
+        "Lumingyuan Tang",
+        "Wang, Saizhuo",
+        "Lin, Chen",
+        "Gong, Yeyun",
+        "Lionel Ming-shuan Ni",
+        "Heung‐Yeung Shum",
+        "Guo, Jian"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 1004,
+      "url": "https://arxiv.org/abs/2307.07697",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/10a6bdcabbd5a3d36b760daa295f63c1-Paper-Conference.pdf",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "真机与 Sim2Real"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Although large language models (LLMs) have achieved significant success in various tasks, they often struggle with hallucination problems, especially in scenarios requiring deep and responsible reasoning.",
+      "why_it_matters": "与多模态大模型与智能体、真机与 Sim2Real直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "llm agent"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2307.12981",
@@ -5469,6 +5809,41 @@
       "added_at": "2026-11-07T16:07:09.015160+00:00"
     },
     {
+      "id": "https://openalex.org/W7133236143",
+      "arxiv_id": "",
+      "title": "MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge",
+      "authors": [
+        "Linxi Fan",
+        "Guanzhi Wang",
+        "Yunfan Jiang",
+        "Ajay Mandlekar",
+        "Yuncong Yang",
+        "Haoyi Zhu",
+        "Andrew Tang",
+        "De-An Huang",
+        "Yuke Zhu",
+        "Animashree Anandkumar"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 810,
+      "url": "https://doi.org/10.52202/068431-1333",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/74a67268c5cc5910f64938cac4526a90-Paper-Datasets_and_Benchmarks.pdf",
+      "code_url": "",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Autonomous agents have made great strides in specialist domains like Atari games and Go.",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2401.05566",
       "arxiv_id": "2401.05566",
       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
@@ -5936,6 +6311,47 @@
       "added_at": "2026-11-23T22:02:16.897993+00:00"
     },
     {
+      "id": "https://openalex.org/W4402727405",
+      "arxiv_id": "",
+      "title": "RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-Grained Correctional Human Feedback",
+      "authors": [
+        "Tianyu Yu",
+        "Yuan Yao",
+        "Haoye Zhang",
+        "Taiwen He",
+        "Yifeng Han",
+        "Ganqu Cui",
+        "Jinyi Hu",
+        "Zhiyuan Liu",
+        "Hai-Tao Zheng",
+        "Maosong Sun"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 759,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.01310",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_RLHF-V_Towards_Trustworthy_MLLMs_via_Behavior_Alignment_from_Fine-grained_Correctional_CVPR_2024_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-Grained Correctional Human Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Multimodal Large Language Models (MLLMs) have recently demonstrated impressive capabilities in multimodal understanding, reasoning, and interaction.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "mllm",
+        "multimodal large language model"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2601.16163",
       "arxiv_id": "2601.16163",
       "title": "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
@@ -6160,6 +6576,36 @@
       ],
       "is_classic": true,
       "added_at": "2026-09-05T04:46:08Z"
+    },
+    {
+      "id": "2109.08472",
+      "arxiv_id": "2109.08472",
+      "title": "ActionCLIP: Adapting Language-Image Pretrained Models for Video Action Recognition",
+      "authors": [
+        "Mengmeng Wang",
+        "Jiazheng Xing",
+        "Jianbiao Mei",
+        "Yong Liu",
+        "Yunliang Jiang"
+      ],
+      "published": "2023",
+      "source": "OpenAlex",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+      "citation_count": 733,
+      "url": "https://arxiv.org/abs/2109.08472",
+      "pdf_url": "https://arxiv.org/pdf/2109.08472",
+      "code_url": "https://github.com/sallymmx/ActionCLIP.git",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：ActionCLIP: Adapting Language-Image Pretrained Models for Video Action Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The canonical approach to video action recognition dictates a neural network model to do a classic and standard 1-of-N majority vote task.",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2401.01614",
@@ -6578,6 +7024,84 @@
       "added_at": "2026-11-06T10:42:56.846912+00:00"
     },
     {
+      "id": "2509.25140",
+      "arxiv_id": "2509.25140",
+      "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+      "authors": [
+        "Siru Ouyang",
+        "Yan, Jun",
+        "I-Hung Hsu",
+        "Yanfei Chen",
+        "Ke Jiang",
+        "Zifeng Wang",
+        "Han, Rujun",
+        "Long T. Le",
+        "Samira Daruki",
+        "Xiangru Tang",
+        "Vishy Tirumalashetty",
+        "George Lee"
+      ],
+      "published": "2026",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 680,
+      "url": "https://arxiv.org/abs/2509.25140",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/980ea04d23d1f6908964eba2a74afe45-Paper-Conference.pdf",
+      "code_url": "https://github.com/google-research/reasoning-bank",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：With the growing adoption of large language model agents in persistent real-world roles, they naturally encounter continuous streams of tasks.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4415797149",
+      "arxiv_id": "",
+      "title": "AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+      "authors": [
+        "Chang Ma",
+        "Junlei Zhang",
+        "Zhihao Zhu",
+        "Cheng Yang",
+        "Yujiu Yang",
+        "Yaohui Jin",
+        "Zhenzhong Lan",
+        "Lingpeng Kong",
+        "Junxian He"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "neural information processing systems",
+      "citation_count": 676,
+      "url": "https://doi.org/10.52202/079017-2365",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/877b40688e330a0e2a3fc24084208dfa-Paper-Datasets_and_Benchmarks_Track.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（neural information processing systems），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Evaluating Large Language Models (LLMs) as general-purpose agents is essential for understanding their capabilities and facilitating their integration into practical applications.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "llm agent"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W4415796627",
       "arxiv_id": "",
       "title": "What matters when building vision-language models?",
@@ -6649,6 +7173,48 @@
       "added_at": "2026-10-14T14:54:47.083131+00:00"
     },
     {
+      "id": "2403.07718",
+      "arxiv_id": "2403.07718",
+      "title": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+      "authors": [
+        "Alexandre Drouin",
+        "Maxime Gasse",
+        "Massimo Caccia",
+        "Issam Hadj Laradji",
+        "Manuel Del Verme",
+        "Tom Marty",
+        "Léo Boisvert",
+        "Megh Thakkar",
+        "Quentin Cappart",
+        "David Vázquez",
+        "Nicolas Chapados",
+        "Alexandre Lacoste"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "International Conference on Machine Learning",
+      "citation_count": 670,
+      "url": "https://arxiv.org/abs/2403.07718",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/drouin24a/drouin24a.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "主动感知与重建"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We study the use of large language model-based agents for interacting with software via web browsers.",
+      "why_it_matters": "与具身基准与评测、主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "exploration"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2508.06471",
       "arxiv_id": "2508.06471",
       "title": "GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models",
@@ -6688,6 +7254,36 @@
       ],
       "is_classic": true,
       "added_at": "2026-11-07T16:07:09.015160+00:00"
+    },
+    {
+      "id": "2404.01833",
+      "arxiv_id": "2404.01833",
+      "title": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+      "authors": [
+        "Mark E. Russinovich",
+        "Ahmed Salem",
+        "Ronen Eldan"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "USENIX Security Symposium",
+      "citation_count": 668,
+      "url": "https://arxiv.org/abs/2404.01833",
+      "pdf_url": "https://www.usenix.org/system/files/usenixsecurity25-russinovich.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Large Language Models (LLMs) have risen significantly in popularity and are increasingly being adopted across multiple applications.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2510.04618",
@@ -7774,6 +8370,41 @@
       "added_at": "2026-11-27T12:00:23.607300+00:00"
     },
     {
+      "id": "https://openalex.org/W4402778069",
+      "arxiv_id": "",
+      "title": "Driving Into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving",
+      "authors": [
+        "Yuqi Wang",
+        "Jiawei He",
+        "Lue Fan",
+        "Hongxin Li",
+        "Yuntao Chen",
+        "Zhaoxiang Zhang"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 602,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.01397",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_Driving_into_the_Future_Multiview_Visual_Forecasting_and_Planning_with_CVPR_2024_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "世界模型",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Driving Into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：In autonomous driving, predicting future events in advance and evaluating the foreseeable risks empowers autonomous vehicles to better plan their actions, enhancing safety and efficiency on the road.",
+      "why_it_matters": "与世界模型、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "evaluation",
+        "world model"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W7133216992",
       "arxiv_id": "",
       "title": "OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents",
@@ -8146,6 +8777,39 @@
       "added_at": "2026-11-25T12:37:51.521945+00:00"
     },
     {
+      "id": "2107.06383",
+      "arxiv_id": "2107.06383",
+      "title": "How Much Can CLIP Benefit Vision-and-Language Tasks?",
+      "authors": [
+        "Sheng Shen",
+        "Liunian Harold Li",
+        "Hao Xuan Tan",
+        "Mohit Bansal",
+        "Anna Rohrbach",
+        "Kai-Wei Chang",
+        "Zhewei Yao",
+        "Kurt Keutzer"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 582,
+      "url": "https://arxiv.org/abs/2107.06383",
+      "pdf_url": "https://arxiv.org/pdf/2107.06383",
+      "code_url": "https://github.com/clip-vil/CLIP-ViL",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "初步",
+      "evidence_note": "主要依据预印本摘要，实验规模、消融与复现性需要阅读全文确认。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：How Much Can CLIP Benefit Vision-and-Language Tasks?。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Most existing Vision-and-Language (V&L) models rely on pre-trained visual encoders, using a relatively small set of manually-annotated data (as compared to web-crawled data), to perceive the visual world.",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2402.02716",
       "arxiv_id": "2402.02716",
       "title": "Understanding the planning of LLM agents: A survey",
@@ -8450,6 +9114,38 @@
       ],
       "is_classic": true,
       "added_at": "2026-10-14T14:54:47.083131+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4413147084",
+      "arxiv_id": "",
+      "title": "Navigation World Models",
+      "authors": [
+        "Amir Bar",
+        "Gaoyue Zhou",
+        "Danny Tran",
+        "Trevor Darrell",
+        "Yann LeCun"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 557,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.01472",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Bar_Navigation_World_Models_CVPR_2025_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "世界模型"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦世界模型，主要研究问题可概括为：Navigation World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Navigation is a fundamental skill of agents with visual-motor capabilities.",
+      "why_it_matters": "与世界模型直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "world model"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2606.02800",
@@ -9526,6 +10222,44 @@
       "added_at": "2026-09-06T08:54:19.521116+00:00"
     },
     {
+      "id": "https://openalex.org/W4226052928",
+      "arxiv_id": "",
+      "title": "Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation",
+      "authors": [
+        "Shizhe Chen",
+        "Pierre-Louis Guhur",
+        "Makarand Tapaswi",
+        "Cordelia Schmid",
+        "Ivan Laptev"
+      ],
+      "published": "2022",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 502,
+      "url": "https://doi.org/10.1109/cvpr52688.2022.01604",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Chen_Think_Global_Act_Local_Dual-Scale_Graph_Transformer_for_Vision-and-Language_Navigation_CVPR_2022_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "地面 VLN",
+        "空域 VLN",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Following language instructions to navigate in unseenaenvironments is a challenging problem for autonomous embodied agents.",
+      "why_it_matters": "与地面 VLN、空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "exploration",
+        "instruction",
+        "r2r",
+        "reverie"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W3135798748",
       "arxiv_id": "2103.00190",
       "title": "Geometrically Constrained Trajectory Optimization for Multicopters",
@@ -9561,6 +10295,40 @@
       ],
       "is_classic": true,
       "added_at": "2026-09-02T04:03:14Z"
+    },
+    {
+      "id": "https://openalex.org/W4413147031",
+      "arxiv_id": "",
+      "title": "MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors",
+      "authors": [
+        "Riku Murai",
+        "Eric Dexheimer",
+        "Andrew J. Davison"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 500,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.01556",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Murai_MASt3R-SLAM_Real-Time_Dense_SLAM_with_3D_Reconstruction_Priors_CVPR_2025_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制",
+        "空间智能",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present a real-time monocular dense SLAM system designed bottom-up from MASt3R, a two-view 3D reconstruction and matching prior.",
+      "why_it_matters": "与状态估计与控制、空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "geometry",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "https://openalex.org/W4402716330",
@@ -11126,6 +11894,39 @@
       "added_at": "2026-10-18T13:47:17.227851+00:00"
     },
     {
+      "id": "https://openalex.org/W4402715826",
+      "arxiv_id": "",
+      "title": "WHAM: Reconstructing World-Grounded Humans with Accurate 3D Motion",
+      "authors": [
+        "Soyong Shin",
+        "Ju-Yong Kim",
+        "Eni Halilaj",
+        "Michael J. Black"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 435,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.00202",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Shin_WHAM_Reconstructing_World-grounded_Humans_with_Accurate_3D_Motion_CVPR_2024_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "具身基准与评测",
+        "状态估计与控制"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：WHAM: Reconstructing World-Grounded Humans with Accurate 3D Motion。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The estimation of 3D human motion from video has progressed rapidly but current methods still have several key limitations.",
+      "why_it_matters": "与具身基准与评测、状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "https://openalex.org/W4414050442",
       "arxiv_id": "2412.04453",
       "title": "NaVILA: Legged Robot Vision-Language-Action Model for Navigation",
@@ -11881,6 +12682,44 @@
       "added_at": "2026-11-11T10:44:03.141405+00:00"
     },
     {
+      "id": "https://openalex.org/W4413145476",
+      "arxiv_id": "",
+      "title": "OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning",
+      "authors": [
+        "Shihao Wang",
+        "Zhiding Yu",
+        "Xiaohui Jiang",
+        "Shiyi Lan",
+        "Min Shi",
+        "Nadine Chang",
+        "Jan Kautz",
+        "Ying Li",
+        "José Manuel Álvarez"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 414,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.02090",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_OmniDrive_A_Holistic_Vision-Language_Dataset_for_Autonomous_Driving_with_Counterfactual_CVPR_2025_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "多模态大模型与智能体",
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：The advances in vision-language models (VLMs) have led to a growing interest in autonomous driving to leverage their strong reasoning capabilities.",
+      "why_it_matters": "与多模态大模型与智能体、具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "vlm"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2304.14377",
       "arxiv_id": "2304.14377",
       "title": "Co-SLAM: Joint Coordinate and Sparse Parametric Encodings for Neural Real-Time SLAM",
@@ -12047,6 +12886,41 @@
       ],
       "is_classic": true,
       "added_at": "2026-11-18T11:29:48.675263+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4402727673",
+      "arxiv_id": "",
+      "title": "Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?",
+      "authors": [
+        "Zhiqi Li",
+        "Zhiding Yu",
+        "Shiyi Lan",
+        "Jiahan Li",
+        "Jan Kautz",
+        "Tong Lü",
+        "José Manuel Álvarez"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 409,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.01408",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_Is_Ego_Status_All_You_Need_for_Open-Loop_End-to-End_Autonomous_CVPR_2024_paper.pdf",
+      "code_url": "https://github.com/NVlabs/BEV-Planner",
+      "topics": [
+        "具身基准与评测"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身基准与评测，主要研究问题可概括为：Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：End-to-end autonomous driving recently emerged as a promising research direction to target autonomy from a full-stack perspective.",
+      "why_it_matters": "与具身基准与评测直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2405.02957",
@@ -12466,6 +13340,42 @@
       ],
       "is_classic": true,
       "added_at": "2026-11-16T20:00:52.028427+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4413147863",
+      "arxiv_id": "",
+      "title": "ShowUI: One Vision-Language-Action Model for GUI Visual Agent",
+      "authors": [
+        "Kevin Qinghong Lin",
+        "Linjie Li",
+        "Difei Gao",
+        "Zhengyuan Yang",
+        "Shiwei Wu",
+        "Zechen Bai",
+        "Stan Weixian Lei",
+        "Lijuan Wang",
+        "Mike Zheng Shou"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 403,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.01816",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Lin_ShowUI_One_Vision-Language-Action_Model_for_GUI_Visual_Agent_CVPR_2025_paper.pdf",
+      "code_url": "https://github.com/showlab/ShowUI",
+      "topics": [
+        "空域 VLN"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空域 VLN，主要研究问题可概括为：ShowUI: One Vision-Language-Action Model for GUI Visual Agent。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Building Graphical User Interface (GUI) assistants holds significant promise for enhancing human workflow productivity.",
+      "why_it_matters": "与空域 VLN直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "instruction"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "https://openalex.org/W3138764046",
@@ -13088,6 +13998,42 @@
       ],
       "is_classic": true,
       "added_at": "2026-11-20T11:23:01.544336+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4413145609",
+      "arxiv_id": "",
+      "title": "MegaSaM: Accurate, Fast, and Robust Structure and Motion from Casual Dynamic Videos",
+      "authors": [
+        "Zhengqi Li",
+        "Richard Tucker",
+        "Forrester H. Cole",
+        "Qianqian Wang",
+        "Linyi Jin",
+        "Vickie Ye",
+        "Angjoo Kanazawa",
+        "Aleksander Holynski",
+        "Noah Snavely"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 395,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.00981",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Li_MegaSaM_Accurate_Fast_and_Robust_Structure_and_Motion_from_Casual_CVPR_2025_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "状态估计与控制"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦状态估计与控制，主要研究问题可概括为：MegaSaM: Accurate, Fast, and Robust Structure and Motion from Casual Dynamic Videos。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We present a system that allows for accurate, fast, and robust estimation of camera parameters and depth maps from casual monocular videos of dynamic scenes.",
+      "why_it_matters": "与状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "slam"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "https://openalex.org/W4416037139",
@@ -16129,6 +17075,45 @@
       "added_at": "2026-11-20T11:23:01.544336+00:00"
     },
     {
+      "id": "2509.09674",
+      "arxiv_id": "2509.09674",
+      "title": "SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning",
+      "authors": [
+        "Haozhan Li",
+        "Zuo, Yuxin",
+        "Yu, Jiale",
+        "Zhang, Yuhao",
+        "Yang, Zhaohui",
+        "Zhang, Kaiyan",
+        "Zhu, Xuekai",
+        "Zhang, Yuchen",
+        "Chen, Tianxing",
+        "Ganqu Cui",
+        "Wang, Dehui",
+        "Dingxiang Luo"
+      ],
+      "published": "2026",
+      "source": "OpenAlex",
+      "venue": "International Conference on Learning Representations",
+      "citation_count": 326,
+      "url": "https://arxiv.org/abs/2509.09674",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/cbfbcb4da14235bd69b134070898ae9d-Paper-Conference.pdf",
+      "code_url": "https://github.com/PRIME-RL/SimpleVLA-RL",
+      "topics": [
+        "主动感知与重建"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（International Conference on Learning Representations），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦主动感知与重建，主要研究问题可概括为：SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Vision-Language-Action (VLA) models have recently emerged as a powerful paradigm for robotic manipulation.",
+      "why_it_matters": "与主动感知与重建直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "exploration"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
       "id": "2506.08052",
       "arxiv_id": "2506.08052",
       "title": "ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
@@ -16207,6 +17192,43 @@
       ],
       "is_classic": true,
       "added_at": "2026-11-21T17:14:29.581203+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4402753977",
+      "arxiv_id": "",
+      "title": "Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation",
+      "authors": [
+        "Mukul Khanna",
+        "Yongsen Mao",
+        "Hanxiao Jiang",
+        "Sanjay Haresh",
+        "Brennan Shacklett",
+        "Dhruv Batra",
+        "Alexander Clegg",
+        "Eric Undersander",
+        "Angel X. Chang",
+        "Manolis Savva"
+      ],
+      "published": "2024",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 324,
+      "url": "https://doi.org/10.1109/cvpr52733.2024.01550",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Khanna_Habitat_Synthetic_Scenes_Dataset_HSSD-200_An_Analysis_of_3D_Scene_CVPR_2024_paper.pdf",
+      "code_url": "",
+      "topics": [
+        "空间智能"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦空间智能，主要研究问题可概括为：Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：We contribute the Habitat Synthetic Scenes Dataset (HSSD-200), a dataset of 211 high-quality 3D scenes, and use it to test navigation agent generalization to realistic 3D environments.",
+      "why_it_matters": "与空间智能直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "3d scene"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2402.07456",
@@ -16422,6 +17444,80 @@
       "keywords": [],
       "is_classic": true,
       "added_at": "2026-11-25T12:37:51.521945+00:00"
+    },
+    {
+      "id": "2511.00088",
+      "arxiv_id": "2511.00088",
+      "title": "Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail",
+      "authors": [
+        "Nvidia Nvidia",
+        ":",
+        "Yan Wang",
+        "Wenjie Luo",
+        "Junjie Bai",
+        "Yulong Cao",
+        "Tong Che",
+        "Ke Chen",
+        "Yuxiao Chen",
+        "Jenna Diamond",
+        "Yifan Ding",
+        "Wenhao Ding"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "arXiv",
+      "citation_count": 317,
+      "url": "https://arxiv.org/abs/2511.00088",
+      "pdf_url": "https://arxiv.org/pdf/2511.00088",
+      "code_url": "https://github.com/NVlabs/alpamayo",
+      "topics": [
+        "真机与 Sim2Real",
+        "状态估计与控制"
+      ],
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦真机与 Sim2Real、状态估计与控制，主要研究问题可概括为：Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：End-to-end architectures trained via imitation learning have advanced autonomous driving by scaling model size and data, yet performance remains brittle in safety-critical long-tail scenarios where supervision is sparse ",
+      "why_it_matters": "与真机与 Sim2Real、状态估计与控制直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "deployment",
+        "trajectory planning"
+      ],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
+    },
+    {
+      "id": "https://openalex.org/W4413157343",
+      "arxiv_id": "",
+      "title": "Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction",
+      "authors": [
+        "Rui Qian",
+        "Shuangrui Ding",
+        "Xiaoyi Dong",
+        "Pan Zhang",
+        "Yuhang Zang",
+        "Yuhang Cao",
+        "Dahua Lin",
+        "Jiaqi Wang"
+      ],
+      "published": "2025",
+      "source": "OpenAlex",
+      "venue": "IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings",
+      "citation_count": 315,
+      "url": "https://doi.org/10.1109/cvpr52734.2025.02239",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qian_Dispider_Enabling_Video_LLMs_with_Active_Real-Time_Interaction_via_Disentangled_CVPR_2025_paper.pdf",
+      "code_url": "https://github.com/Mark12Ding/Dispider",
+      "topics": [
+        "具身导航"
+      ],
+      "evidence": "强",
+      "evidence_note": "发表来源命中白名单（IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings），摘要包含实验或基准证据；仍建议阅读全文核对设置。",
+      "summary_zh": "该工作聚焦具身导航，主要研究问题可概括为：Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：Active real-time interaction with video LLMs introduces a new paradigm for human-computer interaction, where the model not only understands user intent but also responds while continuously processing streaming video on t",
+      "why_it_matters": "与具身导航直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [],
+      "is_classic": true,
+      "added_at": "2027-01-01T17:57:54.164233+00:00"
     },
     {
       "id": "2406.04882",
@@ -27023,281 +28119,280 @@
       "excluded_at": "2026-10-09"
     }
   },
-  "last_citation_refresh": "2027-01-01T10:54:34.039216+00:00",
   "briefing": {
     "text": "",
     "added": 30,
-    "at": "2026-12-06T18:32:38.592885+00:00",
+    "at": "2027-01-01T17:57:54.164233+00:00",
     "new": [
       {
-        "t": "Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making",
-        "u": "https://doi.org/10.1145/3479552",
+        "t": "Visual Instruction Tuning",
+        "u": "https://doi.org/10.52202/075280-1516",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Understanding the Effect of Out-of-distribution Examples and Interactive Explanations on Human-AI Decision Making。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空域 VLN，主要研究问题可概括为：Visual Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 201
+        "cit": 14685
       },
       {
-        "t": "Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models",
-        "u": "https://doi.org/10.52202/079017-2866",
+        "t": "Flamingo: A Visual Language Model for Few-Shot Learning",
+        "u": "https://doi.org/10.52202/068431-1723",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：Mind's Eye of LLMs: Visualization-of-Thought Elicits Spatial Reasoning in Large Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：Flamingo: A Visual Language Model for Few-Shot Learning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 184
+        "cit": 9810
       },
       {
-        "t": "DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact",
-        "u": "https://doi.org/10.1145/3527660",
+        "t": "InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning",
+        "u": "https://doi.org/10.52202/075280-2142",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：DiffCloth: Differentiable Cloth Simulation with Dry Frictional Contact。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦空域 VLN，主要研究问题可概括为：InstructBLIP: Towards General-purpose Vision-Language Models with Instruction Tuning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 184
+        "cit": 2510
       },
       {
-        "t": "Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill",
-        "u": "https://arxiv.org/abs/2309.10309",
+        "t": "Efficient GPT-4V level multimodal large language model for deployment on edge devices",
+        "u": "https://doi.org/10.1038/s41467-025-61040-5",
         "r": null,
         "g": null,
-        "s": "该工作聚焦ObjectNav 目标搜索、地面 VLN，主要研究问题可概括为：Bridging Zero-shot Object Navigation and Foundation Models through Pixel-Guided Navigation Skill。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Efficient GPT-4V level multimodal large language model for deployment on edge devices。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 183
+        "cit": 1856
       },
       {
-        "t": "Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer",
-        "u": "https://arxiv.org/abs/2404.05695",
+        "t": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+        "u": "https://arxiv.org/abs/2110.02642",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：Humanoid-Gym: Reinforcement Learning for Humanoid Robot with Zero-Shot Sim2Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 183
+        "cit": 1749
       },
       {
-        "t": "CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion",
-        "u": "https://arxiv.org/abs/2211.00458",
+        "t": "Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.00994",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：CPG-RL: Learning Central Pattern Generators for Quadruped Locomotion。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、空间智能，主要研究问题可概括为：Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 183
+        "cit": 1240
       },
       {
-        "t": "3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning",
-        "u": "https://arxiv.org/abs/2411.17735",
+        "t": "Aligning Large Multimodal Models with Factually Augmented RLHF",
+        "u": "https://doi.org/10.18653/v1/2024.findings-acl.775",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、主动感知与重建，主要研究问题可概括为：3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、空域 VLN，主要研究问题可概括为：Aligning Large Multimodal Models with Factually Augmented RLHF。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 181
+        "cit": 1105
       },
       {
-        "t": "SNI-SLAM: Semantic Neural Implicit SLAM",
-        "u": "https://arxiv.org/abs/2311.11016",
+        "t": "SimVLM: Simple Visual Language Model Pretraining with Weak Supervision",
+        "u": "https://arxiv.org/abs/2108.10904",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：SNI-SLAM: Semantic Neural Implicit SLAM。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/IRMVLab/SNI-SLAM",
-        "cit": 181
-      },
-      {
-        "t": "Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay",
-        "u": "https://arxiv.org/abs/2108.13184",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Path Planning for Cellular-Connected UAV: A DRL Solution With Quantum-Inspired Experience Replay。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：SimVLM: Simple Visual Language Model Pretraining with Weak Supervision。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 179
+        "cit": 1039
       },
       {
-        "t": "Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation",
-        "u": "https://arxiv.org/abs/2410.13232",
+        "t": "Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph",
+        "u": "https://arxiv.org/abs/2307.07697",
         "r": null,
         "g": null,
-        "s": "该工作聚焦世界模型，主要研究问题可概括为：Web Agents with World Models: Learning and Leveraging Environment Dynamics in Web Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 179
+        "cit": 1004
       },
       {
-        "t": "DrEureka: Language Model Guided Sim-To-Real Transfer",
-        "u": "https://arxiv.org/abs/2406.01967",
+        "t": "MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge",
+        "u": "https://doi.org/10.52202/068431-1333",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real，主要研究问题可概括为：DrEureka: Language Model Guided Sim-To-Real Transfer。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 179
+        "cit": 810
       },
       {
-        "t": "Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents",
-        "u": "https://arxiv.org/abs/2607.08448",
+        "t": "RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-Grained Correctional Human Feedback",
+        "u": "https://doi.org/10.1109/cvpr52733.2024.01310",
         "r": null,
         "g": null,
-        "s": "该工作聚焦多模态大模型与智能体、真机与 Sim2Real，主要研究问题可概括为：Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/RLinf/RPent",
-        "cit": 178
-      },
-      {
-        "t": "LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition",
-        "u": "https://arxiv.org/abs/2109.08336",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制、具身基准与评测，主要研究问题可概括为：LoGG3D-Net: Locally Guided Global Descriptor Learning for 3D Place Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/csiro-robotics/LoGG3D-Net",
-        "cit": 178
-      },
-      {
-        "t": "VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models",
-        "u": "https://arxiv.org/abs/2404.00210",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦多模态大模型与智能体，主要研究问题可概括为：VLM-Social-Nav: Socially Aware Robot Navigation Through Scoring Using Vision-Language Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：RLHF-V: Towards Trustworthy MLLMs via Behavior Alignment from Fine-Grained Correctional Human Feedback。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 177
+        "cit": 759
       },
       {
-        "t": "EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models",
-        "u": "https://doi.org/10.52202/085713-1365",
+        "t": "ActionCLIP: Adapting Language-Image Pretrained Models for Video Action Recognition",
+        "u": "https://arxiv.org/abs/2109.08472",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：ActionCLIP: Adapting Language-Image Pretrained Models for Video Action Recognition。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/sallymmx/ActionCLIP.git",
+        "cit": 733
+      },
+      {
+        "t": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+        "u": "https://arxiv.org/abs/2509.25140",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/google-research/reasoning-bank",
+        "cit": 680
+      },
+      {
+        "t": "AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents",
+        "u": "https://doi.org/10.52202/079017-2365",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：AgentBoard: An Analytical Evaluation Board of Multi-turn LLM Agents。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 177
+        "cit": 676
       },
       {
-        "t": "Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation",
-        "u": "https://doi.org/10.52202/068431-2764",
+        "t": "WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?",
+        "u": "https://arxiv.org/abs/2403.07718",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、地面 VLN，主要研究问题可概括为：Weakly-Supervised Multi-Granularity Map Learning for Vision-And-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/PeihaoChen/WS-MGMap",
-        "cit": 176
-      },
-      {
-        "t": "AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents",
-        "u": "https://doi.org/10.52202/079017-3811",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：AutoGuide: Automated Generation and Selection of Context-Aware Guidelines for Large Language Model Agents。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、主动感知与重建，主要研究问题可概括为：WorkArena: How Capable Are Web Agents at Solving Common Knowledge Work Tasks?。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 176
+        "cit": 670
       },
       {
-        "t": "GOAT: GO to Any Thing",
-        "u": "https://doi.org/10.15607/rss.2024.xx.073",
+        "t": "Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack",
+        "u": "https://arxiv.org/abs/2404.01833",
         "r": null,
         "g": null,
-        "s": "该工作聚焦真机与 Sim2Real、主动感知与重建，主要研究问题可概括为：GOAT: GO to Any Thing。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 175
+        "cit": 668
       },
       {
-        "t": "Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians",
-        "u": "https://arxiv.org/abs/2405.16544",
+        "t": "Driving Into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving",
+        "u": "https://doi.org/10.1109/cvpr52733.2024.01397",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：Splat-SLAM: Globally Optimized RGB-Only SLAM with 3D Gaussians。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Driving Into the Future: Multiview Visual Forecasting and Planning with World Model for Autonomous Driving。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 175
+        "cit": 602
       },
       {
-        "t": "Rapid Exploration for Open-World Navigation with Latent Goal Models",
-        "u": "https://arxiv.org/abs/2104.05859",
+        "t": "How Much Can CLIP Benefit Vision-and-Language Tasks?",
+        "u": "https://arxiv.org/abs/2107.06383",
         "r": null,
         "g": null,
-        "s": "该工作聚焦主动感知与重建，主要研究问题可概括为：Rapid Exploration for Open-World Navigation with Latent Goal Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：How Much Can CLIP Benefit Vision-and-Language Tasks?。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/clip-vil/CLIP-ViL",
+        "cit": 582
+      },
+      {
+        "t": "Navigation World Models",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.01472",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦世界模型，主要研究问题可概括为：Navigation World Models。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 173
+        "cit": 557
       },
       {
-        "t": "Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey",
-        "u": "https://doi.org/10.1109/access.2022.3215975",
+        "t": "Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation",
+        "u": "https://doi.org/10.1109/cvpr52688.2022.01604",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：Security Threats and Mitigation Techniques in UAV Communications: A Comprehensive Survey。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦地面 VLN、空域 VLN，主要研究问题可概括为：Think Global, Act Local: Dual-scale Graph Transformer for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 172
+        "cit": 502
       },
       {
-        "t": "Demonstrating MuJoCo Playground",
-        "u": "https://doi.org/10.15607/rss.2025.xxi.020",
+        "t": "MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.01556",
         "r": null,
         "g": null,
-        "s": "该工作聚焦具身导航，主要研究问题可概括为：Demonstrating MuJoCo Playground。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦状态估计与控制、空间智能，主要研究问题可概括为：MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 172
+        "cit": 500
       },
       {
-        "t": "Envedit: Environment Editing for Vision-and-Language Navigation",
-        "u": "https://arxiv.org/abs/2203.15685",
+        "t": "WHAM: Reconstructing World-Grounded Humans with Accurate 3D Motion",
+        "u": "https://doi.org/10.1109/cvpr52733.2024.00202",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、具身基准与评测，主要研究问题可概括为：Envedit: Environment Editing for Vision-and-Language Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/jialuli-luka/EnvEdit",
-        "cit": 171
-      },
-      {
-        "t": "A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment",
-        "u": "https://doi.org/10.1109/jiot.2022.3163367",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：A Lightweight and Privacy-Preserving Mutual Authentication and Key Agreement Protocol for Internet of Drones Environment。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、状态估计与控制，主要研究问题可概括为：WHAM: Reconstructing World-Grounded Humans with Accurate 3D Motion。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 170
+        "cit": 435
       },
       {
-        "t": "SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments",
-        "u": "https://doi.org/10.1609/icaps.v34i1.31506",
+        "t": "OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.02090",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空域 VLN、ObjectNav 目标搜索，主要研究问题可概括为：SayNav: Grounding Large Language Models for Dynamic Planning to Navigation in New Environments。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦多模态大模型与智能体、具身基准与评测，主要研究问题可概括为：OmniDrive: A Holistic Vision-Language Dataset for Autonomous Driving with Counterfactual Reasoning。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 169
+        "cit": 414
       },
       {
-        "t": "Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation",
-        "u": "https://arxiv.org/abs/2403.08605",
+        "t": "Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?",
+        "u": "https://doi.org/10.1109/cvpr52733.2024.01408",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、真机与 Sim2Real，主要研究问题可概括为：Language-Grounded Dynamic Scene Graphs for Interactive Object Search With Mobile Manipulation。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测，主要研究问题可概括为：Is Ego Status All You Need for Open-Loop End-to-End Autonomous Driving?。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/NVlabs/BEV-Planner",
+        "cit": 409
+      },
+      {
+        "t": "ShowUI: One Vision-Language-Action Model for GUI Visual Agent",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.01816",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空域 VLN，主要研究问题可概括为：ShowUI: One Vision-Language-Action Model for GUI Visual Agent。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/showlab/ShowUI",
+        "cit": 403
+      },
+      {
+        "t": "MegaSaM: Accurate, Fast, and Robust Structure and Motion from Casual Dynamic Videos",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.00981",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：MegaSaM: Accurate, Fast, and Robust Structure and Motion from Casual Dynamic Videos。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 169
+        "cit": 395
       },
       {
-        "t": "A Survey of Human Gait-Based Artificial Intelligence Applications",
-        "u": "https://doi.org/10.3389/frobt.2021.749274",
+        "t": "SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning",
+        "u": "https://arxiv.org/abs/2509.09674",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：A Survey of Human Gait-Based Artificial Intelligence Applications。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦主动感知与重建，主要研究问题可概括为：SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/PRIME-RL/SimpleVLA-RL",
+        "cit": 326
+      },
+      {
+        "t": "Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation",
+        "u": "https://doi.org/10.1109/cvpr52733.2024.01550",
+        "r": null,
+        "g": null,
+        "s": "该工作聚焦空间智能，主要研究问题可概括为：Habitat Synthetic Scenes Dataset (HSSD-200): An Analysis of 3D Scene Scale and Realism Tradeoffs for ObjectGoal Navigation。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": "",
-        "cit": 169
+        "cit": 324
       },
       {
-        "t": "Foundations of spatial perception for robotics: Hierarchical representations and real-time systems",
-        "u": "https://doi.org/10.1177/02783649241229725",
+        "t": "Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail",
+        "u": "https://arxiv.org/abs/2511.00088",
         "r": null,
         "g": null,
-        "s": "该工作聚焦空间智能、状态估计与控制，主要研究问题可概括为：Foundations of spatial perception for robotics: Hierarchical representations and real-time systems。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "https://github.com/MIT-SPARK/Hydra",
-        "cit": 168
+        "s": "该工作聚焦真机与 Sim2Real、状态估计与控制，主要研究问题可概括为：Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/NVlabs/alpamayo",
+        "cit": 317
       },
       {
-        "t": "PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency",
-        "u": "https://arxiv.org/abs/2401.09101",
+        "t": "Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction",
+        "u": "https://doi.org/10.1109/cvpr52734.2025.02239",
         "r": null,
         "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：PIN-SLAM: LiDAR SLAM Using a Point-Based Implicit Neural Representation for Achieving Global Map Consistency。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 168
-      },
-      {
-        "t": "Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis",
-        "u": "https://doi.org/10.3390/rs15041156",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦状态估计与控制，主要研究问题可概括为：Simultaneous Localization and Mapping (SLAM) for Autonomous Driving: Concept and Analysis。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": "",
-        "cit": 168
+        "s": "该工作聚焦具身导航，主要研究问题可概括为：Dispider: Enabling Video LLMs with Active Real-Time Interaction via Disentangled Perception, Decision, and Reaction。当前自动研判未启用，建议结合英文摘要阅读。",
+        "c": "https://github.com/Mark12Ding/Dispider",
+        "cit": 315
       }
     ]
   }
