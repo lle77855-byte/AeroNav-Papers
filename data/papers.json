@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:57:21.966105+00:00",
+  "updated_at": "2027-01-02T00:23:19.638437+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -254,48 +254,6 @@
         "instruction"
       ],
       "added_at": "2026-10-06T11:05:51.532779+00:00"
-    },
-    {
-      "id": "2610.06958",
-      "arxiv_id": "2610.06958",
-      "title": "Learning Modular Policy for Multi-Floor Object Navigation:A Factorized Framework for Diagnostic Study",
-      "authors": [
-        "Shichao Zhai",
-        "Shuhao Ye",
-        "Rong Xiong",
-        "Yue Wang"
-      ],
-      "published": "2026-10-03",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.06958",
-      "pdf_url": "https://arxiv.org/pdf/2610.06958",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "ObjectNav 目标搜索"
-      ],
-      "relevance_score": 5,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "针对多层建筑ObjectNav稀疏奖励难题，提出将全局策略因子化为层内探索与层间切换的分层模块化框架，层内策略经VLM探索逻辑蒸馏初始化用于RL，理想假设下理论等价于全局策略，诊断出感知与爬楼稳定性为主要瓶颈。",
-      "change_zh": "不同于常规端到端全局策略或仅换模型刷榜的路线，本文以可诊断性为目标，按楼层维度将长视野策略分解为层内探索与层间切换两个可分离模块，使多层导航的失败归因可定位；并以VLM蒸馏初始化轻量RL，缓解稀疏奖励下的冷启动困难。",
-      "why_it_matters": "直接拓展ObjectNav到含楼梯的多层场景，其因子化诊断方法揭示感知与爬楼稳定性瓶颈，为长视野导航的策略分解、VLM知识注入与失败归因提供范式；对UAV在多层建筑等复杂结构中的主动目标搜索，层间/层内分层分解思路同样可借鉴。",
-      "relevance_rating": 10,
-      "rigor_rating": 7,
-      "keywords_zh": "目标物体导航, 多楼层导航, 模块化策略, 层级因子化, 视觉语言模型蒸馏, 强化学习",
-      "question_zh": "在多楼层长时序目标导航中，如何通过模块化因子化策略框架有效诊断导致导航失败的主要因素？",
-      "innovation_zh": "提出层级因子化策略，将单一全局策略分解为楼层内探索策略与楼层间切换策略；通过蒸馏视觉语言模型的探索逻辑为强化学习提供轻量有效初始化；并在理想化假设下理论证明该因子化策略在策略表示层面等价于单一全局策略。",
-      "results_zh": "实验结果表明，感知性能和爬楼梯稳定性是多楼层目标导航中的两大主要瓶颈；摘要中未提供成功率、导航效率等具体量化数字。",
-      "venue_verified": false,
-      "score": 27,
-      "keywords": [
-        "exploration",
-        "object navigation",
-        "objectnav",
-        "vlm"
-      ],
-      "added_at": "2026-10-09T21:29:40.900266+00:00"
     },
     {
       "id": "2610.12368",
@@ -1070,55 +1028,6 @@
       "added_at": "2026-10-09T21:31:03.003618+00:00"
     },
     {
-      "id": "2610.04432",
-      "arxiv_id": "2610.04432",
-      "title": "Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos",
-      "authors": [
-        "Jinzhou Tang",
-        "Zijun Zhang",
-        "Jing Yang",
-        "Yuchen Yan",
-        "Kun Zhou",
-        "Lingjun Mao",
-        "Ruobing Han",
-        "Jinglin Cao",
-        "Wenpeng Xu",
-        "Lukun He",
-        "Minghao Fu",
-        "Fan Feng"
-      ],
-      "published": "2026-10-03",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.04432",
-      "pdf_url": "https://arxiv.org/pdf/2610.04432",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "世界模型"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "将具身视频到交互仿真重建建模为软件工程任务，提出222个重建实例的Video2World基准，从几何、动态与功能正确性评测9个前沿编码智能体，发现视觉更逼真未必任务成功率更高。",
-      "change_zh": "不同于生成式视频预测世界模型或人工搭建仿真环境，本文把视频到仿真重构为编码智能体的软件工程任务，靠执行反馈迭代改进，并以功能正确性而非仅视觉保真评价世界，揭示感知真实感与可用性解耦。",
-      "why_it_matters": "若智能体能从真实视频自动生成可交互仿真，可低成本扩充UAV目标搜索与ObjectNav的训练评测环境，缓解人工构建环境瓶颈；其保真度不等于功能性的发现对世界模型评估与sim2real亦有警示意义。",
-      "relevance_rating": 8,
-      "rigor_rating": 8,
-      "keywords_zh": "具身视频,编码智能体,交互式世界建模,视频到仿真,基准测试",
-      "question_zh": "前沿基础模型与编码智能体能否端到端自动化完成从具身视频构建交互式仿真环境的任务？",
-      "innovation_zh": "将自主视频到仿真定义为软件工程任务，由智能体观察具身视频后构建仿真环境与机器人行为，并通过执行反馈迭代改进；同时提出Video2World基准，从几何保真度、动态保真度与功能正确性三个维度系统评估该能力，摆脱了以往依赖人工构建与校准环境的流程。",
-      "dataset_zh": "自建的Video2World基准，包含由189个机器人与人类演示视频派生的222个重建实例；具体仿真器或真机平台未提及",
-      "results_zh": "对9个前沿编码智能体系统的评测显示，自Claude Opus 5起任务成功率显著跃升，由低于5%升至超过15%，但与人工辅助重建仍有较大差距；此外发现视觉保真度更好的世界任务成功率未必更高，呼应了生成模型中感知真实性与事实正确性之间的鸿沟。",
-      "venue_verified": false,
-      "score": 24,
-      "keywords": [
-        "benchmark",
-        "world model"
-      ],
-      "added_at": "2026-10-07T17:18:10.934928+00:00"
-    },
-    {
       "id": "2610.11220",
       "arxiv_id": "2610.11220",
       "title": "Demonstrating Arena 5.0: A Photorealistic ROS2 Simulation Framework for Developing and Benchmarking Social Navigation",
@@ -1793,48 +1702,6 @@
         "world model"
       ],
       "added_at": "2026-10-07T17:13:59.375937+00:00"
-    },
-    {
-      "id": "2610.04301",
-      "arxiv_id": "2610.04301",
-      "title": "EnvDreamer: Large-Scale Multimodal-to-Environment Generation for Embodied AI",
-      "authors": [
-        "Kabir Swain",
-        "Sijie Han",
-        "Antonio B. Torralba"
-      ],
-      "published": "2026-10-03",
-      "source": "arXiv",
-      "venue": "预印本",
-      "url": "https://arxiv.org/abs/2610.04301",
-      "pdf_url": "https://arxiv.org/pdf/2610.04301",
-      "code_url": "",
-      "categories": [],
-      "topics": [
-        "具身基准与评测"
-      ],
-      "relevance_score": 4,
-      "evidence": "中",
-      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
-      "summary_zh": "EnvDreamer利用大语言与视觉语言模型自动生成UE5交互式环境，用于导航、重排与操作任务的训练与评测，并开源2万个带任务程序、场景图与轨迹的校验环境数据集。",
-      "change_zh": "常见做法依赖人工搭建仿真场景或学习型视频世界模型，规模与多样性受限；EnvDreamer改用LLM/VLM自动生成经校验器检查的UE5交互环境，可定制可扩展，附任务程序与轨迹，并支持图像条件real-to-sim重建。",
-      "why_it_matters": "为ObjectNav等导航任务提供可规模化、多样化的训练环境与校验数据，缓解真实场景稀缺问题；其环境与轨迹资源可直接支撑具身基准评测与sim2real研究，未来也可能为无人机主动目标搜索提供低成本仿真数据来源。",
-      "relevance_rating": 8,
-      "rigor_rating": 7,
-      "keywords_zh": "具身智能, 环境生成, 大语言模型, 虚拟环境, 机器人学习, 真到仿真",
-      "question_zh": "如何大规模自动生成多样化、可交互的虚拟环境，以支持具身智能与机器人任务的训练和评估？",
-      "innovation_zh": "利用大语言模型与视觉语言模型自动生成Unreal Engine 5虚拟环境，可大规模采样多样化、可交互且通过验证器的环境；相比已有方法，训练策略无需显式建图或人工任务监督即可迁移至多个具身基准，并支持图像条件的真实到仿真重建。",
-      "dataset_zh": "Unreal Engine 5仿真平台；发布EnvDreamer-20k数据集（20,000个通过验证器的环境，含任务程序、场景图、轨迹和元数据）；评测所用具体基准名称未提及",
-      "results_zh": "在EnvDreamer生成环境中训练的策略，无需显式建图或人工任务监督，在涵盖导航、重排与操作的多个具身基准上取得有竞争力的结果；同时发布EnvDreamer-20k数据集，包含20,000个通过验证器的环境及任务程序、场景图、轨迹与元数据，支持可复现基准测试。",
-      "venue_verified": false,
-      "score": 23,
-      "keywords": [
-        "benchmark",
-        "evaluation",
-        "vision language model",
-        "world model"
-      ],
-      "added_at": "2026-10-07T17:17:03.979719+00:00"
     },
     {
       "id": "2610.10388",
