@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:23:19.638437+00:00",
+  "updated_at": "2027-01-02T11:07:10.212197+00:00",
   "catalog": [
     {
       "id": "uav-target-search",
@@ -3216,6 +3216,43 @@
         "spatial memory"
       ],
       "added_at": "2027-01-01T17:57:15.870824+00:00"
+    },
+    {
+      "id": "2612.50514",
+      "arxiv_id": "2612.50514",
+      "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+      "authors": [
+        "Haikai Zhao",
+        "Haisheng Fu",
+        "Zhen Zhang",
+        "Zhengjie Miao",
+        "Zhenman Fang"
+      ],
+      "published": "2026-12-31",
+      "source": "arXiv",
+      "venue": "预印本",
+      "url": "https://arxiv.org/abs/2612.50514",
+      "pdf_url": "https://arxiv.org/pdf/2612.50514",
+      "code_url": "",
+      "categories": [],
+      "topics": [
+        "具身基准与评测",
+        "多模态大模型与智能体",
+        "主动感知与重建"
+      ],
+      "relevance_score": 4,
+      "evidence": "中",
+      "evidence_note": "预印本或发表状态尚未确认，但摘要报告了实验/基准验证。",
+      "summary_zh": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：COAT: Co-Optimizing Agent Trajectory Retrieval。当前自动研判未启用，建议结合英文摘要阅读。",
+      "change_zh": "摘要首句：LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step reasoning and avoid repeating earlier mistakes on new agent tasks.",
+      "why_it_matters": "与具身基准与评测、多模态大模型与智能体直接相关，可重点检查其空间表征、决策闭环和相对现有基线的增益。",
+      "keywords": [
+        "benchmark",
+        "evaluation",
+        "exploration",
+        "llm agent"
+      ],
+      "added_at": "2027-01-02T11:07:07.211237+00:00"
     },
     {
       "id": "2612.48680",
@@ -61154,31 +61191,15 @@
   ],
   "briefing": {
     "text": "",
-    "added": 3,
-    "at": "2027-01-01T17:57:21.966126+00:00",
+    "added": 1,
+    "at": "2027-01-02T11:07:10.212222+00:00",
     "new": [
       {
-        "t": "AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience",
-        "u": "https://arxiv.org/abs/2606.31467",
+        "t": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+        "u": "https://arxiv.org/abs/2612.50514",
         "r": null,
         "g": null,
-        "s": "该工作聚焦UAV 目标搜索、空域 VLN，主要研究问题可概括为：AeroVerse-SatAgent: UAV-Satellite Collaborative Spatial Reasoning Inspired by the Dual Visual Pathway Theory of Cognitive Neuroscience。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
-        "u": "https://arxiv.org/abs/2612.49995",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦空间智能、多模态大模型与智能体，主要研究问题可概括为：MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera。当前自动研判未启用，建议结合英文摘要阅读。",
-        "c": ""
-      },
-      {
-        "t": "Successor Targets for Representation Alignment in Decoder-Free World Models",
-        "u": "https://arxiv.org/abs/2612.48464",
-        "r": null,
-        "g": null,
-        "s": "该工作聚焦世界模型、具身基准与评测，主要研究问题可概括为：Successor Targets for Representation Alignment in Decoder-Free World Models。当前自动研判未启用，建议结合英文摘要阅读。",
+        "s": "该工作聚焦具身基准与评测、多模态大模型与智能体，主要研究问题可概括为：COAT: Co-Optimizing Agent Trajectory Retrieval。当前自动研判未启用，建议结合英文摘要阅读。",
         "c": ""
       }
     ]
